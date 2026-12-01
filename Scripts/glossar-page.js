@@ -89,11 +89,18 @@
                     </div>
                     ${hasRocks ? `
                       <div class="learn-directions" id="learn-rock-modes" role="group" aria-label="Stein-Antwortart wählen" hidden>
-                        <button class="learn-mode is-active" type="button" data-rockmode="choice" aria-pressed="true">Multiple Choice (8)</button>
+                        <button class="learn-mode is-active" type="button" data-rockmode="choice" aria-pressed="true">Multiple Choice</button>
                         <button class="learn-mode" type="button" data-rockmode="name" aria-pressed="false">Benennen</button>
                         <button class="learn-mode" type="button" data-rockmode="category" aria-pressed="false">Kategorie (7)</button>
                       </div>
                     ` : ""}
+                    <label class="learn-count" id="learn-count-wrap" hidden>
+                      <span>Optionen</span>
+                      <select class="field-control glossary-filter" id="learn-count" aria-label="Anzahl Antwortoptionen beim Multiple Choice">
+                        ${Array.from({ length: 9 }, (_, index) => `<option value="${index + 2}">${index + 2}</option>`).join("")}
+                      </select>
+                    </label>
+                    <button class="learn-mode learn-starred-toggle" id="learn-starred" type="button" aria-pressed="false">★ Nur markierte</button>
                     <select class="field-control glossary-filter" id="learn-topic" aria-label="Thema filtern">
                       <option value="all">Alle Themen</option>
                     </select>

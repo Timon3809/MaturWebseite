@@ -346,6 +346,13 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 .learn-mode { min-height: 32px; border: 1px solid #e3e0d7; border-radius: 5px; background: transparent; padding: 0 12px; color: #777970; font-size: 10px; cursor: pointer; }
 .learn-mode:hover, .learn-mode.is-active { border-color: var(--ink); background: var(--ink); color: #fffefa; }
 .learn-toolbar .glossary-filter { min-height: 32px; width: auto; min-width: 150px; }
+.learn-count { display: inline-flex; align-items: center; gap: 6px; color: #777970; font-size: 10px; }
+.learn-toolbar .learn-count .glossary-filter { min-width: 64px; }
+.learn-stage { position: relative; }
+.learn-star { position: absolute; top: 10px; right: 10px; z-index: 2; display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid transparent; border-radius: 50%; background: transparent; padding: 0; color: #a1a197; font-size: 20px; line-height: 1; cursor: pointer; transition: color .15s, border-color .15s, transform .15s; }
+.learn-star:hover, .learn-star:focus-visible { border-color: var(--line); color: var(--orange); }
+.learn-star.is-starred { color: var(--orange); }
+.learn-star:active { transform: scale(.9); }
 .learn-stage { border: 1px solid var(--line); border-radius: 7px; background: var(--white); padding: 24px 20px; }
 .learn-card { display: block; width: 100%; max-width: 560px; margin: 0 auto; border: 0; background: transparent; padding: 0; cursor: pointer; perspective: 1000px; }
 .learn-card-inner { position: relative; width: 100%; min-height: 210px; transform-style: preserve-3d; transition: transform .35s; }
@@ -495,7 +502,7 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
   .mindmap-viewport { height: 55vh; min-height: 390px; }
   .mindmap-detail { padding: 13px; }
   .glossary-section-heading { align-items: flex-start; }
-  .glossary-section-hint { max-width: 135px; font-size: 7px; line-height: 1.5; }
+  .glossary-section-hint { max-width: 135px; font-size: 11px; line-height: 1.5; }
   .date-entry { grid-template-columns: 12px 39px minmax(0, 1fr); gap: 9px; padding: 11px 10px; }
   .dates-list::before { left: 16px; }
   .page-footer { gap: 10px; font-size: 7px; }
@@ -873,6 +880,16 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 :root[data-theme] .feature-card { transition: transform .2s, box-shadow .2s, border-color .2s; }
 :root[data-theme] .subject-card.is-disabled { background: var(--lg-surface-dim); color: var(--lg-text-soft); }
 :root[data-theme] .subject-card.is-disabled .subject-card-content strong { color: var(--lg-text-soft); }
+:root[data-theme] .breadcrumb,
+:root[data-theme] .dark-eyebrow { color: var(--lg-text-soft); font-size: 11px; }
+:root[data-theme] .breadcrumb { font-size: 11px; }
+:root[data-theme] .subject-status,
+:root[data-theme] .glossary-section-hint { color: var(--lg-text-soft); font-size: 11px; letter-spacing: .6px; }
+:root[data-theme] .subject-card[href]:focus-visible { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme] .subject-card[href]:hover,
+  :root[data-theme] .subject-card[href]:focus-visible { transform: none; }
+}
 :root[data-theme] .subject-card-icon,
 :root[data-theme] .feature-icon {
   border-radius: var(--lg-radius-sm);

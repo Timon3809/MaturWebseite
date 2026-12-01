@@ -1,17 +1,17 @@
-# Graph Report - GitMaturWebseite  (2026-11-27)
+# Graph Report - MaturWebseite  (2026-12-01)
 
 ## Corpus Check
-- 62 files · ~326,468 words
+- 67 files · ~318,534 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: .css 4, .zip 4, (none) 1)
 
 ## Summary
-- 1456 nodes · 2171 edges · 195 communities (106 shown, 89 thin omitted)
+- 1466 nodes · 2183 edges · 197 communities (106 shown, 91 thin omitted)
 - Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 287 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `cfebc6a3`
+- Built from commit: `b36d67c7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -52,6 +52,8 @@
 - Geographie Resourcen Dateien
 - Geschichte Resourcen Dateien
 - Kleines Cluster biologie_dateien_biologi
+- CLAUDE.md
+- .claude/CLAUDE.md
 - Kleines Cluster geographie_dateien_inhal
 - Geographie Resourcen Bilder
 - Geographie Resourcen Bilder
@@ -334,7 +336,7 @@
 - **Crystalline Massifs as Basement Windows (Aar + Gotthard)** — geographie_resourcen_bilder_geo_p10_1_aarmassiv, geographie_resourcen_bilder_geo_p10_1_gotthard_massiv, geographie_resourcen_bilder_geo_p10_1_grundgebirge [INFERRED 0.95]
 - **Molasse Foreland Basin Sequence (Mittelland → Subalpine → Alpenrand)** — geographie_resourcen_bilder_geo_p10_1_mittelland_molasse, geographie_resourcen_bilder_geo_p10_1_subalpine_molasse, geographie_resourcen_bilder_geo_p10_1_alpenrand [INFERRED 0.95]
 
-## Communities (195 total, 89 thin omitted)
+## Communities (197 total, 91 thin omitted)
 
 ### Community 0 - "Karten-Trainer/src/app.js"
 Cohesion: 0.07
@@ -729,8 +731,8 @@ Cohesion: 0.15
 Nodes (15): _city_osm(), city_xy(), hav(), lake_geom(), load_cache(), nodes(), _pass_osm(), pass_xy() (+7 more)
 
 ### Community 206 - "glossar-quiz.js"
-Cohesion: 0.27
-Nodes (17): advance(), answerVariants(), buildDeck(), buildOptions(), buildRockOptions(), checkAnswer(), escapeAttr(), handleAction() (+9 more)
+Cohesion: 0.19
+Nodes (21): advance(), answerVariants(), buildDeck(), buildOptions(), buildRockOptions(), checkAnswer(), escapeAttr(), handleAction() (+13 more)
 
 ### Community 207 - "simulationen.js"
 Cohesion: 0.08
@@ -776,8 +778,8 @@ Nodes (3): Datensatz neu erzeugen (`tools/pipeline/`), Schweizer Kartentrainer �
 
 ## Knowledge Gaps
 - **295 isolated node(s):** `Nagelfluh (Alpine Conglomerate)`, `Helvetikum`, `Tethys Ocean`, `Ur-Donau (Proto-Danube)`, `Die Organisation der NSDAP` (+290 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 504 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **89 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 510 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **91 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
