@@ -19,12 +19,12 @@
     index: {
       brand: { mark: "M", name: "Fachübersicht", tag: "", href: "index.html" },
       links: [
-        { label: "Geschichte",    href: "Geschichte/index.html",      icon: "▣", page: "history" },
-        { label: "Chemie",        href: "Chemie/index.html",         icon: "⚗", page: "chemistry" },
-        { label: "Geographie",    href: "Geographie/index.html",      icon: "◎", page: "geography" },
-        { label: "Biologie",      href: "Biologie/index.html",        icon: "❀", page: "biology" },
-        { label: "PhysikSP",      href: "PhysikSP/index.html",        icon: "◈", page: "physics" },
-        { label: "Französisch",   href: "Französisch/index.html",     icon: "”", page: "french" }
+        { label: "Geschichte",    href: "Geschichte/index.html",      icon: "▣", page: "history",   subject: "geschichte" },
+        { label: "Chemie",        href: "Chemie/index.html",         icon: "⚗", page: "chemistry", subject: "chemie" },
+        { label: "Geographie",    href: "Geographie/index.html",      icon: "◎", page: "geography", subject: "geographie" },
+        { label: "Biologie",      href: "Biologie/index.html",        icon: "❀", page: "biology",   subject: "biologie" },
+        { label: "PhysikSP",      href: "PhysikSP/index.html",        icon: "◈", page: "physics",   subject: "physiksp" },
+        { label: "Französisch",   href: "Französisch/index.html",     icon: "”", page: "french",    subject: "franzoesisch" }
       ]
     },
     geschichte: {
@@ -140,7 +140,7 @@
   nav.innerHTML = config.links.map((link) => {
     const isActive  = link.page === currentPage;
     return `
-      <a class="nav-link${isActive ? " is-active" : ""}" href="${navBase}${link.href}">
+      <a class="nav-link${isActive ? " is-active" : ""}"${link.subject ? ` data-subject="${link.subject}"` : ""} href="${navBase}${link.href}">
         ${link.label}
       </a>
     `;

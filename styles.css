@@ -682,36 +682,36 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 }
 
 /* ==========================================================================
-   Liquid Glass Design (Aqua) – überschreibt die Grundstile oben.
+   Liquid Glass Design «Fächerfarben» – überschreibt die Grundstile oben.
    ========================================================================== */
 
-/* Variante A – «Aqua»: klares Glas im Stil von iOS/macOS, kräftige Farbflächen dahinter,
-   schwebende Sidebar, Systemblau als Akzent. */
+/* Neutrales, leicht kühles Glas mit Schiefer-Akzent. Farbe kommt von den Fächern
+   (siehe «Fächerfarben» am Ende der Datei). */
 :root {
-  --lg-canvas: #eef2f9;
+  --lg-canvas: #f3f4f6;
   --lg-bg:
-    radial-gradient(48vw 48vw at 6% 8%, #b9dcff 0%, #b9dcff00 70%),
-    radial-gradient(50vw 50vw at 90% 95%, #d6e4f5 0%, #d6e4f500 70%),
-    #eef2f9;
-  --lg-surface: rgba(255, 255, 255, .2);
-  --lg-surface-strong: rgba(255, 255, 255, .5);
-  --lg-surface-solid: #fbfdff;
+    radial-gradient(48vw 48vw at 6% 8%, #dfe5ef 0%, #dfe5ef00 70%),
+    radial-gradient(50vw 50vw at 90% 95%, #ece6f2 0%, #ece6f200 70%),
+    #f3f4f6;
+  --lg-surface: rgba(255, 255, 255, .22);
+  --lg-surface-strong: rgba(255, 255, 255, .55);
+  --lg-surface-solid: #ffffff;
   --lg-surface-dim: rgba(255, 255, 255, .1);
-  --lg-sidebar: rgba(255, 255, 255, .18);
-  --lg-control: rgba(255, 255, 255, .3);
-  --lg-banner: linear-gradient(135deg, rgba(20, 40, 80, .8), rgba(30, 50, 90, .66));
+  --lg-sidebar: rgba(255, 255, 255, .2);
+  --lg-control: rgba(255, 255, 255, .32);
+  --lg-banner: linear-gradient(135deg, rgba(30, 41, 59, .82), rgba(51, 65, 85, .7));
   --lg-hover: rgba(255, 255, 255, .5);
-  --lg-active: rgba(255, 255, 255, .8);
-  --lg-tint: rgba(10, 132, 255, .08);
-  --lg-tint-solid: #eef6ff;
+  --lg-active: rgba(255, 255, 255, .82);
+  --lg-tint: rgba(51, 65, 85, .08);
+  --lg-tint-solid: #f1f3f7;
   --lg-stroke: rgba(255, 255, 255, .7);
   --lg-stroke-soft: rgba(255, 255, 255, .85);
-  --lg-stroke-strong: rgba(10, 132, 255, .35);
+  --lg-stroke-strong: rgba(51, 65, 85, .4);
   --lg-highlight: rgba(255, 255, 255, .9);
-  --lg-lowlight: rgba(0, 20, 60, .06);
-  --lg-shadow-color: rgba(30, 50, 100, .12);
-  --lg-shadow: 0 8px 32px rgba(30, 50, 100, .12);
-  --lg-shadow-hover: 0 14px 40px rgba(30, 50, 100, .2);
+  --lg-lowlight: rgba(30, 40, 60, .06);
+  --lg-shadow-color: rgba(30, 40, 60, .12);
+  --lg-shadow: 0 8px 32px rgba(30, 40, 60, .12);
+  --lg-shadow-hover: 0 14px 40px rgba(30, 40, 60, .2);
   --lg-sheen: linear-gradient(135deg, rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, 0) 40%);
   --lg-deco: rgba(255, 255, 255, .55);
   --lg-blur: 30px;
@@ -720,33 +720,33 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
   --lg-radius-md: 14px;
   --lg-radius-sm: 11px;
   --lg-pill: 999px;
-  --lg-accent: #0a84ff;
+  --lg-accent: #334155;
   --lg-accent-ink: #ffffff;
-  --lg-accent-text: #0a6fd8;
-  --lg-accent-glow: rgba(10, 132, 255, .35);
-  --lg-text-soft: #4c5568;
-  --ink: #141a26;
+  --lg-accent-text: #334155;
+  --lg-accent-glow: rgba(51, 65, 85, .35);
+  --lg-text-soft: #55606e;
+  --ink: #161b22;
 }
 :root[data-theme="dark"] {
-  --lg-canvas: #080a12;
+  --lg-canvas: #0b0d11;
   --lg-bg:
-    radial-gradient(48vw 48vw at 6% 8%, #1a3a6e 0%, #1a3a6e00 70%),
-    radial-gradient(50vw 50vw at 90% 95%, #1c2638 0%, #1c263800 70%),
-    #080a12;
-  --lg-surface: rgba(40, 46, 62, .2);
-  --lg-surface-strong: rgba(28, 32, 44, .55);
-  --lg-surface-solid: #1d2230;
-  --lg-surface-dim: rgba(40, 46, 62, .1);
-  --lg-sidebar: rgba(30, 36, 50, .2);
-  --lg-control: rgba(60, 68, 88, .25);
-  --lg-banner: linear-gradient(135deg, rgba(14, 30, 60, .7), rgba(22, 32, 52, .6));
+    radial-gradient(48vw 48vw at 6% 8%, #1d2433 0%, #1d243300 70%),
+    radial-gradient(50vw 50vw at 90% 95%, #251d2f 0%, #251d2f00 70%),
+    #0b0d11;
+  --lg-surface: rgba(34, 38, 46, .22);
+  --lg-surface-strong: rgba(34, 38, 46, .6);
+  --lg-surface-solid: #22262e;
+  --lg-surface-dim: rgba(34, 38, 46, .1);
+  --lg-sidebar: rgba(34, 38, 46, .22);
+  --lg-control: rgba(34, 38, 46, .3);
+  --lg-banner: linear-gradient(135deg, rgba(30, 36, 48, .75), rgba(24, 28, 38, .62));
   --lg-hover: rgba(255, 255, 255, .08);
   --lg-active: rgba(255, 255, 255, .14);
-  --lg-tint: rgba(10, 132, 255, .14);
-  --lg-tint-solid: #1b2a40;
+  --lg-tint: rgba(203, 213, 225, .12);
+  --lg-tint-solid: #22262e;
   --lg-stroke: rgba(255, 255, 255, .14);
   --lg-stroke-soft: rgba(255, 255, 255, .1);
-  --lg-stroke-strong: rgba(100, 180, 255, .45);
+  --lg-stroke-strong: rgba(203, 213, 225, .4);
   --lg-highlight: rgba(255, 255, 255, .16);
   --lg-lowlight: rgba(0, 0, 0, .3);
   --lg-shadow-color: rgba(0, 0, 0, .4);
@@ -754,11 +754,12 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
   --lg-shadow-hover: 0 16px 44px rgba(0, 0, 0, .55);
   --lg-sheen: linear-gradient(135deg, rgba(255, 255, 255, .1) 0%, rgba(255, 255, 255, 0) 40%);
   --lg-deco: rgba(255, 255, 255, .05);
-  --lg-accent: #0a84ff;
-  --lg-accent-text: #6cb6ff;
-  --lg-accent-glow: rgba(10, 132, 255, .45);
-  --lg-text-soft: #b6bfd0;
-  --ink: #eef2fa;
+  --lg-accent: #cbd5e1;
+  --lg-accent-ink: #0f141b;
+  --lg-accent-text: #e2e8f0;
+  --lg-accent-glow: rgba(203, 213, 225, .3);
+  --lg-text-soft: #b3bcc8;
+  --ink: #eef1f5;
 }
 
 /* schwebende Sidebar */
@@ -1037,3 +1038,92 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 :root[data-theme="dark"] .video-list .summary-text a { color: #b8cbb5; text-decoration-color: #56614f; }
 :root[data-theme="dark"] .video-intro a:hover,
 :root[data-theme="dark"] .video-list .summary-text a:hover { color: var(--orange); text-decoration-color: currentColor; }
+
+/* ==========================================================================
+   Fächerfarben – jedes Fach hat eine eigene Farbe (Karten auf der Startseite
+   und Punkte im Menü der Fachübersicht). Gesetzt über data-subject.
+   --subject = Flächen-/Punktfarbe, --subject-text = Pfeil (kontrastreicher).
+   ========================================================================== */
+[data-subject="geschichte"]   { --subject: #8b4513; --subject-text: #7a3e12; --boost: 1.45; }
+[data-subject="chemie"]       { --subject: #166534; --subject-text: #166534; }
+[data-subject="geographie"]   { --subject: #6b7280; --subject-text: #4b5563; }
+[data-subject="biologie"]     { --subject: #84cc16; --subject-text: #4d7c0f; }
+[data-subject="mathe"]        { --subject: #dc2626; --subject-text: #b91c1c; }
+[data-subject="physiksp"]     { --subject: #ffd60a; --subject-text: #8a6d00; }
+[data-subject="deutsch"]      { --subject: #c68b4e; --subject-text: #8a5a2b; --boost: 1.8; }
+:root[data-theme="dark"] [data-subject="geschichte"] { --subject: #b0713a; --subject-text: #e0a96d; }
+:root[data-theme="dark"] [data-subject="chemie"]     { --subject: #23864a; --subject-text: #74d39a; }
+:root[data-theme="dark"] [data-subject="geographie"] { --subject: #8b929e; --subject-text: #c2c7d0; }
+:root[data-theme="dark"] [data-subject="biologie"]   { --subject: #84cc16; --subject-text: #a3e635; }
+:root[data-theme="dark"] [data-subject="mathe"]      { --subject: #ef4444; --subject-text: #f87171; }
+:root[data-theme="dark"] [data-subject="physiksp"]   { --subject: #ffd60a; --subject-text: #ffe14d; }
+:root[data-theme="dark"] [data-subject="deutsch"]    { --subject: #d29a5c; --subject-text: #e8c08f; }
+
+/* Karten */
+:root[data-theme] .subject-card[data-subject] {
+  border-color: color-mix(in srgb, var(--subject) calc(60% * var(--boost, 1)), transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--subject) calc(40% * var(--boost, 1)), transparent) 0%, color-mix(in srgb, var(--subject) calc(18% * var(--boost, 1)), transparent) 70%), var(--lg-surface);
+}
+:root[data-theme="dark"] .subject-card[data-subject] {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--subject) calc(25% * var(--boost, 1)), transparent) 0%, color-mix(in srgb, var(--subject) calc(7% * var(--boost, 1)), transparent) 65%), var(--lg-surface);
+}
+:root[data-theme] .subject-card[data-subject].is-disabled {
+  border-color: color-mix(in srgb, var(--subject) calc(40% * var(--boost, 1)), transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--subject) calc(24% * var(--boost, 1)), transparent) 0%, color-mix(in srgb, var(--subject) calc(8% * var(--boost, 1)), transparent) 70%), var(--lg-surface-dim);
+}
+:root[data-theme="dark"] .subject-card[data-subject].is-disabled {
+  border-color: color-mix(in srgb, var(--subject) calc(30% * var(--boost, 1)), transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--subject) calc(14% * var(--boost, 1)), transparent) 0%, color-mix(in srgb, var(--subject) calc(3% * var(--boost, 1)), transparent) 65%), var(--lg-surface-dim);
+}
+:root[data-theme] .subject-card[data-subject][href]:hover,
+:root[data-theme] .subject-card[data-subject][href]:focus-visible { border-color: color-mix(in srgb, var(--subject) min(100%, calc(85% * var(--boost, 1))), transparent); }
+:root[data-theme] .subject-card[data-subject] .subject-card-arrow { color: var(--subject-text); }
+
+/* Menüpunkte der Fachübersicht: farbiger Punkt vor dem Fach */
+.nav-link[data-subject]::before {
+  content: "";
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--subject);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--subject) 15%, transparent);
+}
+
+/* Französisch: Regenbogen im Stil der Pride-Flagge */
+[data-subject="franzoesisch"] {
+  --rainbow: #e40303, #ff8c00, #ffed00, #008026, #24408e, #732982;
+  --rainbow-stripes: linear-gradient(180deg, #e40303 0 16.67%, #ff8c00 16.67% 33.33%, #ffed00 33.33% 50%, #008026 50% 66.67%, #24408e 66.67% 83.33%, #732982 83.33%);
+}
+:root[data-theme] .subject-card[data-subject="franzoesisch"] {
+  border-color: transparent;
+  background:
+    linear-gradient(180deg, #e4030352 0 16.67%, #ff8c0059 16.67% 33.33%, #ffed0073 33.33% 50%, #00802652 50% 66.67%, #24408e4d 66.67% 83.33%, #7329824d 83.33%),
+    var(--lg-surface);
+}
+:root[data-theme="dark"] .subject-card[data-subject="franzoesisch"] {
+  background:
+    linear-gradient(180deg, #e4030340 0 16.67%, #ff8c0040 16.67% 33.33%, #ffed0036 33.33% 50%, #00802645 50% 66.67%, #24408e55 66.67% 83.33%, #73298255 83.33%),
+    var(--lg-surface);
+}
+:root[data-theme] .subject-card[data-subject="franzoesisch"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(90deg, var(--rainbow));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+:root[data-theme] .subject-card[data-subject="franzoesisch"][href]:hover { border-color: transparent; }
+:root[data-theme] .subject-card[data-subject="franzoesisch"] .subject-card-arrow {
+  background: linear-gradient(90deg, var(--rainbow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+.nav-link[data-subject="franzoesisch"]::before { background: var(--rainbow-stripes); box-shadow: 0 0 0 3px #7329821f; }
