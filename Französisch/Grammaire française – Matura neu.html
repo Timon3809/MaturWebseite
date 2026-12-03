@@ -270,6 +270,74 @@ small{font-size:.8em}
 .ctab ul{list-style:none;margin:0;padding:0;font-size:.93rem;line-height:1.55}
 .ctab .pr{color:var(--muted);font-size:.8rem}
 #vpanel{scroll-margin-top:calc(var(--stick-top) + 12px)}
+/* Videos */
+.vid-sec{margin-top:48px;scroll-margin-top:calc(var(--stick-top) + 12px)}
+.vid-sec > h2{font-size:1.5rem;margin:0 0 4px}
+.vid-sec > .hint{color:var(--muted);margin:0 0 12px}
+.vid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.vid{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.vid:hover{border-color:var(--accent)}
+.vid-play{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--bad);color:#fff;font-size:.8rem;padding-left:2px}
+.vid-body{display:flex;flex-direction:column;gap:3px;min-width:0}
+.vid-t{font-weight:700;font-size:.93rem;line-height:1.3}
+.vid-d{font-size:.84rem;color:var(--muted);line-height:1.35}
+.vid-l{margin-left:auto;flex:none;font-family:var(--f-mono);font-size:.7rem;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--muted)}
+
+/* Merkblatt */
+.wrap-wide{max-width:1120px}
+.mb-head{border-bottom:0;padding-bottom:6px}
+.mb-tbl table{font-size:.9rem}
+.mb-tbl thead th{position:sticky;top:0}
+.mb-g th{background:var(--paper);font-family:var(--f-mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);padding:14px 12px 6px;border-top:1px solid var(--line)}
+.mb-tbl tbody:first-of-type .mb-g th{border-top:0}
+.tbl .mb-name{min-width:150px;background:transparent;border-bottom:0;vertical-align:top;padding-top:9px}
+.mb-tbl b,.mb-card b{background:none;padding:0;font-weight:700}
+.mb-tbl tbody tr:not(.mb-g) td,.mb-tbl tbody tr:not(.mb-g) th{border-top:1px solid var(--line)}
+.mb-name a{display:block;font-family:var(--f-display);font-weight:650;font-size:1.02rem;color:var(--ink);text-decoration:none}
+.mb-name a:hover{color:var(--accent);text-decoration:underline}
+.mb-name small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+.mb-tbl td{min-width:120px}
+.mb-tbl td:nth-child(2){max-width:250px}
+.mb-ends{font-family:var(--f-mono);font-size:.8rem;white-space:nowrap}
+.mb-end{display:grid;grid-template-columns:auto;gap:0;margin-bottom:5px}
+.mb-end:last-child{margin-bottom:0}
+.mb-lbl{font-family:var(--f-body);font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.mb-sg,.mb-pl{color:var(--accent)}
+.mb-none{color:var(--muted)}
+.mb-bsp{font-style:italic}
+.mb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:16px}
+.mb-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.9rem}
+.mb-card h2{font-size:1.08rem;margin:0 0 8px}
+.mb-card p{margin:6px 0}
+.mb-card ul{margin:0;padding-left:1.1em;display:grid;gap:5px}
+.mb-mini{border-collapse:collapse;width:100%;font-size:.86rem}
+.mb-mini td{padding:3px 4px;border-top:1px solid var(--line);vertical-align:top}
+.mb-mini tr:first-child td{border-top:0}
+.mb-mini td:nth-child(2){color:var(--muted)}
+.mb-sub{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:8px 0 2px !important}
+.mb-stems{font-size:.86rem;line-height:1.6}
+.mb-note{font-size:.84rem;color:var(--muted)}
+@media (max-width: 760px){
+  .mb-tbl{border:0;background:transparent}
+  .mb-tbl table,.mb-tbl tbody,.mb-tbl tr,.mb-tbl th,.mb-tbl td{display:block;width:100%}
+  .mb-tbl thead{display:none}
+  .mb-tbl tr:not(.mb-g){background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  .mb-tbl td{border:0;padding:3px 0;max-width:none !important;white-space:normal}
+  .mb-tbl td::before{content:attr(data-l);display:block;font-family:var(--f-body);font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .mb-name{padding:0 0 4px}
+  .mb-g th{padding:14px 2px 6px;border:0}
+}
+@media print{
+  .side,.topbar,.toc,.hero-actions{display:none !important}
+  .app{display:block}
+  .main{padding:0}
+  body{background:#fff;color:#000;font-size:9.5pt}
+  .wrap-wide{max-width:none}
+  .mb-tbl,.mb-card{border-color:#bbb;background:#fff}
+  .mb-tbl tr,.mb-card{break-inside:avoid}
+  .mb-tbl thead th{position:static}
+  a{color:#000}
+}
 .result{margin-top:18px;padding:16px 18px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
 .result:empty{display:none}
 
@@ -315,6 +383,7 @@ small{font-size:.8em}
     <a class="brand" href="#start"><span class="brand-mark" aria-hidden="true">Fr</span><span class="brand-t">Grammaire française<small>für die Schweizer Matura</small></span></a>
     <nav aria-label="Themen">
       <a class="navlink" href="#start" data-id="start"><span class="n">⌂</span><span class="nt">Übersicht</span></a>
+      <a class="navlink" href="#merkblatt" data-id="merkblatt"><span class="n">▤</span><span class="nt">Merkblatt<small>Alle Zeitformen auf einen Blick</small></span></a>
       <p class="nav-label">Themen</p>
       <ul class="topicnav" id="topicnav"></ul>
       <p class="nav-label">Training</p>
@@ -338,8 +407,8 @@ function LIST(items){ return `<ul class="list" lang="fr">${items.map(i=>`<li>${i
 /* ===== Thema 1: Les temps du passé ===== */
 TOPICS.push({
 id:"temps-du-passe", fr:"Les temps du passé", de:"Die Vergangenheitszeiten",
-chips:["Passé composé","Imparfait","Plus-que-parfait","Passé simple","Accord du participe"],
-intro:"Im Französischen erzählst du mit mehreren Zeiten gleichzeitig: Das <i>passé composé</i> treibt die Handlung voran, das <i>imparfait</i> malt den Hintergrund, das <i>plus-que-parfait</i> blickt noch weiter zurück. Das <i>passé simple</i> musst du in literarischen Texten erkennen.",
+chips:["Passé composé","Imparfait","Plus-que-parfait","Accord du participe"],
+intro:"Im Französischen erzählst du mit mehreren Zeiten gleichzeitig: Das <i>passé composé</i> treibt die Handlung voran, das <i>imparfait</i> malt den Hintergrund, das <i>plus-que-parfait</i> blickt noch weiter zurück.",
 html:`
 ${H("Passé composé: Bildung")}
 <p>Hilfsverb <b>avoir</b> oder <b>être</b> im Präsens + <b>participe passé</b> (Partizip Perfekt).</p>
@@ -400,14 +469,7 @@ ${EX([
 ["Elle était fatiguée parce qu'elle n'<b>avait</b> pas <b>dormi</b>.","Sie war müde, weil sie nicht geschlafen hatte."],
 ["Ils <b>étaient partis</b> avant midi.","Sie waren vor Mittag abgereist."]])}
 
-${H("Passé simple (erkennen)")}
-<p>Das <i>passé simple</i> ist die literarische Erzählzeit und entspricht in der Bedeutung dem <i>passé composé</i>. Du musst es in Texten <b>erkennen</b>, meist in der 3. Person.</p>
-${TBL(["Typ","Endungen","Beispiel"],[
-["-er-Verben","-ai, -as, -a, -âmes, -âtes, -èrent","il parl<b>a</b>, ils parl<b>èrent</b>"],
-["-ir / -re-Verben","-is, -is, -it, -îmes, -îtes, -irent","il fin<b>it</b>, ils prirent"],
-["viele -oir-Verben","-us, -us, -ut, -ûmes, -ûtes, -urent","il voul<b>ut</b>, ils purent"]])}
-${LIST(["être → il fut / ils furent","avoir → il eut / ils eurent","faire → il fit","venir → il vint / ils vinrent","prendre → il prit","mettre → il mit","voir → il vit","dire → il dit","pouvoir → il put","savoir → il sut","naître → il naquit","mourir → il mourut","vivre → il vécut","écrire → il écrivit"])}
-${BOX("warn","Achtung","<p><span lang=\"fr\">il vit</span> kann <i>passé simple</i> von <b>voir</b> (er sah) oder Präsens von <b>vivre</b> (er lebt) sein. Der Kontext entscheidet.</p>")}
+${BOX("rule","Gut zu wissen: das passé simple","<p>In Romanen und Märchen begegnet dir manchmal noch eine weitere Vergangenheitszeit, das <i>passé simple</i> (<span lang=\"fr\">il fut, il fit, elle partit</span>). Es bedeutet dasselbe wie das passé composé. Für die Matur musst du es nicht können.</p>")}
 `,
 ex:[
 {t:"fill",q:"Hier soir, nous ___ (aller) au cinéma.",a:["sommes allés","sommes allées"],h:"<i>aller</i> bildet das passé composé mit <b>être</b>; das Partizip wird an <i>nous</i> angeglichen (Plural)."},
@@ -420,9 +482,9 @@ ex:[
 {t:"mc",q:"Elle ___ les mains avant le repas.",o:["s'est lavé","s'est lavée","a lavé","s'est lavés"],c:0,h:"Das COD <i>les mains</i> steht <b>nach</b> dem Verb, <i>se</i> ist hier indirektes Objekt → keine Angleichung."},
 {t:"mc",q:"Ils ___ la valise au grenier.",o:["sont montés","ont monté","sont monté","ont montés"],c:1,h:"<i>monter</i> mit direktem Objekt (la valise) → avoir. Das COD steht danach → keine Angleichung."},
 {t:"fill",q:"Ces chaussures ? Je les ai ___ (acheter) hier.",a:["achetées"],h:"<i>les</i> (= ces chaussures, f. Pl.) steht vor avoir → Angleichung."},
-{t:"mc",q:"« Le roi mourut en 1715. » Welche Form ist <i>mourut</i>?",o:["passé simple von mourir","imparfait von mourir","passé simple von mûrir","présent von mourir"],c:0,h:"Die Endung <i>-ut</i> zeigt das passé simple; <i>mourir → il mourut</i>."},
+{t:"mc",q:"Quand nous sommes arrivés, le film ___ depuis dix minutes.",o:["avait commencé","a commencé","commençait","commence"],c:0,h:"Der Film hatte vor unserer Ankunft begonnen → plus-que-parfait."},
 {t:"fill",q:"Elles se sont ___ (téléphoner) hier soir.",a:["téléphoné"],h:"<i>téléphoner <b>à</b> qn</i>: <i>se</i> ist indirektes Objekt → keine Angleichung."},
-{t:"mc",q:"Pendant que je ___ mes devoirs, ma sœur est rentrée.",o:["faisais","ai fait","avais fait","fis"],c:0,h:"Bereits laufende Handlung (<i>pendant que</i>) → imparfait."}
+{t:"mc",q:"Pendant que je ___ mes devoirs, ma sœur est rentrée.",o:["faisais","ai fait","avais fait","fasse"],c:0,h:"Bereits laufende Handlung (<i>pendant que</i>) → imparfait."}
 ]});
 
 /* ===== Thema 2: Futur et conditionnel ===== */
@@ -483,7 +545,7 @@ ex:[
 {t:"fill",q:"Tu ___ (devoir) me le dire plus tôt ! (Vorwurf)",a:["aurais dû"],h:"Vorwurf über die Vergangenheit → conditionnel passé von <i>devoir</i>."},
 {t:"mc",q:"Elle m'a promis qu'elle ___.",o:["viendra","viendrait","vienne","venait"],c:1,h:"Zukunft aus Sicht der Vergangenheit → conditionnel présent."},
 {t:"fill",q:"Nous ___ (voir) bien ce qui se passera.",a:["verrons"],h:"<i>voir → verr-</i>."},
-{t:"mc",q:"Welche Form ist conditionnel présent?",o:["je parlerai","je parlerais","je parlais","je parlai"],c:1,h:"Futurstamm (<i>parler-</i>) + Imparfait-Endung (<i>-ais</i>)."}
+{t:"mc",q:"Welche Form ist conditionnel présent?",o:["je parlerai","je parlerais","je parlais","je parle"],c:1,h:"Futurstamm (<i>parler-</i>) + Imparfait-Endung (<i>-ais</i>)."}
 ]});
 
 /* ===== Thema 3: Phrases hypothétiques ===== */
@@ -1165,7 +1227,7 @@ ex:[
 const WHY = {
 "temps-du-passe":[
  "Immer, wenn du über Vergangenes schreibst oder sprichst: Erlebnisse, Zusammenfassungen, Erzählungen im Aufsatz.",
- "Bei der Lektüre: Romane und Novellen sind im passé simple und imparfait geschrieben.",
+ "Im Textverständnis: Erzählungen wechseln ständig zwischen Vorder- und Hintergrund, und die Zeiten zeigen dir, was was ist.",
  "Im Deutschen gibt es diese Unterscheidung nicht: „ich ging“ kann passé composé oder imparfait sein. Deshalb ist die Wahl der Zeit eine der häufigsten Fehlerquellen."],
 "futur-conditionnel":[
  "Für Pläne, Prognosen und Versprechen (Futur) und für alles Hypothetische, Höfliche oder Unsichere (Conditionnel).",
@@ -1321,9 +1383,9 @@ fix:{
 7:{w:[null,"Keine Angleichung: Das direkte Objekt les mains steht nach dem Verb.","Reflexive Verben bilden das passé composé mit être.","Subjekt ist elle (Singular), und das COD steht danach → keine Angleichung."]},
 8:{w:["Mit direktem Objekt (la valise) bildet monter das passé composé mit avoir.",null,"Mit direktem Objekt bildet monter das passé composé mit avoir.","Das COD steht nach dem Verb → keine Angleichung."]},
 9:{f:{"acheté":"les (= ces chaussures) steht vor avoir → Angleichung: achetées.","achetés":"chaussures ist feminin → achetées.","achetée":"chaussures ist Plural → achetées."}},
-10:{w:[null,"Das imparfait von mourir wäre mourait.","mûrir (reifen) hätte im passé simple mûrit.","Das Präsens wäre meurt."]},
+10:{w:[null,"Das passé composé passt nicht: Der Film hatte schon vor unserer Ankunft begonnen → plus-que-parfait.","Das imparfait beschreibt einen Hintergrund. Der Film hatte aber schon vor unserer Ankunft begonnen → plus-que-parfait.","Die Geschichte spielt in der Vergangenheit."]},
 11:{f:{"téléphonées":"téléphoner à qn: se ist indirektes Objekt → keine Angleichung.","téléphonés":"téléphoner à qn: se ist indirektes Objekt → keine Angleichung.","téléphonée":"téléphoner à qn: se ist indirektes Objekt → keine Angleichung."}},
-12:{w:[null,"Die Hausaufgaben liefen noch, als die Schwester kam (pendant que) → imparfait.","Plus-que-parfait wäre eine Vorvergangenheit; hier laufen die Handlungen gleichzeitig.","Das passé simple ist literarisch und beschreibt keine laufende Handlung."]}
+12:{w:[null,"Die Hausaufgaben liefen noch, als die Schwester kam (pendant que) → imparfait.","Plus-que-parfait wäre eine Vorvergangenheit; hier laufen die Handlungen gleichzeitig.","Das ist subjonctif; pendant que verlangt den Indikativ."]}
 },
 add:[
 {t:"fill",q:"Ce matin, je ___ (se lever) à six heures.",a:["me suis levé","me suis levée"],h:"Einmalige Handlung → passé composé; reflexive Verben mit être.",f:{"me levais":"Einmalige Handlung an einem bestimmten Morgen → passé composé.","ai levé":"Reflexive Verben bilden das passé composé mit être.","me suis lever":"Nach dem Hilfsverb steht das Partizip (levé), nicht der Infinitiv."}},
@@ -1332,8 +1394,8 @@ add:[
 {t:"fill",q:"Elle était triste parce qu'elle ___ (perdre) son chat la veille.",a:["avait perdu"],h:"Die Handlung liegt vor einer anderen vergangenen Handlung → plus-que-parfait.",f:{"a perdu":"Der Verlust geschah vor der Traurigkeit (la veille) → plus-que-parfait.","perdait":"Abgeschlossene Handlung vor einer anderen vergangenen Handlung → plus-que-parfait."}},
 {t:"fill",q:"Les fleurs que tu m'as ___ (offrir) sont magnifiques.",a:["offertes"],h:"Das COD que (= les fleurs) steht vor avoir → Angleichung.",f:{"offert":"Das COD que (= les fleurs, f. Pl.) steht vor avoir → offertes.","offerts":"fleurs ist feminin → offertes.","offri":"Das Partizip von offrir ist offert."}},
 {t:"fill",q:"Nous ___ (recevoir) ta lettre hier.",a:["avons reçu"],h:"Einmaliges Ereignis → passé composé. Partizip von recevoir: reçu.",f:{"avons recevu":"Das Partizip von recevoir ist unregelmässig: reçu.","recevions":"Einmaliges Ereignis (hier) → passé composé."}},
-{t:"mc",q:"Ils ___ quand je suis arrivé.",o:["dormaient","ont dormi","dormirent","dorment"],c:0,h:"Bereits laufende Handlung → imparfait.",w:[null,"Das Schlafen lief bereits, als ich ankam → imparfait.","Das passé simple ist literarisch und beschreibt keine laufende Handlung.","Die Geschichte spielt in der Vergangenheit."]},
-{t:"mc",q:"« Elle fit ses valises et partit. » Welche Zeit ist das?",o:["passé simple","présent","imparfait","plus-que-parfait"],c:0,h:"fit (faire) und partit (partir) sind Formen des passé simple.",w:[null,"Das Präsens wäre « elle fait … et part ».","Das imparfait wäre « elle faisait … ».","Das plus-que-parfait wäre « elle avait fait … »."]},
+{t:"mc",q:"Ils ___ quand je suis arrivé.",o:["dormaient","ont dormi","avaient dormi","dorment"],c:0,h:"Bereits laufende Handlung → imparfait.",w:[null,"Das Schlafen lief bereits, als ich ankam → imparfait.","Das plus-que-parfait hiesse, dass sie schon fertig geschlafen hatten. Sie schliefen aber noch.","Die Geschichte spielt in der Vergangenheit."]},
+{t:"fill",q:"Il ___ (neiger) quand nous sommes sortis de la maison.",a:["neigeait"],h:"Wetter als Hintergrund einer neu einsetzenden Handlung → imparfait.",f:{"a neigé":"Das Wetter ist hier Hintergrund für das Hinausgehen → imparfait.","neigait":"Vor a bleibt das e, damit das g weich klingt: neigeait."}},
 {t:"tr",q:"Setze ins passé composé:",s:"Elle sort avec ses amies.",a:["Elle est sortie avec ses amies"],h:"sortir ohne direktes Objekt → être; Angleichung an elle.",f:{"elle a sorti avec ses amies":"sortir ohne direktes Objekt bildet das passé composé mit être.","elle est sorti avec ses amies":"Mit être wird an elle angeglichen: sortie."}}
 ]},
 
@@ -1347,7 +1409,7 @@ fix:{
 7:{w:[null,"Das futur antérieur passt nicht: Die unbestätigte Information betrifft die Vergangenheit → conditionnel passé.","Diese Form gibt es nicht.","Das plus-que-parfait würde die Information als sicher darstellen."]},
 8:{f:{"devrais":"Der Vorwurf betrifft die Vergangenheit (plus tôt) → conditionnel passé: aurais dû.","as dû":"Ohne Conditionnel klingt es nicht nach Vorwurf: aurais dû."}},
 9:{w:["Nach einem Einleitungsverb in der Vergangenheit wird das Futur zum Conditionnel.",null,"promettre que steht mit Indikativ, nicht mit subjonctif.","Das imparfait würde Gleichzeitigkeit ausdrücken, nicht Zukunft."]},
-11:{w:["Das ist futur simple (Endung -ai).",null,"Das ist imparfait (ohne r vor der Endung).","Das ist passé simple."]}
+11:{w:["Das ist futur simple (Endung -ai).",null,"Das ist imparfait (ohne r vor der Endung).","Das ist Präsens."]}
 },
 add:[
 {t:"fill",q:"Si tu veux, je t'___ (appeler) demain matin.",a:["appellerai"],h:"appeler verdoppelt im Futur das l.",f:{"appelerai":"appeler verdoppelt im Futur das l: appellerai.","appellerais":"Nach si + présent steht im Hauptsatz das Futur (ohne s)."}},
@@ -1623,6 +1685,70 @@ add:[
 {t:"mc",q:"Wie sagt man natürlich: „Hier wird Deutsch gesprochen.“?",o:["Ici, on parle allemand.","Ici, l'allemand est parlé par on.","Ici, est parlé allemand.","Ici, parle-t-on allemand."],c:0,h:"Statt Passiv: on + Aktiv.",w:[null,"on kann nie Urheber mit par sein.","Ein Passivsatz braucht ein Subjekt.","Das ist eine Frage, keine Aussage."]}
 ]}
 };
+/* ===== YouTube-Videos pro Thema ===== */
+const VIDEOS = {
+"temps-du-passe":[
+ {t:"Unterschied Passé composé und Imparfait – Beste Erklärung",id:"pqw9oOgl6xQ",l:"DE",d:"Wann imparfait, wann passé composé, ausführlich erklärt."},
+ {t:"Imparfait oder Passé composé?",id:"e_da0JmrGl0",l:"DE",d:"Schritt für Schritt an einem typischen Prüfungs-Lückentext."},
+ {t:"Plus-que-parfait – Einfach besser erklärt!",id:"i-uo18Jqs3o",l:"DE",d:"Bildung und Gebrauch der Vorvergangenheit."},
+ {t:"When the past participle agrees – Passé composé with avoir",id:"53Zl79_stIE",l:"EN",d:"Angleichung des Partizips bei avoir (COD vor dem Verb)."}
+],
+"futur-conditionnel":[
+ {t:"Futur simple mit Tricks schnell und einfach lernen!",id:"CBCGQziVw6A",l:"DE",d:"Bildung, auch bei unregelmässigen Verben."},
+ {t:"Conditionnel présent",id:"0CgL9HEwpIU",l:"DE",d:"Bildung und Gebrauch, aufbauend auf dem futur simple."},
+ {t:"Conditionnel passé / Si-Satz 3 – Einfach besser erklärt!",id:"1OY1OQWitgk",l:"DE",d:"Konditional der Vergangenheit und irrealer Bedingungssatz."}
+],
+"phrases-hypothetiques":[
+ {t:"Zeitenfolge im Si-Satz – realer und irrealer Bedingungssatz",id:"TBOe47vzudw",l:"DE",d:"Die drei Typen und ihre typischen Fallen."},
+ {t:"Übung zur Zeitenfolge im Si-Satz",id:"k7FZolfds3Q",l:"DE",d:"Regeln wiederholen und an typischen Sätzen anwenden."},
+ {t:"Conditionnel passé / Si-Satz 3",id:"1OY1OQWitgk",l:"DE",d:"Der irreale Bedingungssatz der Vergangenheit."}
+],
+"subjonctif":[
+ {t:"Subjonctif (Teil 1) – Bildung",id:"yExhj488kKs",l:"DE",d:"Regelmässige und unregelmässige Formen, erster Überblick zum Gebrauch."},
+ {t:"Subjonctif (3) – die Auslöser",id:"w1zZdaAlPY4",l:"DE",d:"Nach welchen Verben und Ausdrücken der subjonctif steht."},
+ {t:"Subjonctif oder Indicatif – Übung",id:"WeH0Kt31L2Q",l:"DE",d:"Einsetzübung mit Erklärung jeder Lösung."}
+],
+"gerondif-participe":[
+ {t:"Gérondif – einfach besser erklärt!",id:"tmb9Sjkc0jg",l:"DE",d:"Bildung, unregelmässige Formen und Gebrauch."},
+ {t:"Übung zum französischen Gérondif",id:"_CLnz99FBQA",l:"DE",d:"Satz für Satz, mit den typischen Fallen."},
+ {t:"Gérondif et participe présent : quelles différences ?",id:"jUctuJYt05A",l:"FR",d:"Der Unterschied zwischen den beiden Formen, auf Französisch."}
+],
+"imperatif":[
+ {t:"Der Imperativ im Französischen",id:"LXeI9pzzK2E",l:"DE",d:"Bildung der Befehlsform und worauf du achten musst."},
+ {t:"Imperativ mit Pronomen – einfach besser erklärt!",id:"OpJ8G0yAqEI",l:"DE",d:"Stellung der Pronomen beim bejahten und verneinten Imperativ."},
+ {t:"Übung zum Imperativ mit Pronomen",id:"5Mk_uuT4TqI",l:"DE",d:"Alle Hürden Schritt für Schritt geübt."}
+],
+"pronoms":[
+ {t:"Direkte und indirekte Objektpronomen im Französischen",id:"DKPbBXgmUoU",l:"DE",d:"le, la, les / lui, leur: Gebrauch und Stellung."},
+ {t:"Übung zu den Pronomen y und en",id:"CH8LOjA-Qkk",l:"DE",d:"Wann y, wann en und wo sie im Satz stehen."},
+ {t:"Direct, indirect object pronouns, y and en together",id:"K066-1c-48Q",l:"EN",d:"Reihenfolge bei zwei Pronomen."}
+],
+"adjectifs-adverbes":[
+ {t:"Französische Adverbien richtig bilden (Teil 1)",id:"bDlulgkOh3w",l:"DE",d:"Die Bildung auf -ment und die Sonderfälle."},
+ {t:"Französische Adverbien richtig gebrauchen (Teil 2)",id:"P86yKIu93Vg",l:"DE",d:"Gebrauch und Stellung der Adverbien."},
+ {t:"Adjektiv oder Adverb – was brauchst du wann?",id:"YLKu8qKcTOI",l:"DE",d:"Der Unterschied an einfachen Beispielen."}
+],
+"negation":[
+ {t:"Verneinungen (I): ne … pas / ne … plus / ne … pas encore",id:"oDZq74U8je8",l:"DE",d:"Die Grundformen der Verneinung."},
+ {t:"Verneinungen (III): ne … personne / ne … aucun",id:"RFf7kO2EyvE",l:"DE",d:"Stellung von personne und aucun."},
+ {t:"La négation en français : pas, jamais, rien, personne, ne … que",id:"InDSNE_egpc",l:"FR",d:"Alle Verneinungen mit Beispielen, auf Französisch."}
+],
+"propositions":[
+ {t:"Relativpronomen qui, que, où – einfach besser erklärt!",id:"_aiszePpib0",l:"DE",d:"Gebrauch der drei wichtigsten Relativpronomen."},
+ {t:"Die Relativpronomen dont / duquel, de laquelle / de qui",id:"9tGYlwzJ33M",l:"DE",d:"Die schwierigen Relativpronomen an einfachen Beispielen."},
+ {t:"Subjonctif nach Konjunktionen",id:"uUIk6ix_w0k",l:"DE",d:"Welche Konjunktionen den subjonctif auslösen."},
+ {t:"The French relative pronouns qui, que, dont, où and lequel",id:"qDlBFrgIUKI",l:"EN",d:"Alle Relativpronomen in einem Video."}
+],
+"discours-indirect":[
+ {t:"Indirekte Rede und Frage – Einfach besser erklärt!",id:"8MzAqgrgaCY",l:"DE",d:"Mit que, si und Fragewörtern: was sich ändert."},
+ {t:"Die Zeitenfolge in der indirekten Rede und Frage der Vergangenheit",id:"0TfFPREHvOk",l:"DE",d:"Zeitverschiebung und Anpassung der Zeitangaben."},
+ {t:"Indirekte Rede und indirekte Frage mit Zeitenverschiebung",id:"Ib0FVg3IVEU",l:"DE",d:"Ausführliche Erklärung der Zeitenverschiebung."}
+],
+"passif":[
+ {t:"Das französische Passiv – Bildung und Gebrauch",id:"M1crHANTHWg",l:"DE",d:"Mit den gebräuchlichen Alternativen on und se."},
+ {t:"Passiv Französisch",id:"ouhzhksMOkI",l:"DE",d:"Bildung und Verwendung im Überblick."}
+]
+};
 /* ===== Unregelmässige Verben =====
    p: Präsens (je, tu, il, nous, vous, ils) · pp: participe passé · aux: Hilfsverb
    fut: Futur-/Conditionnel-Stamm · s1/s2: Subjonctif-Stämme (je/tu/il/ils bzw. nous/vous)
@@ -1670,6 +1796,116 @@ const VERBS = [
 {inf:"falloir",de:"nötig sein (il faut)",p:[null,null,"faut",null,null,null],pp:"fallu",aux:"avoir",fut:"faudr",subj:[null,null,"faille",null,null,null],impf:"fall",ps:"fallut",imp:null,imps:1},
 {inf:"pleuvoir",de:"regnen",p:[null,null,"pleut",null,null,null],pp:"plu",aux:"avoir",fut:"pleuvr",subj:[null,null,"pleuve",null,null,null],impf:"pleuv",ps:"plut",imp:null,imps:1}
 ];
+/* ===== Merkblatt: alle Zeitformen auf einen Blick ===== */
+const MB = [
+{g:"Gegenwart", rows:[
+ {fr:"Présent",de:"Präsens",link:"temps-du-passe",wann:"Was jetzt passiert, Gewohnheiten und allgemeine Wahrheiten.",
+  stamm:"Infinitiv ohne <b>-er / -ir / -re</b><br><small>finir: Plural mit <b>-iss-</b></small>",
+  end:[["-er","e · es · e","ons · ez · ent"],["-ir","is · is · it","issons · issez · issent"],["-re","s · s · –","ons · ez · ent"]],
+  bsp:"je parle, je finis, je vends"}
+]},
+{g:"Vergangenheit", rows:[
+ {fr:"Passé composé",de:"Perfekt",link:"temps-du-passe",wann:"Abgeschlossene, einmalige Handlung: Was ist passiert? (Vordergrund)",
+  stamm:"<b>avoir / être</b> im Präsens + participe passé",end:null,bsp:"j'ai parlé, je suis allé(e)"},
+ {fr:"Imparfait",de:"Imperfekt",link:"temps-du-passe",wann:"Beschreibung, Zustand, Gewohnheit oder laufende Handlung: Wie war es? (Hintergrund)",
+  stamm:"nous-Form ohne <b>-ons</b><br><small>nous parl<i>ons</i> → parl- · Ausnahme: être → ét-</small>",end:[["","ais · ais · ait","ions · iez · aient"]],bsp:"je parlais"},
+ {fr:"Plus-que-parfait",de:"Plusquamperfekt",link:"temps-du-passe",wann:"Vorvergangenheit: Was war schon vorher passiert?",
+  stamm:"<b>avoir / être</b> im Imparfait + participe passé",end:null,bsp:"j'avais parlé, j'étais allé(e)"}
+]},
+{g:"Zukunft", rows:[
+ {fr:"Futur proche",de:"nahe Zukunft",link:"futur-conditionnel",wann:"Was bald passiert oder fest geplant ist (v. a. mündlich).",
+  stamm:"<b>aller</b> im Präsens + Infinitiv",end:null,bsp:"je vais parler"},
+ {fr:"Futur simple",de:"Futur I",link:"futur-conditionnel",wann:"Zukunft, Vorhersage, Versprechen; auch nach <i>quand</i> mit Zukunftsbezug.",
+  stamm:"Infinitiv <small>(-re ohne e)</small><br><small>unregelmässig: ser-, aur-, ir-, fer-, pourr- …</small>",end:[["","ai · as · a","ons · ez · ont"]],bsp:"je parlerai"},
+ {fr:"Futur antérieur",de:"Futur II",link:"futur-conditionnel",wann:"In der Zukunft abgeschlossen, bevor etwas anderes passiert.",
+  stamm:"<b>avoir / être</b> im Futur + participe passé",end:null,bsp:"j'aurai parlé"}
+]},
+{g:"Modi", rows:[
+ {fr:"Conditionnel présent",de:"Konditional I",link:"futur-conditionnel",wann:"Höflichkeit, Wunsch, Ratschlag, Hypothese (si-Satz Typ 2), unbestätigte Info.",
+  stamm:"<b>Futurstamm</b>",end:[["","ais · ais · ait","ions · iez · aient"]],bsp:"je parlerais"},
+ {fr:"Conditionnel passé",de:"Konditional II",link:"futur-conditionnel",wann:"Bedauern, Vorwurf, verpasste Möglichkeit (si-Satz Typ 3).",
+  stamm:"<b>avoir / être</b> im Conditionnel + participe passé",end:null,bsp:"j'aurais parlé"},
+ {fr:"Subjonctif présent",de:"Subjonctif",link:"subjonctif",wann:"Nach que + Wille, Gefühl, Zweifel, Notwendigkeit und nach bien que, pour que, avant que …",
+  stamm:"ils-Form ohne <b>-ent</b><br><small>nous/vous: nous-Stamm · ils prenn<i>ent</i> → que je prenne</small>",end:[["","e · es · e","ions · iez · ent"]],bsp:"que je parle"},
+ {fr:"Subjonctif passé",de:"Subjonctif der Vergangenheit",link:"subjonctif",wann:"Wie subjonctif, wenn die Handlung schon abgeschlossen ist.",
+  stamm:"<b>avoir / être</b> im Subjonctif + participe passé",end:null,bsp:"que j'aie parlé"},
+ {fr:"Impératif",de:"Befehlsform",link:"imperatif",wann:"Aufforderung, Bitte, Ratschlag, Verbot.",
+  stamm:"Präsens von tu, nous, vous ohne Pronomen<br><small>-er-Verben: tu ohne -s</small>",end:null,bsp:"parle ! parlons ! parlez !"}
+]},
+{g:"Infinite Formen und Passiv", rows:[
+ {fr:"Participe passé",de:"Partizip Perfekt",link:"temps-du-passe",wann:"Für alle zusammengesetzten Zeiten und das Passiv.",
+  stamm:"Infinitiv ohne Endung",end:[["","-er → é · -ir → i · -re → u",""]],bsp:"parlé, fini, vendu"},
+ {fr:"Participe présent",de:"Partizip Präsens",link:"gerondif-participe",wann:"Ersetzt einen Relativ- oder Kausalsatz (schriftlich).",
+  stamm:"nous-Form ohne <b>-ons</b><br><small>Ausnahmen: étant, ayant, sachant</small>",end:[["","ant",""]],bsp:"parlant"},
+ {fr:"Gérondif",de:"Gerundium",link:"gerondif-participe",wann:"Gleiche Person tut zwei Dinge gleichzeitig; „indem“, „beim“.",
+  stamm:"<b>en</b> + participe présent",end:null,bsp:"en parlant"},
+ {fr:"Passif",de:"Passiv",link:"passif",wann:"Die Handlung oder das Objekt ist wichtiger als der Handelnde.",
+  stamm:"<b>être</b> in der gewünschten Zeit + participe passé <small>(angeglichen)</small>",end:null,bsp:"elle est invitée, elle a été invitée"}
+]}
+];
+
+function MERKBLATT_HTML(){
+  const ends = e => !e ? '<span class="mb-none">–</span>' : e.map(([lbl,sg,pl])=>`<div class="mb-end">${lbl?`<span class="mb-lbl">${lbl}</span>`:''}<span class="mb-sg">${sg}</span>${pl?`<span class="mb-pl">${pl}</span>`:''}</div>`).join('');
+  const body = MB.map(gr=>`<tbody><tr class="mb-g"><th colspan="5" scope="colgroup">${gr.g}</th></tr>${gr.rows.map(r=>`<tr>
+    <th scope="row" class="mb-name"><a href="#${r.link}" lang="fr">${r.fr}</a><small>${r.de}</small></th>
+    <td data-l="Wann?">${r.wann}</td>
+    <td data-l="Stamm / Bildung">${r.stamm}</td>
+    <td data-l="Endungen" lang="fr" class="mb-ends">${ends(r.end)}</td>
+    <td data-l="Beispiel" lang="fr" class="mb-bsp">${r.bsp}</td>
+  </tr>`).join('')}</tbody>`).join('');
+  return `<div class="wrap wrap-wide">
+  <header class="t-head mb-head">
+    <p class="t-nr">Merkblatt</p>
+    <h1>Alle Zeitformen auf einen Blick</h1>
+    <p class="lead">Name, Verwendung, Stamm und Endungen jeder Zeitform. Endungen stehen in der Reihenfolge <span lang="fr">je · tu · il</span> und darunter <span lang="fr">nous · vous · ils</span>. Ein Klick auf den Namen öffnet die ausführliche Erklärung.</p>
+  </header>
+  <div class="tbl mb-tbl"><table>
+    <thead><tr><th scope="col">Zeitform</th><th scope="col">Wann?</th><th scope="col">Stamm / Bildung</th><th scope="col">Endungen</th><th scope="col">Beispiel <small>(parler)</small></th></tr></thead>
+    ${body}
+  </table></div>
+
+  <div class="mb-grid">
+    <section class="mb-card">
+      <h2>Zusammengesetzte Zeiten</h2>
+      <p>Hilfsverb in der passenden Zeit + participe passé:</p>
+      <table class="mb-mini" lang="fr"><tbody>
+        <tr><td>Présent</td><td>→</td><td><b>passé composé</b></td><td>j'ai parlé</td></tr>
+        <tr><td>Imparfait</td><td>→</td><td><b>plus-que-parfait</b></td><td>j'avais parlé</td></tr>
+        <tr><td>Futur</td><td>→</td><td><b>futur antérieur</b></td><td>j'aurai parlé</td></tr>
+        <tr><td>Conditionnel</td><td>→</td><td><b>conditionnel passé</b></td><td>j'aurais parlé</td></tr>
+        <tr><td>Subjonctif</td><td>→</td><td><b>subjonctif passé</b></td><td>que j'aie parlé</td></tr>
+      </tbody></table>
+      <p class="mb-note"><b>être</b> bei Bewegungsverben (DR &amp; MRS VANDERTRAMP) und allen reflexiven Verben, dann Partizip angleichen: <span lang="fr">elle est partie</span>.</p>
+    </section>
+    <section class="mb-card">
+      <h2>Endungen, die sich wiederholen</h2>
+      <ul>
+        <li><b>Imparfait = Conditionnel</b>: -ais, -ais, -ait, -ions, -iez, -aient. Nur der Stamm unterscheidet sich.</li>
+        <li><b>Futur</b> = Präsens von avoir: <span lang="fr">ai, as, a, (av)ons, (av)ez, ont</span>.</li>
+        <li><b>nous / vous</b> im Subjonctif = Imparfait: <span lang="fr">que nous parlions, que vous parliez</span>.</li>
+        <li>Das <b>r</b> vor der Endung verrät Futur und Conditionnel: <span lang="fr">je parlais</span> ≠ <span lang="fr">je parlerais</span>.</li>
+      </ul>
+    </section>
+    <section class="mb-card">
+      <h2>Wichtige unregelmässige Stämme</h2>
+      <p class="mb-sub">Futur und Conditionnel</p>
+      <p lang="fr" class="mb-stems">être ser- · avoir aur- · aller ir- · faire fer- · pouvoir pourr- · vouloir voudr- · devoir devr- · savoir saur- · venir viendr- · voir verr- · envoyer enverr- · falloir faudr-</p>
+      <p class="mb-sub">Subjonctif</p>
+      <p lang="fr" class="mb-stems">que je sois · que j'aie · que j'aille · que je fasse · que je puisse · que je sache · que je veuille</p>
+      <p class="mb-note"><a href="#verbes">Alle unregelmässigen Verben →</a></p>
+    </section>
+    <section class="mb-card">
+      <h2>si-Sätze</h2>
+      <table class="mb-mini" lang="fr"><tbody>
+        <tr><td>si + <b>présent</b></td><td>→</td><td>futur / présent / impératif</td></tr>
+        <tr><td>si + <b>imparfait</b></td><td>→</td><td>conditionnel présent</td></tr>
+        <tr><td>si + <b>plus-que-parfait</b></td><td>→</td><td>conditionnel passé</td></tr>
+      </tbody></table>
+      <p class="mb-note">Nach <i>si</i> (= wenn) nie Futur oder Conditionnel. <a href="#phrases-hypothetiques">Mehr →</a></p>
+    </section>
+  </div>
+  </div>`;
+}
 (function(){
 const main = document.getElementById('main');
 const side = document.getElementById('side');
@@ -1892,6 +2128,7 @@ function renderHome(){
     <p class="lead">Alle Grammatikthemen, die du für die Maturprüfung brauchst: auf Deutsch erklärt, mit französischen Beispielen und Übungen, die sofort korrigiert werden.</p>
     <div class="hero-actions">
       <a class="btn" href="#${TOPICS[0].id}">Mit Thema 1 beginnen</a>
+      <a class="btn ghost" href="#merkblatt">Merkblatt Zeitformen</a>
       <a class="btn ghost" href="#verbes">Unregelmässige Verben</a>
       <a class="btn ghost" href="#test">Gemischter Test</a>
     </div>
@@ -1951,6 +2188,14 @@ function renderTopic(t){
       <nav class="toc" aria-label="Inhalt dieser Seite"></nav>
     </header>
     <div class="prose">${t.html}</div>
+    ${VIDEOS[t.id]?`<section class="vid-sec" id="videos">
+      <h2>Videos zum Thema</h2>
+      <p class="hint">Die Videos öffnen sich auf YouTube.</p>
+      <div class="vid-grid">${VIDEOS[t.id].map(v=>`<a class="vid" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener noreferrer">
+        <span class="vid-play" aria-hidden="true">▶</span>
+        <span class="vid-body"><span class="vid-t">${v.t}</span><span class="vid-d">${v.d}</span></span>
+        <span class="vid-l" title="Sprache des Videos">${v.l}</span></a>`).join('')}</div>
+    </section>`:''}
     <section class="ex-sec" id="uebungen">
       <h2>Übungen</h2>
       <p class="hint">${t.ex.length} Aufgaben. Schreib deine Antwort und drück <b>Enter</b> oder <b>Prüfen</b>. Bei Fehlern siehst du, was genau nicht stimmt.</p>
@@ -1966,7 +2211,7 @@ function renderTopic(t){
     const w = wz[h.textContent.trim()];
     if(w) h.insertAdjacentHTML('afterend', wozuBox(w));
   });
-  buildToc([['Zu den Übungen ↓','uebungen']]);
+  buildToc(VIDEOS[t.id] ? [['Videos ↓','videos'],['Zu den Übungen ↓','uebungen']] : [['Zu den Übungen ↓','uebungen']]);
   mountExercises(document.getElementById('exwrap'), t.ex.map(e=>Object.assign({},e)), t.id, true);
 }
 
@@ -2195,8 +2440,7 @@ const TENSES = [
   {id:'fut',  fr:'Futur simple', on:true},
   {id:'cond', fr:'Conditionnel présent', on:false},
   {id:'subj', fr:'Subjonctif présent', on:true},
-  {id:'imp',  fr:'Impératif', on:false},
-  {id:'ps',   fr:'Passé simple (erkennen)', on:false}
+  {id:'imp',  fr:'Impératif', on:false}
 ];
 const TIP = {
   pres: v=>`Präsens von ${v.inf}: ${v.p.filter(Boolean).join(', ')}.`,
@@ -2205,8 +2449,7 @@ const TIP = {
   fut:  v=>`Futurstamm: ${v.fut}-.`,
   cond: v=>`Conditionnel = Futurstamm (${v.fut}-) + Imparfait-Endungen.`,
   subj: v=>v.subj ? 'Diese Formen sind unregelmässig und müssen auswendig gelernt werden.' : (v.s1===v.s2 ? `Stamm aus der ils-Form: ${v.s1}-.` : `Stamm aus der ils-Form: ${v.s1}-; für nous/vous: ${v.s2}-.`),
-  imp:  v=>'Imperativ = Präsensform von tu, nous, vous (bei -er-Verben ohne -s).',
-  ps:   v=>`Passé simple von ${v.inf}: il ${v.ps}.`
+  imp:  v=>'Imperativ = Präsensform von tu, nous, vous (bei -er-Verben ohne -s).'
 };
 let trState = null;
 function renderVerbs(){
@@ -2231,8 +2474,7 @@ function renderVerbs(){
         ['Subjonctif','ils-Form ohne -ent; nous und vous von der nous-Form','ils <b>vienn</b>ent → que je vienne; que nous <b>ven</b>ions'],
         ['Participe présent','nous-Form + -ant (Ausnahmen: étant, ayant, sachant)','<b>ven</b>ant'],
         ['Impératif','Präsens von tu, nous, vous','viens, venons, venez'],
-        ['Passé composé','Hilfsverb + participe passé (auswendig lernen)','je suis <b>venu(e)</b>'],
-        ['Passé simple','Endungsreihe auf -a, -i, -u oder -in','il <b>vint</b>, ils vinrent']])}
+        ['Passé composé','Hilfsverb + participe passé (auswendig lernen)','je suis <b>venu(e)</b>']])}
       ${BOX('tip','Merkhilfe','<p>Lerne pro Verb nur fünf Grundformen: <b>je</b>, <b>nous</b> und <b>ils</b> im Präsens, das <b>Partizip</b> und den <b>Futurstamm</b>. Fast alles andere kannst du daraus ableiten.</p>')}
       ${BOX('warn','Typische Stolpersteine','<p>Die ils-Form hat oft einen anderen Stamm als nous: <span lang="fr">ils <b>doivent</b> / nous devons, ils <b>prennent</b> / nous prenons, ils <b>boivent</b> / nous buvons</span>. Genau dieser Unterschied kommt im subjonctif zurück: <span lang="fr">que je <b>boive</b>, que nous <b>buvions</b></span>.</p>')}
     </div>
@@ -2285,7 +2527,6 @@ function showVerb(v){
       <li><span>Hilfsverb</span>${v.aux}</li>
       <li><span>Futurstamm</span>${v.fut}-</li>
       <li><span>Subjonctif</span>${v.subj ? 'unregelmässig' : (v.s1===v.s2 ? v.s1+'-' : v.s1+'- / '+v.s2+'-')}</li>
-      <li><span>Passé simple</span>il ${v.ps}</li>
     </ul>
     <div class="cgrid">
       ${tbl('Présent', F.pres)}
@@ -2295,7 +2536,6 @@ function showVerb(v){
       ${tbl('Conditionnel présent', F.cond)}
       ${tbl('Subjonctif présent', F.subj, {subj:true})}
       ${tbl('Impératif', F.imp, {imp:true})}
-      ${tbl('Passé simple', F.ps)}
     </div>
   </div>`;
   document.getElementById('trainThis').addEventListener('click',()=>{
@@ -2306,7 +2546,7 @@ function mountTrainer(wrap){
   let saved = {};
   try{ saved = JSON.parse(localStorage.getItem('fgm-trainer-v1'))||{}; }catch(e){}
   const S = trState = {
-    tenses: new Set(saved.tenses || TENSES.filter(t=>t.on).map(t=>t.id)),
+    tenses: new Set(((saved.tenses||[]).filter(id=>TENSES.some(t=>t.id===id)).length ? saved.tenses.filter(id=>TENSES.some(t=>t.id===id)) : TENSES.filter(t=>t.on).map(t=>t.id))),
     set: saved.set || 'top', only:null,
     right:0, wrong:0, streak:0, count:0, queue:[], cur:null, done:false
   };
@@ -2430,6 +2670,7 @@ function route(){
   trState = null;
   if(t){ renderTopic(t); setActive(t.id); document.title = t.fr + ' – Grammaire française'; }
   else if(h==='test'){ renderTest(); setActive('test'); document.title = 'Gemischter Test – Grammaire française'; }
+  else if(h==='merkblatt'){ main.innerHTML = MERKBLATT_HTML(); setActive('merkblatt'); document.title = 'Merkblatt Zeitformen – Grammaire française'; }
   else if(h==='verbes'){ renderVerbs(); setActive('verbes'); document.title = 'Unregelmässige Verben – Grammaire française'; }
   else { renderHome(); setActive('start'); document.title = 'Grammaire française – Matura'; }
   window.scrollTo(0,0);
