@@ -1127,3 +1127,11 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
   font-weight: 700;
 }
 .nav-link[data-subject="franzoesisch"]::before { background: var(--rainbow-stripes); box-shadow: 0 0 0 3px #7329821f; }
+
+/* Französisch-Voci: Auswahl nach Thema oder Seitenbereich */
+.voci-range { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.voci-range[hidden] { display: none; }
+.voci-range label { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.voci-range input { width: 84px; }
+.voci-range-hint { font-size: 11px; opacity: .7; }
+.voci-range-hint.is-wrong { color: #b0473a; opacity: 1; }

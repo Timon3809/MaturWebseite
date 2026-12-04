@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Französisch-Voci | Matur</title>
+    <link rel="stylesheet" href="../styles.css">
+    <!-- Lokale Vokabeldaten (nicht im Repository, siehe .gitignore). Fehlt die Datei, kann sie auf der Seite importiert werden. -->
+    <script src="Scripts/voci-data.local.js" defer></script>
+    <script src="Scripts/voci.js" defer></script>
+    <script src="../site-nav.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" data-nav-section="franzoesisch" data-nav-page="voci"></aside>
+      <div class="workspace">
+        <header>
+          <div class="breadcrumb"><a href="../index.html">FACHÜBERSICHT</a><span class="breadcrumb-divider">/</span><a href="index.html">FRANZÖSISCH</a><span class="breadcrumb-divider">/</span><span>VOCI</span></div>
+        </header>
+        <main>
+          <section class="content-view">
+            <div class="page-heading"><h1>Voci</h1></div>
+
+            <section class="glossary-section" id="voci-import" hidden>
+              <p class="empty-state">Auf diesem Gerät sind noch keine Vokabeln geladen. Wähle deine Datei <strong>voci.json</strong> aus. Sie bleibt in diesem Browser und wird nirgends hochgeladen.</p>
+              <input class="field-control" id="voci-file" type="file" accept=".json,application/json">
+              <p class="learn-feedback is-wrong" id="voci-import-error" role="alert" hidden></p>
+            </section>
+
+            <section class="glossary-section" id="voci-learn" hidden>
+              <div class="glossary-learn-view" id="glossary-learn-view">
+                <div class="learn-toolbar">
+                  <div class="learn-modes" id="voci-select-by" role="group" aria-label="Auswahl nach">
+                    <button class="learn-mode is-active" type="button" data-by="topic" aria-pressed="true">Nach Thema</button>
+                    <button class="learn-mode" type="button" data-by="page" aria-pressed="false">Nach Seite</button>
+                  </div>
+                  <div class="voci-range" id="voci-by-topic">
+                    <select class="field-control glossary-filter" id="learn-topic" aria-label="Thema">
+                      <option value="all">Alle Themen</option>
+                    </select>
+                    <select class="field-control glossary-filter" id="voci-subtopic" aria-label="Unterthema" hidden></select>
+                  </div>
+                  <div class="voci-range" id="voci-by-page" hidden>
+                    <label>Von Seite <input class="field-control" id="voci-from" type="number" inputmode="numeric"></label>
+                    <label>Bis Seite <input class="field-control" id="voci-to" type="number" inputmode="numeric"></label>
+                    <span class="voci-range-hint" id="voci-range-hint" role="status"></span>
+                  </div>
+                </div>
+                <div class="learn-toolbar">
+                  <div class="learn-modes" id="learn-modes" role="group" aria-label="Lernmodus wählen">
+                    <button class="learn-mode is-active" type="button" data-mode="cards" aria-pressed="true">Karteikarten</button>
+                    <button class="learn-mode" type="button" data-mode="choice" aria-pressed="false">Multiple Choice</button>
+                    <button class="learn-mode" type="button" data-mode="write" aria-pressed="false">Schreiben</button>
+                  </div>
+                  <div class="learn-directions" id="learn-direction" role="group" aria-label="Fragerichtung wählen" hidden>
+                    <button class="learn-mode is-active" type="button" data-direction="mixed" aria-pressed="true">Gemischt</button>
+                    <button class="learn-mode" type="button" data-direction="forward" aria-pressed="false">Französisch → Deutsch</button>
+                    <button class="learn-mode" type="button" data-direction="backward" aria-pressed="false">Deutsch → Französisch</button>
+                  </div>
+                  <label class="learn-count" id="learn-count-wrap" hidden>
+                    <span>Optionen</span>
+                    <select class="field-control glossary-filter" id="learn-count" aria-label="Anzahl Antwortoptionen beim Multiple Choice">
+                      <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+                    </select>
+                  </label>
+                  <button class="learn-mode learn-starred-toggle" id="learn-starred" type="button" aria-pressed="false">★ Nur markierte</button>
+                  <span class="glossary-total" id="learn-total"></span>
+                </div>
+                <div class="learn-stage" id="learn-stage"></div>
+                <div class="learn-actions" id="learn-actions"></div>
+              </div>
+              <button class="learn-action" id="voci-forget" type="button" hidden>Importierte Vokabeln entfernen</button>
+            </section>
+          </section>
+        </main>
+      </div>
+    </div>
+    <noscript>Für die Voci muss JavaScript aktiviert sein.</noscript>
+  </body>
+</html>

@@ -71,6 +71,7 @@
       links: [
         { label: "Übersicht",         href: "index.html",                    icon: "”", page: "overview" },
         { label: "Grammatik",         href: "grammatik.html",               icon: "✎", page: "grammar" },
+        { label: "Voci",              href: "voci.html",                    icon: "⌕", page: "voci" },
         { label: "Dateien",           href: "dateien.html",                  icon: "↓", page: "files" }
       ]
     },

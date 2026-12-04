@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "site-nav.js": {
-    "mtime": 1796138833.086819,
-    "seen": 1796138913.021344,
-    "ast_hash": "26909b82cbe987c34dd25aef40d45bff",
+    "mtime": 1796383082.1278281,
+    "seen": 1796383120.6245372,
+    "ast_hash": "9f2420ff2ef8743e6faac5bd8541d124",
     "semantic_hash": ""
   },
   "Biologie/dateien.html": {
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "Scripts/glossar-quiz.js": {
-    "mtime": 1796130935.847614,
-    "seen": 1796130970.8368962,
-    "ast_hash": "106ef67d5ed9a2d675507baad5f9aa22",
+    "mtime": 1796384615.1806443,
+    "seen": 1796384625.5992532,
+    "ast_hash": "dae133b7faa60b21978d0296ce791151",
     "semantic_hash": ""
   },
   "Chemie/Scripts/periodic-elements-data.js": {
@@ -2340,9 +2340,9 @@
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/index.html": {
-    "mtime": 1795162493.9860501,
-    "seen": 1796130881.0551484,
-    "ast_hash": "fb7169b2a6d5b38c0fb1b3dcbb59cdf8",
+    "mtime": 1796383082.1306117,
+    "seen": 1796383120.6326127,
+    "ast_hash": "5e1fb8dc2729e30b20f3f256d3ffd8c8",
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/Franzoesisch_Grammatik_Zusammenfassung.pdf": {
@@ -2454,9 +2454,9 @@
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/Grammaire fran\u00e7aise \u2013 Matura neu.html": {
-    "mtime": 1795611517.667006,
-    "seen": 1796130881.0551484,
-    "ast_hash": "047f307a4d591456d42dc2abf424b974",
+    "mtime": 1796286883.480347,
+    "seen": 1796383120.6316085,
+    "ast_hash": "799146519e2ed663206bdf30499dd6e1",
     "semantic_hash": ""
   },
   "PhysikSP/Applets/Applets-Wellen/interferenz_kreiswellen_firefox_v4.html": {
@@ -2889,6 +2889,18 @@
     "mtime": 1793351971.8824043,
     "seen": 1796130881.0551484,
     "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
+    "semantic_hash": ""
+  },
+  "Franz\u00f6sisch/Scripts/voci.js": {
+    "mtime": 1796383082.3271606,
+    "seen": 1796383120.5936115,
+    "ast_hash": "0f3aabe003b02d294b97e6d0d0cfcd02",
+    "semantic_hash": ""
+  },
+  "Franz\u00f6sisch/voci.html": {
+    "mtime": 1796383082.2681086,
+    "seen": 1796383120.6326127,
+    "ast_hash": "a3360c7c4da2db7992c0d7bc4e5c4058",
     "semantic_hash": ""
   },
   ".mimocode/package-lock.json": {
