@@ -101,9 +101,7 @@
                       </select>
                     </label>
                     <button class="learn-mode learn-starred-toggle" id="learn-starred" type="button" aria-pressed="false">★ Nur markierte</button>
-                    <select class="field-control glossary-filter" id="learn-topic" aria-label="Thema filtern">
-                      <option value="all">Alle Themen</option>
-                    </select>
+                    <div id="learn-topic"></div>
                     <span class="glossary-total" id="learn-total"></span>
                   </div>
                   <div class="learn-stage" id="learn-stage"></div>

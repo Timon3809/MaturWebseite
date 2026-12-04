@@ -1,17 +1,17 @@
 # Graph Report - MaturWebseite  (2026-12-04)
 
 ## Corpus Check
-- 68 files · ~320,959 words
+- 72 files · ~555,462 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .css 4, .zip 4, (none) 2)
 
 ## Summary
-- 1473 nodes · 2190 edges · 198 communities (106 shown, 92 thin omitted)
-- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 287 edges (avg confidence: 0.84)
+- 1491 nodes · 2219 edges · 201 communities (108 shown, 93 thin omitted)
+- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 288 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fc82dd33`
+- Built from commit: `6d90b8b9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -70,6 +70,7 @@
 - Geschichte Resourcen Bilder
 - Geschichte Resourcen Dateien
 - Geschichte Resourcen Dateien
+- Voci Französisch – Synonyme, Antonyme, Wortfamilien
 - Geographie Resourcen Bilder
 - Geographie Resourcen Bilder
 - Geographie Resourcen Dateien
@@ -89,6 +90,7 @@
 - Geographie Resourcen Bilder
 - Geographie Ressourcen Bilder
 - Geschichte Resourcen Dateien
+- mehrfachauswahl.js
 - Geographie Resourcen Bilder
 - Geschichte Resourcen Bilder
 - Geschichte Resourcen Bilder
@@ -337,7 +339,7 @@
 - **Crystalline Massifs as Basement Windows (Aar + Gotthard)** — geographie_resourcen_bilder_geo_p10_1_aarmassiv, geographie_resourcen_bilder_geo_p10_1_gotthard_massiv, geographie_resourcen_bilder_geo_p10_1_grundgebirge [INFERRED 0.95]
 - **Molasse Foreland Basin Sequence (Mittelland → Subalpine → Alpenrand)** — geographie_resourcen_bilder_geo_p10_1_mittelland_molasse, geographie_resourcen_bilder_geo_p10_1_subalpine_molasse, geographie_resourcen_bilder_geo_p10_1_alpenrand [INFERRED 0.95]
 
-## Communities (198 total, 92 thin omitted)
+## Communities (201 total, 93 thin omitted)
 
 ### Community 0 - "Karten-Trainer/src/app.js"
 Cohesion: 0.07
@@ -499,6 +501,10 @@ Nodes (11): 14-Punkte-Plan von Wilson, Augusterlebnis, Burgfrieden, Der Erste We
 Cohesion: 0.23
 Nodes (12): Datenliste ab 1815, Der Kalte Krieg, Der Nationalsozialismus und Ausbau des totalitären Staates, Der Zweite Weltkrieg und der Holocaust, Europa auf dem Weg in den Zweiten Weltkrieg, Geschichte: Prüfungsstoff Vormatura 2027, Glossar «Kalter Krieg», Glossar «Langes 19. Jh.» (+4 more)
 
+### Community 49 - "voci.js"
+Cohesion: 0.43
+Nodes (4): apply(), fillSubtopics(), onChange(), showControls()
+
 ### Community 50 - "Geographie Resourcen Bilder"
 Cohesion: 0.38
 Nodes (11): Ablagerungsräume (Delta, Wüste, Playa-See, Gletscher), Diagenese (Diagenesis), Sedimentzyklus Blockdiagramm, Erosion, Metamorphite (Metamorphic Rocks), Pluton (Intrusive Igneous Body), Sedimentation, Sedimentgesteine (Sedimentary Rocks) (+3 more)
@@ -530,6 +536,10 @@ Nodes (11): Birgit Stalder, Christophe Gross, Cornelsen, Götz Schwarzrock, Helm
 ### Community 57 - "Geschichte Resourcen Dateien"
 Cohesion: 0.18
 Nodes (6): Entente und Triple-Entente, Flottenwettrüsten, formelle und informelle Kolonien, Imperialismus und Bündnissysteme, Kaiser Wilhelm II, Kongo-Konferenz
+
+### Community 58 - "Voci Französisch – Synonyme, Antonyme, Wortfamilien"
+Cohesion: 0.33
+Nodes (5): Antonyme (533 Wörter), Synonyme (355 Wörter), Voci Französisch – Synonyme, Antonyme, Wortfamilien, Wörter der gleichen Familie (1812 Wörter), Übersicht
 
 ### Community 59 - "Geographie Resourcen Bilder"
 Cohesion: 0.27
@@ -732,8 +742,8 @@ Cohesion: 0.15
 Nodes (15): _city_osm(), city_xy(), hav(), lake_geom(), load_cache(), nodes(), _pass_osm(), pass_xy() (+7 more)
 
 ### Community 206 - "glossar-quiz.js"
-Cohesion: 0.18
-Nodes (22): advance(), answerVariants(), buildDeck(), buildOptions(), buildRockOptions(), checkAnswer(), escapeAttr(), handleAction() (+14 more)
+Cohesion: 0.14
+Nodes (29): advance(), answerVariants(), buildDeck(), buildOptions(), buildRockOptions(), checkAnswer(), escapeAttr(), handleAction() (+21 more)
 
 ### Community 207 - "simulationen.js"
 Cohesion: 0.08
@@ -779,19 +789,19 @@ Nodes (3): Datensatz neu erzeugen (`tools/pipeline/`), Schweizer Kartentrainer �
 
 ## Knowledge Gaps
 - **295 isolated node(s):** `Nagelfluh (Alpine Conglomerate)`, `Helvetikum`, `Tethys Ocean`, `Ur-Donau (Proto-Danube)`, `Die Organisation der NSDAP` (+290 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 513 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **92 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 518 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **93 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Lehrmittel Buch "Erde"` connect `Geographie Resourcen Dateien` to `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`?**
-  _High betweenness centrality (0.002) - this node is a cross-community bridge._
+- **Why does `Stufe 4: Die Schweiz` connect `Geographie Resourcen Dateien` to `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`?**
+  _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **What connects `Nagelfluh (Alpine Conglomerate)`, `Helvetikum`, `Tethys Ocean` to the rest of the system?**
   _295 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Karten-Trainer/src/app.js` be split into smaller, more focused modules?**
   _Cohesion score 0.0670886075949367 - nodes in this community are weakly interconnected._
-- **Why does `Imperialismus und Bündnissysteme` connect `Geschichte Resourcen Dateien` to `Geschichte Resourcen Dateien`?**
+- **Why does `Inhaltsverzeichnis Matur 2026 prov (Geographie Vormatur, mündlich)` connect `Geographie Resourcen Dateien` to `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`, `Geographie Resourcen Dateien`?**
   _High betweenness centrality (0.001) - this node is a cross-community bridge._
 - **Should `Schweiz-Kartentrainer/src/app.js` be split into smaller, more focused modules?**
   _Cohesion score 0.0670886075949367 - nodes in this community are weakly interconnected._

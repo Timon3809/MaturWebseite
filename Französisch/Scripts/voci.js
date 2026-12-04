@@ -1,6 +1,6 @@
 // Französisch-Voci: lädt die Vokabeln, bietet die Auswahl nach Thema oder Seitenbereich
 // und übergibt die Auswahl an den gemeinsamen Lernmodus (Scripts/glossar-quiz.js).
-// Datenformat: [{ fr, de, topic, subtopic, page }]
+// Datenformat: [{ fr, de, topic, subtopic, page, verwandt?: { synonyme, antonyme, familie } }]
 (() => {
   const DATA_KEY = "voci-franzoesisch-daten";
   const SELECTION_KEY = "voci-franzoesisch-auswahl";
@@ -10,6 +10,7 @@
     try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
   };
   const clean = (value) => String(value ?? "").replace(/[<>]/g, "").replace(/&/g, "&amp;").replace(/"/g, "”").trim();
+  const words = (list) => Array.isArray(list) ? list.map(clean).filter(Boolean) : [];
   const usable = (rows) => Array.isArray(rows)
     ? rows.filter((row) => row && row.fr && row.de && row.topic && Number.isInteger(row.page))
     : [];
@@ -49,6 +50,11 @@
       definition: clean(row.de),
       subtopic,
       page: row.page,
+      related: {
+        synonyme: words(row.verwandt?.synonyme),
+        antonyme: words(row.verwandt?.antonyme),
+        familie: words(row.verwandt?.familie)
+      },
       label: `${subtopic || topic} · S. ${row.page}`
     });
   });
@@ -57,31 +63,75 @@
   const firstPage = pages.reduce((a, b) => Math.min(a, b));
   const lastPage = pages.reduce((a, b) => Math.max(a, b));
 
+  const topicNames = Object.keys(categories);
+  // Gleich benannte Unterthemen verschiedener Themen bleiben getrennt.
+  const subKey = (topic, subtopic) => `${topic} › ${subtopic}`;
+  const subKeys = (topic) => [...subtopics.get(topic)].map((name) => subKey(topic, name));
+
   const saved = read(SELECTION_KEY) ?? {};
+  // topics: null = alle Themen. excluded: abgewählte Unterthemen.
+  let savedTopics = Array.isArray(saved.topics) ? saved.topics.filter((topic) => categories[topic]) : null;
+  let savedExcluded = Array.isArray(saved.excluded) ? saved.excluded : [];
+  // Frühere Einzelauswahl übernehmen.
+  if (categories[saved.topic]) {
+    savedTopics = [saved.topic];
+    if (subtopics.get(saved.topic).has(saved.subtopic)) {
+      savedExcluded = subKeys(saved.topic).filter((key) => key !== subKey(saved.topic, saved.subtopic));
+    }
+  }
   const selection = {
     by: saved.by === "page" ? "page" : "topic",
-    topic: categories[saved.topic] ? saved.topic : "all",
-    subtopic: subtopics.get(saved.topic)?.has(saved.subtopic) ? saved.subtopic : "all",
+    topics: savedTopics,
+    excluded: savedExcluded,
     from: Number.isInteger(saved.from) ? saved.from : firstPage,
     to: Number.isInteger(saved.to) ? saved.to : firstPage
   };
 
-  const topicSelect = byId("learn-topic");
-  const subtopicSelect = byId("voci-subtopic");
+  const subtopicMount = byId("voci-subtopic");
+  const chosenTopics = () => selection.topics ?? topicNames;
   const fromInput = byId("voci-from");
   const toInput = byId("voci-to");
   const hint = byId("voci-range-hint");
-  const option = (value) => `<option value="${value}">${value}</option>`;
 
-  topicSelect.insertAdjacentHTML("beforeend", Object.keys(categories).map(option).join(""));
-  topicSelect.value = selection.topic;
+  const topicPicker = window.createMultiSelect(byId("learn-topic"), {
+    label: "Themen",
+    allText: "Alle Themen",
+    noneText: "Kein Thema",
+    unit: "Themen",
+    onChange(topics) {
+      selection.topics = topics.length === topicNames.length ? null : topics;
+      fillSubtopics();
+      apply();
+    }
+  });
+
+  const subtopicPicker = window.createMultiSelect(subtopicMount, {
+    label: "Unterthemen",
+    allText: "Alle Unterthemen",
+    noneText: "Kein Unterthema",
+    unit: "Unterthemen",
+    onChange(keys) {
+      const visible = chosenTopics().flatMap(subKeys);
+      selection.excluded = [
+        ...selection.excluded.filter((key) => !visible.includes(key)),
+        ...visible.filter((key) => !keys.includes(key))
+      ];
+      apply();
+    }
+  });
 
   function fillSubtopics() {
-    const names = [...(subtopics.get(selection.topic) ?? [])];
-    subtopicSelect.hidden = !names.length;
-    subtopicSelect.innerHTML = `<option value="all">Alle Unterthemen</option>${names.map(option).join("")}`;
-    subtopicSelect.value = selection.subtopic;
+    const topics = chosenTopics();
+    const items = topics.flatMap((topic) => [...subtopics.get(topic)].map((name) => ({
+      value: subKey(topic, name),
+      label: name,
+      group: topics.length > 1 ? topic : undefined
+    })));
+    subtopicMount.hidden = !items.length;
+    subtopicPicker.setItems(items, items.map((item) => item.value).filter((key) => !selection.excluded.includes(key)));
   }
+
+  topicPicker.setItems(topicNames.map((topic) => ({ value: topic, label: topic })), chosenTopics());
 
   [fromInput, toInput].forEach((input) => {
     input.min = firstPage;
@@ -119,16 +169,6 @@
     selection.by = button.dataset.by;
     apply();
   });
-  topicSelect.addEventListener("change", () => {
-    selection.topic = topicSelect.value;
-    selection.subtopic = "all";
-    fillSubtopics();
-    apply();
-  });
-  subtopicSelect.addEventListener("change", () => {
-    selection.subtopic = subtopicSelect.value;
-    apply();
-  });
   [fromInput, toInput].forEach((input) => input.addEventListener("change", () => {
     selection.from = Number.parseInt(fromInput.value, 10);
     selection.to = Number.parseInt(toInput.value, 10);
@@ -156,13 +196,20 @@
       if (selection.by === "page") {
         return rangeValid() && entry.page >= selection.from && entry.page <= selection.to;
       }
-      return (selection.topic === "all" || entry.topic === selection.topic) &&
-        (selection.subtopic === "all" || entry.subtopic === selection.subtopic);
+      return chosenTopics().includes(entry.topic) &&
+        !selection.excluded.includes(subKey(entry.topic, entry.subtopic));
     },
     sourceLabel() {
       if (selection.by === "page") return `den Seiten ${selection.from}–${selection.to}`;
-      if (selection.topic === "all") return "allen Themen";
-      return selection.subtopic === "all" ? selection.topic : selection.subtopic;
+      const topics = chosenTopics();
+      const all = topics.flatMap(subKeys);
+      const active = all.filter((key) => !selection.excluded.includes(key));
+      if (topics.length === 1) {
+        if (active.length === all.length) return topics[0];
+        return active.length === 1 ? active[0] : `ausgewählten Unterthemen von ${topics[0]}`;
+      }
+      if (topics.length === topicNames.length && active.length === all.length) return "allen Themen";
+      return "den ausgewählten Themen";
     }
   };
 

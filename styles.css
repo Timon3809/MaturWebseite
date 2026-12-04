@@ -361,6 +361,25 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 .learn-card-front { background: #f7f9f4; }
 .learn-card-back { transform: rotateY(180deg); }
 .learn-card-term { font: 600 19px var(--display); letter-spacing: -.4px; }
+.learn-card.has-related .learn-card-inner { display: grid; }
+.learn-card.has-related .learn-card-face { position: relative; grid-area: 1 / 1; }
+.learn-card-related { display: flex; flex-direction: column; gap: 4px; max-width: 100%; color: #75776f; font-size: 10px; line-height: 1.6; overflow-wrap: anywhere; }
+.learn-related-field { display: flex; flex-direction: column; gap: 6px; margin: 16px 0 0; }
+.multi-select { position: relative; }
+.multi-select[hidden] { display: none; }
+.multi-select summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none; cursor: pointer; user-select: none; }
+.multi-select summary::-webkit-details-marker { display: none; }
+.multi-select summary::after { content: "▾"; }
+.multi-select details[open] summary::after { content: "▴"; }
+.multi-select-panel { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; width: max-content; min-width: 100%; max-width: min(340px, 80vw); border: 1px solid #e3e0d7; border-radius: 7px; background: #fffefa; padding: 8px; box-shadow: 0 10px 28px rgba(0, 0, 0, .16); }
+.multi-select-tools { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 6px; }
+.multi-select-list { display: flex; flex-direction: column; max-height: min(320px, 50vh); overflow-y: auto; overscroll-behavior: contain; }
+.multi-select-option { display: flex; align-items: flex-start; gap: 8px; border-radius: 4px; padding: 6px 4px; color: var(--ink); font-size: 11px; line-height: 1.4; cursor: pointer; }
+.multi-select-option:hover { background: rgba(127, 127, 127, .12); }
+.voci-range .multi-select-option { display: flex; font-size: 11px; }
+.voci-range .multi-select-option input { width: auto; margin: 1px 0 0; }
+.multi-select-group { padding: 8px 4px 2px; color: #999a90; font: 8px var(--mono); letter-spacing: .5px; text-transform: uppercase; }
+:root[data-theme] .multi-select-panel { border-color: var(--lg-stroke-strong); background: var(--lg-surface-solid); }
 .learn-card-definition { margin: 0; color: #75776f; font-size: 11px; line-height: 1.75; }
 .learn-card-hint { color: #a1a197; font: 8px var(--mono); letter-spacing: .5px; text-transform: uppercase; }
 .learn-prompt { max-width: 620px; margin: 0 auto 18px; text-align: center; }
@@ -575,6 +594,7 @@ button.mindmap-node:hover, button.mindmap-node:focus-visible, button.mindmap-nod
 :root[data-theme="dark"] .mindmap-detail p,
 :root[data-theme="dark"] .glossary-definition p,
 :root[data-theme="dark"] .learn-card-definition,
+:root[data-theme="dark"] .learn-card-related,
 :root[data-theme="dark"] .learn-summary p,
 :root[data-theme="dark"] .timeline-event p { color: #bec3c9; }
 :root[data-theme="dark"] .breadcrumb span:last-child,

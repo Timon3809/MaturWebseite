@@ -66,8 +66,8 @@
     "semantic_hash": ""
   },
   "site-nav.js": {
-    "mtime": 1796383082.1278281,
-    "seen": 1796383120.6245372,
+    "mtime": 1796384781.745375,
+    "seen": 1796400510.1911488,
     "ast_hash": "9f2420ff2ef8743e6faac5bd8541d124",
     "semantic_hash": ""
   },
@@ -78,9 +78,9 @@
     "semantic_hash": ""
   },
   "Biologie/glossar.html": {
-    "mtime": 1794907958.6722572,
-    "seen": 1796130881.0551484,
-    "ast_hash": "a29dcc04e3b6c272ddf88a25dc75b5e5",
+    "mtime": 1796401132.096373,
+    "seen": 1796401183.4711409,
+    "ast_hash": "8c8eaf8d90ca3ec420969ceaacf601e0",
     "semantic_hash": ""
   },
   "Biologie/index.html": {
@@ -102,9 +102,9 @@
     "semantic_hash": ""
   },
   "Chemie/glossar.html": {
-    "mtime": 1794907958.6852062,
-    "seen": 1796130881.0551484,
-    "ast_hash": "e67358ecdc4ee7cc2536c042899706ce",
+    "mtime": 1796401132.0974126,
+    "seen": 1796401183.4731443,
+    "ast_hash": "af5f1835a22922bb9cdbe7df4e120f69",
     "semantic_hash": ""
   },
   "Chemie/index.html": {
@@ -126,9 +126,9 @@
     "semantic_hash": ""
   },
   "Geographie/glossar.html": {
-    "mtime": 1794907958.854294,
-    "seen": 1796130881.0551484,
-    "ast_hash": "885691a7ddfcccb0b983a7915262d5fd",
+    "mtime": 1796401132.098416,
+    "seen": 1796401183.4808638,
+    "ast_hash": "7e9a0765012db9c47a5b1d1a7cc37be3",
     "semantic_hash": ""
   },
   "Geographie/index.html": {
@@ -156,9 +156,9 @@
     "semantic_hash": ""
   },
   "Geschichte/glossar.html": {
-    "mtime": 1794907958.9855528,
-    "seen": 1796130881.0551484,
-    "ast_hash": "c2ebdbc55046631ef4da071d007ffbd3",
+    "mtime": 1796401132.0999315,
+    "seen": 1796401183.4833755,
+    "ast_hash": "102c3c66148f478d1f724a35eb0cf448",
     "semantic_hash": ""
   },
   "Geschichte/index.html": {
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "Scripts/glossar-quiz.js": {
-    "mtime": 1796384615.1806443,
-    "seen": 1796384625.5992532,
-    "ast_hash": "dae133b7faa60b21978d0296ce791151",
+    "mtime": 1796401132.090107,
+    "seen": 1796401183.4661183,
+    "ast_hash": "484dee0818fc9598d994face80cb9942",
     "semantic_hash": ""
   },
   "Chemie/Scripts/periodic-elements-data.js": {
@@ -1830,9 +1830,9 @@
     "semantic_hash": ""
   },
   "Scripts/glossar-page.js": {
-    "mtime": 1796130917.614457,
-    "seen": 1796130970.8368962,
-    "ast_hash": "24181c26f3ae459eb9a13c21abfdddb0",
+    "mtime": 1796401132.093192,
+    "seen": 1796401183.4661183,
+    "ast_hash": "ee84ec672ff86b4327481c5f8d12c9f7",
     "semantic_hash": ""
   },
   "Geographie/Resourcen/Bilder/Gesteine/Alpenkalk 1.jpg": {
@@ -2340,9 +2340,9 @@
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/index.html": {
-    "mtime": 1796383082.1306117,
-    "seen": 1796383120.6326127,
-    "ast_hash": "5e1fb8dc2729e30b20f3f256d3ffd8c8",
+    "mtime": 1796384781.6863835,
+    "seen": 1796400510.2049701,
+    "ast_hash": "2fec31cb41974304ed600ee5c792a5c8",
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/Franzoesisch_Grammatik_Zusammenfassung.pdf": {
@@ -2892,15 +2892,39 @@
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/Scripts/voci.js": {
-    "mtime": 1796383082.3271606,
-    "seen": 1796383120.5936115,
-    "ast_hash": "0f3aabe003b02d294b97e6d0d0cfcd02",
+    "mtime": 1796401132.1020901,
+    "seen": 1796401183.450356,
+    "ast_hash": "3aec037d8f3cf366fdf1db4454bbc44d",
     "semantic_hash": ""
   },
   "Franz\u00f6sisch/voci.html": {
-    "mtime": 1796383082.2681086,
-    "seen": 1796383120.6326127,
-    "ast_hash": "a3360c7c4da2db7992c0d7bc4e5c4058",
+    "mtime": 1796401132.0953588,
+    "seen": 1796401183.476368,
+    "ast_hash": "945690e03386e99880d19298fef33168",
+    "semantic_hash": ""
+  },
+  "Franz\u00f6sisch/Scripts/voci-data.local.js": {
+    "mtime": 1796400446.0786605,
+    "seen": 1796400510.1580267,
+    "ast_hash": "fdec22e960b67b61cf97a04afb270422",
+    "semantic_hash": ""
+  },
+  "voci.json": {
+    "mtime": 1796399767.8997574,
+    "seen": 1796400510.1911488,
+    "ast_hash": "0f1f91eb7a276dc23986d34ce3e56b59",
+    "semantic_hash": ""
+  },
+  "voci-beziehungen.md": {
+    "mtime": 1796399767.9087992,
+    "seen": 1796400510.2365305,
+    "ast_hash": "1e023d3b1902410806c8eb960de7b74d",
+    "semantic_hash": ""
+  },
+  "Scripts/mehrfachauswahl.js": {
+    "mtime": 1796401130.0140345,
+    "seen": 1796401183.4671233,
+    "ast_hash": "3f644b130473dd26c53a898d7fb64b9d",
     "semantic_hash": ""
   },
   ".mimocode/package-lock.json": {

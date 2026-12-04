@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../styles.css">
     <!-- Lokale Vokabeldaten (nicht im Repository, siehe .gitignore). Fehlt die Datei, kann sie auf der Seite importiert werden. -->
     <script src="Scripts/voci-data.local.js" defer></script>
+    <script src="../Scripts/mehrfachauswahl.js" defer></script>
     <script src="Scripts/voci.js" defer></script>
     <script src="../site-nav.js" defer></script>
   </head>
@@ -35,10 +36,8 @@
                     <button class="learn-mode" type="button" data-by="page" aria-pressed="false">Nach Seite</button>
                   </div>
                   <div class="voci-range" id="voci-by-topic">
-                    <select class="field-control glossary-filter" id="learn-topic" aria-label="Thema">
-                      <option value="all">Alle Themen</option>
-                    </select>
-                    <select class="field-control glossary-filter" id="voci-subtopic" aria-label="Unterthema" hidden></select>
+                    <div id="learn-topic"></div>
+                    <div id="voci-subtopic" hidden></div>
                   </div>
                   <div class="voci-range" id="voci-by-page" hidden>
                     <label>Von Seite <input class="field-control" id="voci-from" type="number" inputmode="numeric"></label>

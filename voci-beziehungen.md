@@ -1,0 +1,2726 @@
+# Voci Französisch – Synonyme, Antonyme, Wortfamilien
+
+Berücksichtigt sind nur Wörter, die selbst in `voci.json` (also im Buch) stehen. Die Zuordnung wurde von Hand beurteilt und ist nicht gegen ein Wörterbuch geprüft.
+
+«Wortfamilie» umfasst Ableitungen vom gleichen Stamm (chanter, la chanson) und zusammengesetzte Ausdrücke mit dem Wort (grand, le grand magasin). In `voci.json` stehen die Angaben bei jedem Eintrag unter `verwandt` (`synonyme`, `antonyme`, `familie`).
+
+## Übersicht
+
+- Einträge insgesamt: **4036**
+- Verschiedene französische Wörter/Ausdrücke: **3774**
+- Wörter mit mindestens einer Beziehung: **2185**
+
+| Art | Wörter mit mind. einem | Einträge mit mind. einem | verschiedene Paare |
+|---|---|---|---|
+| Synonyme | 355 | 394 | 203 |
+| Antonyme | 533 | 591 | 309 |
+| Wortfamilie | 1812 | 1945 | 2119 |
+
+## Synonyme (355 Wörter)
+
+- **madame** (Frau): la dame
+- **la femme** (die Frau / die Ehefrau, die Frau): la dame
+- **la dame** (die Dame): madame; la femme
+- **appeler** (nennen / rufen): téléphoner à
+- **brave** (lieb): gentil, gentille; aimable; sage
+- **gentil, gentille** (lieb, nett): brave; aimable; sage; sympathique
+- **aimable** (freundlich): brave; gentil, gentille
+- **sage** (brav, artig): brave; gentil, gentille
+- **sympathique** (sympathisch): gentil, gentille
+- **calme** (ruhig): tranquille
+- **tranquille** (still): calme; silencieux, silencieuse
+- **comique** (komisch): drôle; amusant, amusante
+- **honnête** (ehrlich): sincère
+- **sincère** (aufrichtig): honnête
+- **joyeux, joyeuse** (fröhlich): gai, gaie
+- **gai, gaie** (fröhlich): joyeux, joyeuse
+- **drôle** (lustig): comique; amusant, amusante
+- **malin** (schlau): intelligent, intelligente
+- **le visage** (das Gesicht): la figure
+- **la figure** (das Gesicht): le visage
+- **joli, jolie** (hübsch): beau, bel, belle; mignon, mignonne
+- **beau, bel, belle** (schön): joli, jolie
+- **laid, laide** (hässlich): moche
+- **moche** (hässlich): laid, laide
+- **maigre** (dünn, mager / mager): mince
+- **mince** (schlank): maigre
+- **mignon, mignonne** (hübsch, süß): joli, jolie
+- **l’ami, l’amie** (der Freund, die Freundin): le copain, la copine
+- **le copain, la copine** (der Freund, die Freundin): l’ami, l’amie
+- **aller voir** (besuchen): rendre visite (à)
+- **rendre visite (à)** (besuchen): aller voir
+- **le club** (der Klub): l’association
+- **l’association** (der Verein): le club
+- **vieux, vieil, vieille** (alt): âgé, âgée
+- **âgé, âgée** (alt …): vieux, vieil, vieille
+- **réfléchir** (nachdenken, überlegen): penser
+- **sembler** (scheinen): paraître
+- **probablement** (wahrscheinlich): sans doute
+- **sans doute** (wahrscheinlich): probablement
+- **paraître** (scheinen): sembler
+- **le sentiment** (das Gefühl): la sensation
+- **la joie** (die Freude): le plaisir
+- **le plaisir** (das Vergnügen): la joie
+- **heureux, heureuse** (glücklich, froh): content, contente
+- **étrange** (seltsam, sonderbar, eigenartig): bizarre
+- **content, contente** (zufrieden): heureux, heureuse
+- **inquiet, inquiète** (beunruhigt, besorgt): soucieux, soucieuse
+- **terrible** (schrecklich): affreux, affreuse
+- **affreux, affreuse** (furchtbar): terrible
+- **soucieux, soucieuse** (besorgt): inquiet, inquiète
+- **bizarre** (merkwürdig): étrange
+- **regarder** (ansehen, hinsehen / ansehen): observer
+- **entendre** (hören): écouter
+- **écouter** (hören, zuhören / zuhören, hören): entendre
+- **la sensation** (das Gefühl, die Empfindung): le sentiment
+- **sentir** (fühlen, riechen): éprouver
+- **éprouver** (empfinden): sentir
+- **observer** (beobachten): regarder
+- **silencieux, silencieuse** (still): tranquille
+- **la nouvelle** (die Nachricht / die Novelle, die Kurzgeschichte): le message
+- **le message** (die Nachricht): la nouvelle
+- **faire savoir** (mitteilen): informer
+- **l’information** (die Mitteilung): le renseignement
+- **informer** (benachrichtigen, informieren / informieren): faire savoir
+- **Je vous en prie !** (Bitte sehr!; Bitte!; Gern geschehen!): De rien !
+- **De rien !** (Keine Ursache!): Je vous en prie !
+- **la permission** (die Erlaubnis): l’autorisation
+- **l’autorisation** (die Genehmigung, die Erlaubnis): la permission
+- **l’opinion** (die Meinung): l’avis
+- **l’avis** (die Ansicht): l’opinion
+- **penser** (meinen): réfléchir
+- **le conseil** (der Rat(schlag)): la recommandation
+- **conseiller** (raten / beraten): recommander; proposer
+- **recommander** (empfehlen): conseiller
+- **proposer** (vorschlagen): conseiller
+- **convaincre** (überzeugen): persuader
+- **tolérer** (tolerieren, dulden): supporter
+- **accepter** (mit … einverstanden sein, sich bereit erklären zu / annehmen): être d’accord
+- **être d’accord** (einer Meinung sein, zustimmen / einverstanden sein): accepter
+- **précis, précise** (genau / genau, präzise): justement; exactement
+- **justement** (genau): précis, précise; exactement
+- **la proposition** (der Vorschlag): la recommandation
+- **la recommandation** (die Empfehlung): le conseil; la proposition
+- **persuader** (überreden): convaincre
+- **Bonjour !** (Guten Tag!; Guten Morgen!): Salut !
+- **Salut !** (Hallo!; Tschüs!): Bonjour !
+- **Au revoir !** (Auf Wiedersehen! / Auf Wiederhören!): Adieu !
+- **À tout à l’heure !** (Bis gleich!): À plus !
+- **À plus !** (Bis dann!): À tout à l’heure !
+- **Adieu !** (Leb wohl!): Au revoir !
+- **Tant pis !** (Da kann man nichts machen!; Schade!): Dommage !
+- **Dommage !** (Schade!; Wie schade!): Tant pis !
+- **l’activité** (die Tätigkeit): l’action
+- **l’action** (die Tat, die Handlung / die Handlung / die Aktie): l’activité
+- **pousser** (drücken, schieben): appuyer
+- **appuyer** (drücken): pousser
+- **quitter** (verlassen): abandonner
+- **la chose** (die Sache, das Ding): l’objet
+- **l’objet** (der Gegenstand): la chose
+- **traiter** (behandeln): soigner
+- **terminer** (beenden, abschließen / beenden): finir
+- **la situation** (die Situation, die Lage): l’état
+- **l’état** (der Zustand): la situation
+- **abandonner** (aufgeben): quitter
+- **faire des efforts** (sich anstrengen): s’efforcer
+- **s’efforcer** (sich bemühen, sich Mühe geben): faire des efforts
+- **l’essai** (der Versuch): la tentative; l’expérience
+- **la tentative** (der Versuch): l’essai
+- **le but** (das Ziel / das Tor): l’intention
+- **l’intention** (die Absicht): le but
+- **l’aide** (die Hilfe): le soutien
+- **aider** (helfen): soutenir
+- **le soutien** (die Unterstützung): l’aide
+- **soutenir** (unterstützen, fördern): aider
+- **garantir** (garantieren): assurer
+- **assurer** (versichern): garantir
+- **avoir** (haben): posséder
+- **posséder** (besitzen): avoir
+- **emporter** (mitnehmen): emmener
+- **emmener** (mitnehmen): emporter
+- **la langue** (die Zunge / die Sprache): le langage
+- **le cou** (der Hals): la gorge
+- **la gorge** (der Hals, der Rachen): le cou
+- **la poitrine** (die Brust, der Busen): les seins
+- **les fesses** (der Hintern): le cul; le derrière
+- **le cul** (der Po(po)): les fesses; le derrière
+- **le derrière** (das Gesäß): les fesses; le cul
+- **les seins** (der Busen, die Brüste): la poitrine
+- **mental, mentale** (geistig, mental): psychique
+- **psychique** (psychisch): mental, mentale
+- **supporter** (ertragen): tolérer
+- **soigner** (behandeln): traiter
+- **le remède** (das Mittel): le médicament; le moyen
+- **le médicament** (das Medikament): le remède
+- **l’hôpital** (das Krankenhaus): la clinique
+- **la clinique** (die Klinik): l’hôpital
+- **exact, exacte** (richtig): juste; correct, correcte
+- **juste** (richtig / gerecht): exact, exacte; correct, correcte
+- **correct, correcte** (richtig, korrekt): exact, exacte; juste
+- **la faute** (der Fehler): l’erreur
+- **l’erreur** (der Fehler): la faute
+- **excellent, excellente** (ausgezeichnet, hervorragend): superbe; magnifique
+- **simple** (einfach): facile
+- **facile** (leicht, einfach): simple
+- **échouer à** (durchfallen): rater
+- **rater** (nicht bestehen / verpassen): échouer à
+- **intelligent, intelligente** (intelligent): malin
+- **le mot** (das Wort): la parole
+- **la parole** (das Wort): le mot
+- **le langage** (die Sprache): la langue
+- **l’écolier, l’écolière** (der Schüler, die Schülerin, der Grundschüler, die Grundschülerin): l’élève
+- **apprendre à** (lehren): enseigner
+- **l’élève** (der Schüler, die Schülerin): l’écolier, l’écolière
+- **le directeur, la directrice** (der Rektor, die Rektorin / der Direktor, die Direktorin): le principal, la principale; le proviseur
+- **l’université** (die Universität, die Hochschule): la faculté
+- **la faculté** (die Universität, die Fakultät): l’université
+- **enseigner** (unterrichten): apprendre à
+- **le principal, la principale** (der Rektor, die Rektorin): le directeur, la directrice; le proviseur
+- **le proviseur** (der Direktor, die Direktorin): le directeur, la directrice; le principal, la principale
+- **le métier** (der Beruf): la profession
+- **la profession** (der Beruf): le métier
+- **le travail** (die Arbeit): le boulot
+- **le boulot** (die Arbeit, der Job): le travail
+- **le poste** (die Stelle, die Arbeitsstelle): l’emploi
+- **l’employé, l’employée** (der Angestellte, die Angestellte): le salarié, la salariée
+- **à son compte** (freiberuflich): en free-lance; indépendant, indépendante
+- **en free-lance** (freiberuflich): à son compte; indépendant, indépendante
+- **indépendant, indépendante** (selbstständig / unabhängig): à son compte; en free-lance
+- **l’enseignant, l’enseignante** (der Lehrer, die Lehrerin): l’instituteur, l’institutrice
+- **l’instituteur, l’institutrice** (der Lehrer, die Lehrerin): l’enseignant, l’enseignante
+- **le médecin** (der Arzt, die Ärztin): le docteur
+- **le docteur** (der Arzt, die Ärztin, der Doktor): le médecin
+- **l’auteur** (der Autor, die Autorin): l’écrivain
+- **l’écrivain** (der Schriftsteller, die Schriftstellerin): l’auteur
+- **le metteur en scène** (der Regisseur, die Regisseurin): le réalisateur, la réalisatrice
+- **le réalisateur, la réalisatrice** (der Regisseur, die Regisseurin): le metteur en scène
+- **l’emploi** (die Anstellung, die Stelle, die Beschäftigung, der Arbeitsplatz): le poste; l’occupation
+- **le salarié, la salariée** (der Arbeitnehmer, die Arbeitnehmerin): l’employé, l’employée
+- **engager** (einstellen): embaucher
+- **embaucher** (anstellen, einstellen): engager
+- **l’occupation** (die Beschäftigung): l’emploi
+- **licencier** (entlassen): virer
+- **virer** (feuern): licencier
+- **le salaire** (der Lohn, das Gehalt): le revenu
+- **le revenu** (das Einkommen, der Verdienst): le salaire
+- **le roman policier** (der Kriminalroman): le polar
+- **le polar** (der Krimi): le roman policier
+- **le son** (der Ton): la sonorité
+- **la sonorité** (der Klang): le son
+- **la représentation** (die Aufführung, die Vorstellung): la séance
+- **la séance** (die Vorstellung): la représentation
+- **le billet** (die Karte, die Eintrittskarte / die Fahrkarte, der Fahrschein): le ticket
+- **superbe** (großartig): excellent, excellente; formidable; chouette; magnifique
+- **formidable** (toll): superbe; chouette; magnifique
+- **chouette** (klasse): superbe; formidable; magnifique
+- **magnifique** (großartig): excellent, excellente; superbe; formidable; chouette
+- **la tradition** (die Tradition): la coutume
+- **la coutume** (der Brauch, die Sitte): la tradition
+- **amusant, amusante** (lustig): comique; drôle
+- **la boîte (de nuit)** (der Nachtklub, die Bar): le bar
+- **le bar** (die Bar): la boîte (de nuit)
+- **la soirée** (die Abendgesellschaft / der Abend): le soir
+- **vite** (schnell): rapide
+- **rapide** (schnell): vite
+- **le ballon** (der Ball): la balle
+- **la balle** (der Ball): le ballon
+- **célèbre** (berühmt): connu, connue
+- **connu, connue** (bekannt): célèbre
+- **neuf, neuve** (neu): nouveau, nouvel, nouvelle
+- **nouveau, nouvel, nouvelle** (neu): neuf, neuve
+- **le magasin** (das Geschäft, der Laden): la boutique
+- **la grande surface** (der Supermarkt): le supermarché
+- **le supermarché** (der Supermarkt): la grande surface
+- **la boucherie** (die Fleischerei): la charcuterie
+- **la charcuterie** (die Fleischerei): la boucherie
+- **la boutique** (der Laden, das Geschäft): le magasin
+- **les aliments** (die Nahrungsmittel, die Lebensmittel): la nourriture
+- **la nourriture** (die Nahrung, die Ernährung): les aliments
+- **le repas** (das Essen, die Mahlzeit): la bouffe
+- **délicieux, délicieuse** (köstlich): exquis, exquise
+- **faire la cuisine** (kochen): cuire
+- **cuire** (kochen): faire la cuisine
+- **faire rôtir** (braten): faire sauter
+- **faire sauter** (braten): faire rôtir
+- **exquis, exquise** (vorzüglich): délicieux, délicieuse
+- **la bouffe** (das Essen): le repas
+- **le bifteck** (das Steak): le steak
+- **le steak** (das Steak): le bifteck
+- **le gigot** (die Keule): la cuisse
+- **la cuisse** (die Keule): le gigot
+- **la brasserie** (die Gastwirtschaft): le bistro(t)
+- **le bistro(t)** (die Kneipe): la brasserie
+- **l’entrée** (die Vorspeise / der Eingang / der Eintritt): le hors-d’œuvre
+- **le hors-d’œuvre** (die Vorspeise): l’entrée
+- **l’appartement** (die Wohnung): le logement
+- **le logement** (die Wohnung): l’appartement
+- **à la maison** (zu Hause): chez soi
+- **chez soi** (zu Hause): à la maison
+- **la salle de séjour** (das Wohnzimmer): le salon
+- **le salon** (das Wohnzimmer): la salle de séjour
+- **les W.-C.** (die Toilette): les toilettes
+- **les toilettes** (die Toilette): les W.-C.
+- **à l’intérieur** (drinnen, innen): dedans
+- **le réfrigérateur** (der Kühlschrank): le frigidaire
+- **le frigidaire** (der Kühlschrank): le réfrigérateur
+- **partir** (abfahren): s’en aller
+- **le congé** (der Urlaub): les vacances
+- **les vacances** (die Ferien): le congé
+- **retourner** (zurückkehren): revenir
+- **revenir** (zurückkommen): retourner
+- **le lieu** (der Ort): l’endroit
+- **l’endroit** (die Stelle): le lieu
+- **la mairie** (das Rathaus, das Bürgermeisteramt): l’hôtel de ville
+- **l’hôtel de ville** (das Rathaus): la mairie
+- **le syndicat d’initiative** (das Fremdenverkehrsamt): l’office du tourisme
+- **l’office du tourisme** (die Touristeninformation): le syndicat d’initiative
+- **le voyageur, la voyageuse** (der Fahrgast): le passager, la passagère
+- **le ticket** (der Fahrschein, die Fahrkarte): le billet
+- **l’appareil** (die Maschine): la machine
+- **le passager, la passagère** (der Passagier, die Passagierin): le voyageur, la voyageuse
+- **la bicyclette** (das Fahrrad): le vélo
+- **le vélo** (das Fahrrad): la bicyclette
+- **l’animal** (das Tier): la bête
+- **la bête** (das Tier): l’animal
+- **la rivière** (der Fluss): le fleuve
+- **le fleuve** (der Fluss): la rivière
+- **la forêt** (der Wald): le bois
+- **le bois** (der Wald / das Holz): la forêt
+- **la poste** (die Post): le courrier
+- **le courrier** (die Post): la poste
+- **le renseignement** (die Information): l’information
+- **le magazine** (die Zeitschrift): la revue
+- **la revue** (die Zeitschrift, die Illustrierte): le magazine
+- **la chaîne** (der Sender): la station
+- **les actualités** (die Nachrichten): les informations
+- **les informations** (die Nachrichten): les actualités
+- **la station** (der Sender): la chaîne
+- **téléphoner à** (anrufen): appeler
+- **le portable** (das Handy): le téléphone mobile
+- **le téléphone mobile** (das Handy): le portable
+- **le SMS** (die SMS): le texto
+- **le texto** (die SMS): le SMS
+- **l’appel** (der Anruf): le coup de fil
+- **le coup de fil** (der Anruf): l’appel
+- **la marchandise** (die Ware): le produit
+- **la fabrication** (die Herstellung): la production
+- **fabriquer** (herstellen): produire
+- **le produit** (das Produkt, das Erzeugnis): la marchandise
+- **la production** (die Produktion): la fabrication
+- **produire** (produzieren): fabriquer
+- **la machine** (die Maschine): l’appareil
+- **la technique** (die Technik): la technologie
+- **la technologie** (die Technologie): la technique
+- **l’expérience** (das Experiment, der Versuch): l’essai
+- **la pauvreté** (die Armut): la misère
+- **la misère** (das Elend): la pauvreté
+- **riche** (reich): fortuné, fortunée
+- **fortuné, fortunée** (wohlhabend): riche
+- **saint, sainte** (heilig): sacré, sacrée
+- **sacré, sacrée** (heilig): saint, sainte
+- **le pays** (das Land): la nation
+- **la nation** (die Nation): le pays
+- **tuer** (töten): assassiner
+- **assassiner** (ermorden, umbringen): tuer
+- **arrêter** (festnehmen, verhaften / aufhören): cesser
+- **l’année** (das Jahr): l’an
+- **l’an** (das Jahr): l’année
+- **le jour** (der Tag): la journée
+- **la journée** (der Tag): le jour
+- **le matin** (der Morgen, der Vormittag / morgens, vormittags): la matinée
+- **la matinée** (der Morgen, der Vormittag): le matin
+- **le soir** (der Abend / abends): la soirée
+- **maintenant** (jetzt): actuellement
+- **le moment** (der Moment): l’instant
+- **l’instant** (der Augenblick): le moment
+- **actuellement** (zurzeit): maintenant
+- **toujours** (immer): tout le temps
+- **tout le temps** (immer): toujours
+- **ensuite** (danach): puis; après
+- **puis** (dann): ensuite; alors
+- **alors** (dann): puis
+- **après** (nach, danach, nachher): ensuite
+- **enfin** (endlich): finalement
+- **finalement** (zuletzt): enfin
+- **finir** (ausgehen): terminer
+- **cesser** (aufhören): arrêter
+- **dedans** (drinnen): à l’intérieur
+- **s’en aller** ((weg)gehen): partir
+- **la part** (der Teil): la partie
+- **beaucoup** (sehr): très
+- **environ** (etwa): à peu près
+- **quelques** (einige): plusieurs
+- **très** (sehr): beaucoup
+- **plusieurs** (mehrere): quelques
+- **à peu près** (etwa): environ
+- **la partie** (der Teil): la part
+- **parce que** (weil …): car; puisque
+- **car** (denn): parce que
+- **causer** (verursachen): provoquer
+- **provoquer** (auslösen): causer
+- **puisque** (da): parce que; comme
+- **c’est pourquoi** (deshalb): donc
+- **donc** (also): c’est pourquoi
+- **la manière** (die Art (und Weise)): la façon
+- **la façon** (die Art (und Weise)): la manière
+- **exactement** (genau): précis, précise; justement
+- **le moyen** (das Mittel): le remède
+- **pourtant** (jedoch): quand même
+- **quand même** (trotzdem): pourtant
+- **ce** (das): ça; cela
+- **ça** (das): ce; cela
+- **cela** (das): ce; ça
+- **d’après** (laut): selon
+- **selon** (nach): d’après
+- **comme** (da): puisque
+
+## Antonyme (533 Wörter)
+
+- **le monsieur messieurs** (der Herr): madame; la dame
+- **l’homme** (der Mann / der Mensch): la femme
+- **madame** (Frau): le monsieur messieurs
+- **la femme** (die Frau / die Ehefrau, die Frau): l’homme
+- **la dame** (die Dame): le monsieur messieurs
+- **le garçon** (der Junge / der Kellner, der Ober): la fille
+- **la fille** (das Mädchen / die Tochter): le garçon
+- **marié, mariée** (verheiratet): célibataire; divorcé, divorcée
+- **majeur, majeure** (volljährig): mineur, mineure
+- **mineur, mineure** (minderjährig): majeur, majeure
+- **célibataire** (ledig): marié, mariée
+- **divorcé, divorcée** (geschieden): marié, mariée
+- **brave** (lieb): méchant, méchante
+- **gentil, gentille** (lieb, nett): méchant, méchante
+- **bon, bonne** (gut, gütig / gut): méchant, méchante; mauvais, mauvaise
+- **aimable** (freundlich): antipathique
+- **sage** (brav, artig): méchant, méchante
+- **sympathique** (sympathisch): antipathique
+- **calme** (ruhig): nerveux, nerveuse; excité, excitée
+- **courageux, courageuse** (mutig): lâche
+- **bête** (dumm): malin; intelligent, intelligente
+- **méchant, méchante** (böse, gemein / gemein): brave; gentil, gentille; bon, bonne; sage
+- **lâche** (feige): courageux, courageuse
+- **appliqué, appliquée** (fleißig): paresseux, paresseuse
+- **paresseux, paresseuse** (faul): appliqué, appliquée; actif, active
+- **poli, polie** (höflich): impoli, impolie; mal élevé, mal élevée
+- **impoli, impolie** (unhöflich): poli, polie
+- **antipathique** (unsympathisch): aimable; sympathique
+- **patient, patiente** (geduldig): impatient, impatiente
+- **impatient, impatiente** (ungeduldig): patient, patiente
+- **généreux, généreuse** (großzügig): avare
+- **avare** (geizig): généreux, généreuse
+- **joyeux, joyeuse** (fröhlich): triste
+- **gai, gaie** (fröhlich): triste
+- **prudent, prudente** (vorsichtig): imprudent, imprudente
+- **imprudent, imprudente** (unvorsichtig): prudent, prudente
+- **mal élevé, mal élevée** (ungezogen, unartig): poli, polie
+- **nerveux, nerveuse** (nervös): calme
+- **malin** (schlau): bête
+- **joli, jolie** (hübsch): laid, laide; moche
+- **beau, bel, belle** (schön): laid, laide; moche
+- **laid, laide** (hässlich): joli, jolie; beau, bel, belle
+- **moche** (hässlich): joli, jolie; beau, bel, belle
+- **grand, grande** (groß): petit, petite
+- **petit, petite** (klein): grand, grande
+- **gros, grosse** (dick): maigre; mince
+- **maigre** (dünn, mager / mager): gros, grosse
+- **mince** (schlank): gros, grosse
+- **blond, blonde** (blond): brun, brune
+- **brun, brune** (dunkelhaarig, brünett, braun / braun): blond, blonde
+- **clair, claire** (hell / hell, hell-): foncé, foncée
+- **foncé, foncée** (dunkel / dunkel, dunkel-): clair, claire
+- **avoir bonne mine** (gut aussehen): avoir mauvaise mine
+- **avoir mauvaise mine** (schlecht aussehen): avoir bonne mine
+- **grossir** (zunehmen): maigrir
+- **maigrir** (abnehmen): grossir
+- **soigné, soignée** (gepflegt): mal soigné, mal soignée
+- **mal soigné, mal soignée** (ungepflegt): soigné, soignée
+- **s’habiller** (sich anziehen): se déshabiller
+- **mettre** (anziehen / stellen, legen, setzen): enlever
+- **enlever** (ausziehen / entfernen, wegnehmen): mettre
+- **se déshabiller** (sich ausziehen): s’habiller
+- **étroit, étroite** (eng): large
+- **large** (weit / breit): étroit, étroite
+- **court, courte** (kurz): long, longue
+- **long, longue** (lang): court, courte
+- **démodé, démodée** (altmodisch): à la mode
+- **à la mode** (modisch, in Mode): démodé, démodée
+- **nu, nue** (nackt): habillé, habillée
+- **habillé, habillée** (angezogen, gekleidet): nu, nue
+- **l’amour** (die Liebe): la haine
+- **aimer** (lieben / mögen): haïr; détester
+- **la haine** (der Hass): l’amour
+- **haïr** (hassen): aimer
+- **le mariage** (die Hochzeit, die Trauung, die Ehe): le divorce
+- **se marier** (heiraten): divorcer
+- **fidèle** (treu): infidèle
+- **infidèle** (untreu): fidèle
+- **le divorce** (die Scheidung): le mariage
+- **divorcer** (sich scheiden lassen): se marier
+- **la vie** (das Leben): la mort
+- **vivant, vivante** (lebend, am Leben): mort, morte
+- **vivre** (leben): mourir
+- **la naissance** (die Geburt): la mort
+- **naître** (geboren werden, zur Welt kommen): mourir
+- **la jeunesse** (die Jugend): la vieillesse
+- **jeune** (jung, jugendlich): vieux, vieil, vieille; âgé, âgée
+- **la vieillesse** (das Alter): la jeunesse
+- **vieux, vieil, vieille** (alt): jeune
+- **âgé, âgée** (alt …): jeune
+- **la mort** (der Tod): la vie; la naissance
+- **mort, morte** (tot): vivant, vivante
+- **mourir** (sterben): vivre; naître
+- **se rappeler** (sich erinnern an): oublier
+- **oublier** (vergessen): se rappeler
+- **croire** (glauben): douter
+- **possible** (möglich): impossible
+- **impossible** (unmöglich): possible
+- **la joie** (die Freude): la tristesse
+- **agréable** (angenehm): désagréable
+- **désagréable** (unangenehm): agréable
+- **heureux, heureuse** (glücklich, froh): malheureux, malheureuse; triste
+- **malheureux, malheureuse** (unglücklich): heureux, heureuse
+- **rire** (lachen): pleurer
+- **adorer** (sehr gern haben): détester
+- **content, contente** (zufrieden): mécontent, mécontente
+- **la tristesse** (die Traurigkeit): la joie
+- **triste** (traurig): joyeux, joyeuse; gai, gaie; heureux, heureuse
+- **pleurer** (weinen): rire
+- **mécontent, mécontente** (unzufrieden): content, contente
+- **détester** (nicht leiden können): aimer; adorer
+- **excité, excitée** (aufgeregt): calme
+- **excitant, excitante** (aufregend): ennuyeux, ennuyeuse
+- **ennuyeux, ennuyeuse** (langweilig): excitant, excitante; intéressant, intéressante; passionnant, passionnante
+- **douter** (bezweifeln): croire
+- **le bruit** (das Geräusch, der Krach, der Lärm): le silence
+- **parler** (sprechen, reden): se taire
+- **le silence** (die Ruhe, das Schweigen): le bruit
+- **se taire** (schweigen): parler
+- **la question** (die Frage): la réponse
+- **la réponse** (die Antwort): la question
+- **oui** (ja): non
+- **non** (nein): oui
+- **l’ordre** (der Befehl / die Ordnung / der Auftrag / die Reihenfolge): le désordre
+- **permettre** (erlauben, gestatten): interdire
+- **interdire** (verbieten, untersagen): permettre
+- **la permission** (die Erlaubnis): l’interdiction
+- **l’autorisation** (die Genehmigung, die Erlaubnis): l’interdiction
+- **l’interdiction** (das Verbot): la permission; l’autorisation
+- **accepter** (mit … einverstanden sein, sich bereit erklären zu / annehmen): refuser
+- **avoir raison** (recht haben): avoir tort
+- **avoir tort** (unrecht haben): avoir raison
+- **l’avantage** (der Vorteil): l’inconvénient
+- **l’inconvénient** (der Nachteil): l’avantage
+- **refuser** (ablehnen, zurückweisen, sich weigern): accepter
+- **le mensonge** (die Lüge): la vérité
+- **Bonjour !** (Guten Tag!; Guten Morgen!): Au revoir !
+- **Au revoir !** (Auf Wiedersehen! / Auf Wiederhören!): Bonjour !
+- **Moi aussi.** (Ich auch.): Moi non plus.
+- **Moi non plus.** (Ich auch nicht.): Moi aussi.
+- **Tant mieux !** (Umso besser!): Tant pis !
+- **Tant pis !** (Da kann man nichts machen!; Schade!): Tant mieux !
+- **chercher** (suchen): trouver
+- **trouver** (finden / vorkommen): chercher
+- **quitter** (verlassen): rester
+- **dormir** (schlafen): se réveiller
+- **s’endormir** (einschlafen): se réveiller; se lever
+- **se réveiller** (aufwachen): dormir; s’endormir
+- **se lever** (aufstehen / aufgehen): s’endormir; se coucher
+- **la fin** (der Schluss, das Ende / das Ende): le début
+- **terminer** (beenden, abschließen / beenden): commencer
+- **descendre** (nach unten bringen / hinuntergehen): monter
+- **ramasser** (aufheben): laisser tomber
+- **laisser tomber** (fallen lassen): ramasser
+- **réussir à** ((es) schaffen): échouer à; rater
+- **la confiance** (das Vertrauen): la méfiance
+- **la méfiance** (das Misstrauen): la confiance
+- **propre** (eigen / sauber): sale
+- **donner** (geben): prendre; recevoir
+- **prendre** (nehmen): donner
+- **apporter** (bringen, mitbringen): emporter
+- **emporter** (mitnehmen): apporter
+- **recevoir** (erhalten, bekommen): donner; envoyer
+- **prêter** ((ver)leihen): emprunter
+- **emprunter** ((aus)leihen): prêter
+- **la maladie** (die Krankheit): la santé
+- **malade** (krank): sain, saine
+- **la santé** (die Gesundheit): la maladie
+- **sain, saine** (gesund): malade
+- **dépendre de** (abhängig sein von): indépendant, indépendante
+- **le fumeur, la fumeuse** (der Raucher, die Raucherin): le non-fumeur, la non-fumeuse
+- **le non-fumeur, la non-fumeuse** (der Nichtraucher, die Nichtraucherin): le fumeur, la fumeuse
+- **intéressant, intéressante** (interessant): ennuyeux, ennuyeuse
+- **exact, exacte** (richtig): faux, fausse
+- **juste** (richtig / gerecht): faux, fausse; injuste
+- **correct, correcte** (richtig, korrekt): faux, fausse
+- **faux, fausse** (falsch): exact, exacte; juste; correct, correcte
+- **excellent, excellente** (ausgezeichnet, hervorragend): mauvais, mauvaise
+- **mauvais, mauvaise** (schlecht): bon, bonne; excellent, excellente
+- **simple** (einfach): difficile
+- **facile** (leicht, einfach): difficile
+- **difficile** (schwierig, schwer): simple; facile
+- **présent, présente** (anwesend, da): être absent, être absente
+- **être absent, être absente** (fehlen): présent, présente
+- **échouer à** (durchfallen): réussir à
+- **rater** (nicht bestehen / verpassen): réussir à
+- **insuffisant, insuffisante** (ungenügend): suffisant, suffisante
+- **intelligent, intelligente** (intelligent): bête
+- **compréhensible** (verständlich): incompréhensible
+- **incompréhensible** (unverständlich): compréhensible
+- **masculin, masculine** (männlich): féminin, féminine
+- **féminin, féminine** (weiblich): masculin, masculine
+- **le singulier** (der Singular): le pluriel
+- **le pluriel** (der Plural): le singulier
+- **la langue maternelle** (die Muttersprache): la langue étrangère
+- **la langue étrangère** (die Fremdsprache): la langue maternelle
+- **la matière principale** (das Hauptfach): la matière secondaire
+- **la matière secondaire** (das Nebenfach): la matière principale
+- **l’employé, l’employée** (der Angestellte, die Angestellte): l’employeur, l’employeuse
+- **à son compte** (freiberuflich): employé, employée
+- **indépendant, indépendante** (selbstständig / unabhängig): dépendre de
+- **le supérieur, la supérieure** (der Vorgesetzte, die Vorgesetzte): le subordonné, la subordonnée
+- **le subordonné, la subordonnée** (der Untergebene, die Untergebene): le supérieur, la supérieure
+- **adroit, adroite** (geschickt): maladroit, maladroite
+- **maladroit, maladroite** (ungeschickt): adroit, adroite
+- **capable** (fähig): incapable
+- **incapable** (unfähig): capable
+- **l’emploi** (die Anstellung, die Stelle, die Beschäftigung, der Arbeitsplatz): le chômage
+- **l’employeur, l’employeuse** (der Arbeitgeber, die Arbeitgeberin): l’employé, l’employée
+- **employé, employée** (angestellt): à son compte
+- **engager** (einstellen): licencier; démissionner; virer
+- **embaucher** (anstellen, einstellen): licencier; virer
+- **le chômage** (die Arbeitslosigkeit): l’emploi
+- **licencier** (entlassen): engager; embaucher
+- **démissionner** (kündigen): engager
+- **virer** (feuern): engager; embaucher
+- **la chance** (die Chance / das Glück): la malchance
+- **gagner** (verdienen / gewinnen, siegen): perdre
+- **doucement** (leise): fort
+- **fort** (laut): doucement
+- **antique** (antik): moderne
+- **moderne** (modern): antique
+- **la comédie** (die Komödie): la tragédie
+- **la tragédie** (die Tragödie): la comédie
+- **le long métrage** (der Spielfilm): le court métrage
+- **le court métrage** (der Kurzfilm): le long métrage
+- **sortir** (ausgehen / hinausgehen): entrer
+- **lent, lente** (langsam): vite; rapide
+- **vite** (schnell): lent, lente
+- **rapide** (schnell): lent, lente
+- **la victoire** (der Sieg): la défaite
+- **le/la vainqueur** (der Sieger, die Siegerin): le perdant, la perdante
+- **la défaite** (die Niederlage): la victoire
+- **le perdant, la perdante** (der Verlierer, die Verliererin): le/la vainqueur
+- **perdre** (verlieren): gagner
+- **le départ** (der Start / die Abreise, die Abfahrt): la ligne d’arrivée; l’arrivée
+- **la ligne d’arrivée** (das Ziel, die Ziellinie): le départ
+- **passionnant, passionnante** (spannend): ennuyeux, ennuyeuse
+- **la malchance** (das Pech): la chance
+- **actif, active** (aktiv): paresseux, paresseuse
+- **l’achat** (der Kauf, der Einkauf): la vente
+- **acheter** (kaufen): vendre
+- **la vente** (der Verkauf): l’achat
+- **vendre** (verkaufen): acheter
+- **ouvert, ouverte** (offen, geöffnet): fermé, fermée
+- **fermé, fermée** (geschlossen): ouvert, ouverte
+- **neuf, neuve** (neu): d’occasion
+- **nouveau, nouvel, nouvelle** (neu): d’occasion; ancien, ancienne
+- **d’occasion** (gebraucht, Gebraucht-): neuf, neuve; nouveau, nouvel, nouvelle
+- **cher, chère** (teuer): bon marché
+- **bon marché** (billig, günstig, preiswert): cher, chère
+- **dépenser** (ausgeben): économiser
+- **sucré, sucrée** (süß): acide; salé, salée; amer, amère
+- **acide** (sauer): sucré, sucrée
+- **salé, salée** (salzig): sucré, sucrée
+- **cuit, cuite** (gar): cru, crue
+- **cru, crue** (roh): cuit, cuite
+- **amer, amère** (bitter): sucré, sucrée
+- **sec** (trocken): mouillé, mouillée
+- **plein, pleine** (voll): vide
+- **vide** (leer): plein, pleine
+- **l’entrée** (die Vorspeise / der Eingang / der Eintritt): la sortie
+- **mettre la table** (den Tisch decken): desservir la table
+- **desservir la table** (den Tisch abräumen): mettre la table
+- **entrer** (eintreten / eingeben / hineingehen): sortir
+- **la construction** (der Bau): la destruction
+- **construire** (bauen): détruire
+- **le/la propriétaire** (der Eigentümer, die Eigentümerin, der Vermieter, die Vermieterin): le/la locataire
+- **le/la locataire** (der Mieter, die Mieterin): le/la propriétaire
+- **le plafond** (die Decke): le sol
+- **la sortie** (der Ausgang, die Ausfahrt / die Ausfahrt): l’entrée
+- **ouvrir** (öffnen): fermer
+- **fermer** (schließen): ouvrir
+- **le sol** (der Fußboden / der Boden): le plafond
+- **à l’intérieur** (drinnen, innen): dehors
+- **dehors** (draußen): à l’intérieur; dedans
+- **être assis, être assise** (sitzen): être couché, être couchée; être debout
+- **allumer** (anmachen, anzünden): éteindre
+- **éteindre** (ausmachen / herunterfahren): allumer
+- **sale** (schmutzig, dreckig): propre
+- **la propreté** (die Sauberkeit): la saleté
+- **la saleté** (der Schmutz): la propreté
+- **le désordre** (die Unordnung): l’ordre
+- **partir** (abfahren): rentrer; rester; arriver
+- **le retour** (die Rückkehr, der Rückweg / die Rückfahrt): l’aller
+- **rentrer** (nach Hause kommen, nach Hause fahren): partir
+- **valide** (gültig): périmé, périmée
+- **périmé, périmée** (ungültig, abgelaufen): valide
+- **la campagne** (das Land): la ville
+- **la ville** (die Stadt): la campagne; le village
+- **le centre-ville** (das Stadtzentrum, die Stadtmitte, die Innenstadt): la banlieue; la périphérie
+- **le village** (das Dorf): la ville
+- **la banlieue** (der Vorort): le centre-ville
+- **la périphérie** (der Stadtrand): le centre-ville
+- **l’arrivée** (die Ankunft): le départ
+- **l’aller** (die Hinfahrt): le retour
+- **l’aller simple** (die Fahrkarte für eine einfache Fahrt): l’aller et retour
+- **l’aller et retour** (die Rückfahrkarte): l’aller simple
+- **décoller** (starten): atterrir
+- **atterrir** (landen): décoller
+- **avancer** (vor(wärts)fahren / weitergehen): reculer
+- **reculer** (rückwärts fahren): avancer
+- **consommer** (verbrauchen): produire
+- **le raccourci** (die Abkürzung): le détour
+- **le détour** (der Umweg): le raccourci
+- **freiner** (bremsen): accélérer
+- **la terre** (die Erde): le ciel
+- **la montagne** (das Gebirge, die Berge): la vallée; la plaine
+- **la vallée** (das Tal): la montagne
+- **la plaine** (die Ebene, das Flachland): la montagne
+- **le nord** (der Norden): le sud
+- **du nord** (Nord-): du sud
+- **au nord de** (nördlich von): au sud de
+- **le sud** (der Süden): le nord
+- **du sud** (Süd-): du nord
+- **au sud de** (südlich von): au nord de
+- **l’ouest** (der Westen): l’est
+- **de l’ouest** (West-): de l’est
+- **à l’ouest de** (westlich von): à l’est de
+- **l’est** (der Osten): l’ouest
+- **de l’est** (Ost-): de l’ouest
+- **à l’est de** (östlich von): à l’ouest de
+- **septentrional, septentrionale** (nördlich): méridional, méridionale
+- **méridional, méridionale** (südlich): septentrional, septentrionale
+- **occidental, occidentale** (westlich): oriental, orientale
+- **oriental, orientale** (östlich): occidental, occidentale
+- **le ciel** (der Himmel): la terre
+- **la lune** (der Mond): le soleil
+- **le soleil** (die Sonne): la lune
+- **le lever du soleil** (der Sonnenaufgang): le coucher de soleil
+- **le coucher de soleil** (der Sonnenuntergang): le lever du soleil
+- **se coucher** (untergehen): se lever
+- **la marée basse** (die Ebbe): la marée haute
+- **la marée haute** (die Flut): la marée basse
+- **la chaleur** (die Hitze, die Wärme): le froid
+- **chaud, chaude** (heiß, warm): froid, froide
+- **le froid** (die Kälte): la chaleur
+- **froid, froide** (kalt): chaud, chaude
+- **mouillé, mouillée** (nass): sec
+- **la destruction** (die Zerstörung): la construction
+- **détruire** (zerstören): construire
+- **la pollution de l’environnement** (die Umweltverschmutzung): la protection de l’environnement
+- **la protection de l’environnement** (der Umweltschutz): la pollution de l’environnement
+- **envoyer** (schicken, senden): recevoir
+- **la vérité** (die Wahrheit): le mensonge
+- **en ligne** (online): hors connexion
+- **hors connexion** (offline): en ligne
+- **décrocher** (abnehmen, ans Telefon gehen, sich melden): raccrocher
+- **raccrocher** (auflegen): décrocher
+- **se connecter** (sich einloggen): se déconnecter
+- **se déconnecter** (sich ausloggen): se connecter
+- **installer** (installieren): désinstaller; supprimer
+- **désinstaller** (deinstallieren): installer
+- **supprimer** (löschen): installer
+- **exporter** (exportieren, ausführen): importer
+- **importer** (importieren, einführen): exporter
+- **produire** (produzieren): consommer
+- **économiser** (sparen): dépenser
+- **augmenter** ((an)steigen, steigern, erhöhen): baisser
+- **baisser** (sinken, senken, verringern): augmenter
+- **le bénéfice** (der Gewinn): la perte
+- **la perte** (der Verlust): le bénéfice
+- **les recettes** (die Einnahmen): les dépenses
+- **les dépenses** (die Ausgaben): les recettes
+- **apprivoisé, apprivoisée** (zahm): sauvage
+- **sauvage** (wild): apprivoisé, apprivoisée
+- **utile** (nützlich): inutile
+- **inutile** (nutzlos): utile
+- **négatif, négative** (negativ): positif, positive
+- **positif, positive** (positiv): négatif, négative
+- **lourd, lourde** (schwer): léger, légère
+- **épais, épaisse** (dick): fin, fine
+- **fin, fine** (dünn): épais, épaisse
+- **léger, légère** (leicht): lourd, lourde
+- **mou, mol, molle** (weich): dur, dure
+- **dur, dure** (hart): mou, mol, molle
+- **solide** (fest): fragile
+- **fragile** (zerbrechlich): solide
+- **lisse** (glatt): rugueux, rugueuse
+- **rugueux, rugueuse** (rau): lisse
+- **privé, privée** (privat, Privat-): public, publique
+- **public, publique** (öffentlich): privé, privée
+- **la pauvreté** (die Armut): la richesse
+- **pauvre** (arm): riche; fortuné, fortunée
+- **la misère** (das Elend): la richesse
+- **la richesse** (der Reichtum): la pauvreté; la misère
+- **riche** (reich): pauvre
+- **fortuné, fortunée** (wohlhabend): pauvre
+- **étranger, étrangère** (ausländisch, fremd): national, nationale
+- **l’émigré, l’émigrée** (der Auswanderer, die Auswanderin, der Emigrant, die Emigrantin): l’immigré, l’immigrée
+- **émigrer** (auswandern): immigrer
+- **l’immigré, l’immigrée** (der Einwanderer, die Einwanderin, der Immigrant, die Immigrantin): l’émigré, l’émigrée
+- **immigrer** (einwandern): émigrer
+- **moral, morale** (moralisch): immoral, immorale
+- **immoral, immorale** (unmoralisch): moral, morale
+- **l’athée** (der Atheist, die Atheistin): croyant, croyante
+- **croyant, croyante** (gläubig): l’athée
+- **le paradis** (das Paradies): l’enfer
+- **l’enfer** (die Hölle): le paradis
+- **l’ange** (der Engel): le diable
+- **le diable** (der Teufel): l’ange
+- **la démocratie** (die Demokratie): la dictature
+- **la dictature** (die Diktatur): la démocratie
+- **extérieur, extérieure** (Außen-): intérieur, intérieure
+- **intérieur, intérieure** (Innen-): extérieur, extérieure
+- **la majorité** (die Mehrheit): la minorité
+- **la minorité** (die Minderheit): la majorité
+- **la guerre** (der Krieg): la paix
+- **la paix** (der Friede(n)): la guerre
+- **la défense** (die Verteidigung): l’attaque
+- **l’attaque** (der Angriff): la défense
+- **occuper** (besetzen): libérer
+- **libérer** (befreien): occuper
+- **national, nationale** (national, National-): étranger, étrangère; international, internationale
+- **international, internationale** (international): national, nationale
+- **légal, légale** (legal, (gesetzlich) erlaubt): illégal, illégale
+- **illégal, illégale** (illegal, (gesetzlich) verboten): légal, légale
+- **injuste** (ungerecht): juste
+- **innocent, innocente** (unschuldig): coupable
+- **coupable** (schuldig): innocent, innocente
+- **punir** (bestrafen): acquitter
+- **acquitter** (freisprechen): punir
+- **le printemps** (der Frühling, das Frühjahr): l’automne
+- **l’été** (der Sommer): l’hiver
+- **l’automne** (der Herbst): le printemps
+- **l’hiver** (der Winter): l’été
+- **le jour ouvrable** (der Werktag): le jour férié; le week-end
+- **le jour férié** (der Feiertag): le jour ouvrable
+- **le week-end** (das Wochenende): le jour ouvrable
+- **le jour** (der Tag): la nuit
+- **le matin** (der Morgen, der Vormittag / morgens, vormittags): le soir
+- **midi** (zwölf Uhr mittags): minuit
+- **le soir** (der Abend / abends): le matin
+- **la nuit** (die Nacht): le jour
+- **minuit** (Mitternacht): midi
+- **maintenant** (jetzt): autrefois
+- **le présent** (die Gegenwart): le passé; l’avenir
+- **actuel, actuelle** (jetzig, aktuell): ancien, ancienne
+- **dernier, dernière** (neueste(r, -s) / letzte(r, -s)): prochain, prochaine
+- **le passé** (die Vergangenheit): le présent; l’avenir
+- **ancien, ancienne** (ehemalig): nouveau, nouvel, nouvelle; actuel, actuelle
+- **hier** (gestern): demain
+- **l’avenir** (die Zukunft): le présent; le passé
+- **demain** (morgen): hier
+- **actuellement** (zurzeit): autrefois
+- **autrefois** (damals): maintenant; actuellement
+- **durer** (dauern): cesser
+- **souvent** (oft): rarement; ne … jamais
+- **rarement** (selten): souvent; toujours
+- **toujours** (immer): rarement; ne … jamais
+- **ne … jamais** (nie(mals)): souvent; toujours
+- **fréquent, fréquente** (häufig): rare
+- **avant** (vorher, vor): après
+- **à l’heure** (pünktlich): en retard
+- **en avance** (zu früh): tard; en retard
+- **après** (nach, danach, nachher): avant
+- **tôt** (früh): tard
+- **tard** (spät): en avance; tôt
+- **en retard** (zu spät): à l’heure; en avance
+- **commencer** (beginnen): terminer; finir; cesser
+- **le début** (der Anfang): la fin
+- **rester** (bleiben): quitter; partir
+- **finir** (ausgehen): commencer
+- **cesser** (aufhören): durer; commencer
+- **ici** (hier): là-bas
+- **là-bas** (dort (drüben)): ici
+- **sur** (auf): sous
+- **sous** (unter): sur
+- **quelque part** (irgendwo): nulle part
+- **nulle part** (nirgendwo): quelque part; partout
+- **partout** (überall): nulle part
+- **loin** (weit): près de
+- **près de** (in der Nähe): loin
+- **devant** (vor): derrière
+- **derrière** (hinter): devant
+- **à droite** (rechts): à gauche
+- **droit, droite** (rechte(r, -s) / gerade): gauche
+- **à gauche** (links): à droite
+- **gauche** (linke(r, -s)): droit, droite
+- **haut, haute** (hoch): bas, basse
+- **en haut** (oben): en bas
+- **au-dessus de** (über): au-dessous de
+- **bas, basse** (niedrig): haut, haute
+- **en bas** (unten): en haut
+- **au-dessous de** (unter): au-dessus de
+- **dedans** (drinnen): dehors
+- **monter** (hochgehen): descendre; tomber
+- **tomber** ((hin)fallen): monter
+- **être couché, être couchée** (liegen): être assis, être assise; être debout
+- **être debout** (stehen): être assis, être assise; être couché, être couchée
+- **accélérer** (beschleunigen): freiner; ralentir
+- **ralentir** (langsamer fahren): accélérer
+- **venir** (kommen): s’en aller
+- **apparaître** (erscheinen): disparaître
+- **s’en aller** ((weg)gehen): venir
+- **arriver** (ankommen): partir
+- **disparaître** (verschwinden): apparaître
+- **blanc, blanche** (weiß): noir, noire
+- **noir, noire** (schwarz): blanc, blanche
+- **rond, ronde** (rund): angulaire
+- **angulaire** (eckig): rond, ronde
+- **additionner** (addieren): soustraire
+- **soustraire** (subtrahieren): additionner
+- **multiplier** (multiplizieren): diviser
+- **diviser** (dividieren): multiplier
+- **suffisant, suffisante** (ausreichend): insuffisant, insuffisante
+- **beaucoup** (sehr): peu
+- **beaucoup de** (viel(e)): un peu de; moins de
+- **plus** (mehr): moins de
+- **un peu de** (etwas): beaucoup de
+- **peu** (wenig): beaucoup
+- **moins de** (weniger): beaucoup de; plus
+- **aucun, aucune** (kein(e)): tout, toute
+- **rien** (nichts): tout
+- **tout, toute** (alle): aucun, aucune
+- **tout** (alles): rien
+- **tout le monde** (jeder / alle): ne … personne
+- **ne … personne** (niemand): tout le monde
+- **prochain, prochaine** (nächste(r, -s)): dernier, dernière
+- **même** (derselbe, dieselbe, dasselbe / sogar): autre
+- **autre** (andere(r, -s)): même
+- **différent, différente** (verschieden): pareil, pareille
+- **pareil, pareille** (gleich): différent, différente
+- **spécial, spéciale** (besondere(r, -s)): normal, normale; général, générale
+- **normal, normale** (normal): spécial, spéciale
+- **général, générale** (allgemein): spécial, spéciale
+- **rare** (selten): fréquent, fréquente
+- **la cause** (die Ursache): la conséquence
+- **la conséquence** (die Folge): la cause
+- **aussi** (auch): non plus
+- **non plus** (auch nicht): aussi
+- **avec** (mit): sans
+- **sans** (ohne): avec
+
+## Wörter der gleichen Familie (1812 Wörter)
+
+- **l’homme** (der Mann / der Mensch): humain, humaine; l’homme d’affaires, la femme d’affaires; l’homme politique, la femme politique; les droits de l’homme
+- **madame** (Frau): la mademoiselle
+- **la femme** (die Frau / die Ehefrau, die Frau): la femme au foyer
+- **la mademoiselle** (das Fräulein, die Frau): madame
+- **l’enfant** (das Kind): les enfants; l’enfant adoptif; l’enfance
+- **la fille** (das Mädchen / die Tochter): le petit-fils, la petite-fille; la belle-fille
+- **appeler** (nennen / rufen): s’appeler; l’appel
+- **s’appeler** (heißen): appeler; l’appel
+- **le nom** (der Name / das Substantiv): le nom de famille; le prénom; le surnom; nommer; le nom d’utilisateur
+- **le nom de famille** (der Familienname, der Nachname): le nom; le prénom; le surnom; nommer; le nom d’utilisateur
+- **le prénom** (der Vorname): le nom; le nom de famille; le surnom; nommer; le nom d’utilisateur
+- **marié, mariée** (verheiratet): le mariage; se marier; le mari; le marié, la mariée
+- **veuf, veuve** (verwitwet): le veuf, la veuve
+- **séparé, séparée** (getrennt): la séparation; se séparer; séparer
+- **venir de** (kommen aus): devenir; revenir; venir
+- **la personne** (die Person): la personnalité; personnel, personnelle
+- **majeur, majeure** (volljährig): le majeur; la majorité
+- **mineur, mineure** (minderjährig): la minorité
+- **la nationalité** (die Staatsangehörigkeit / die Nationalität): la fête nationale; le nationalisme; l’Assemblée nationale; la nation; national, nationale; international, internationale
+- **l’état civil** (der Familienstand): l’état; civil, civile; l’État; de l’État
+- **divorcé, divorcée** (geschieden): le divorce; divorcer
+- **le surnom** (der Spitzname): le nom; le nom de famille; le prénom; nommer; le nom d’utilisateur
+- **aimable** (freundlich): l’amour; aimer; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **le charme** (der Charme): charmant, charmante
+- **charmant, charmante** (charmant): le charme
+- **la raison** (die Vernunft / der Grund): raisonnable; avoir raison
+- **raisonnable** (vernünftig): la raison; avoir raison
+- **sympathique** (sympathisch): antipathique
+- **comique** (komisch): la comédie
+- **le courage** (der Mut): courageux, courageuse; encourager; Bon courage !
+- **courageux, courageuse** (mutig): le courage; encourager; Bon courage !
+- **la personnalité** (die Persönlichkeit): la personne; personnel, personnelle
+- **poli, polie** (höflich): impoli, impolie
+- **impoli, impolie** (unhöflich): poli, polie
+- **antipathique** (unsympathisch): sympathique
+- **l’honnêteté** (die Ehrlichkeit): honnête
+- **honnête** (ehrlich): l’honnêteté
+- **la patience** (die Geduld): patient, patiente; impatient, impatiente; le patient, la patiente
+- **patient, patiente** (geduldig): la patience; impatient, impatiente; le patient, la patiente
+- **impatient, impatiente** (ungeduldig): la patience; patient, patiente; le patient, la patiente
+- **joyeux, joyeuse** (fröhlich): la joie; se réjouir (de); Joyeux Noël !; Joyeuses Pâques !
+- **la curiosité** (die Neugier(de)): curieux, curieuse
+- **curieux, curieuse** (neugierig): la curiosité
+- **prudent, prudente** (vorsichtig): imprudent, imprudente
+- **imprudent, imprudente** (unvorsichtig): prudent, prudente
+- **la passion** (die Leidenschaft): passionné, passionnée; passionnant, passionnante
+- **passionné, passionnée** (leidenschaftlich): la passion; passionnant, passionnante
+- **mal élevé, mal élevée** (ungezogen, unartig): élever; l’élève
+- **sensible** (empfindlich, sensibel): le sentiment; la sensation; sentir; se sentir
+- **la fierté** (der Stolz): fier, fière
+- **fier, fière** (stolz): la fierté
+- **ressembler à** (ähneln, gleichen): se ressembler; ressembler
+- **se ressembler** (sich ähnlich sein, sich gleichen): ressembler à; ressembler
+- **la beauté** (die Schönheit): beau, bel, belle
+- **beau, bel, belle** (schön): la beauté
+- **grand, grande** (groß): la grande famille; les grands-parents; le grand-père; la grand-mère; grandir; la grande école; le grand magasin; la grande surface
+- **petit, petite** (klein): le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; les petits pois; le petit-suisse; le petit-beurre; le petit-déjeuner; la petite cuillère
+- **gros, grosse** (dick): grossir
+- **maigre** (dünn, mager / mager): maigrir
+- **la coiffure** (die Frisur): se coiffer; le coiffeur, la coiffeuse
+- **se coiffer** (sich frisieren): la coiffure; le coiffeur, la coiffeuse
+- **la mine** (der Gesichtsausdruck): avoir bonne mine; avoir mauvaise mine
+- **avoir bonne mine** (gut aussehen): la mine; avoir mauvaise mine
+- **avoir mauvaise mine** (schlecht aussehen): la mine; avoir bonne mine
+- **grossir** (zunehmen): gros, grosse
+- **maigrir** (abnehmen): maigre
+- **soigné, soignée** (gepflegt): mal soigné, mal soignée; soigner; les premiers soins; le soin
+- **mal soigné, mal soignée** (ungepflegt): soigné, soignée; soigner; les premiers soins; le soin
+- **la mode** (die Mode): démodé, démodée; à la mode
+- **s’habiller** (sich anziehen): se déshabiller; habillé, habillée
+- **se déshabiller** (sich ausziehen): s’habiller; habillé, habillée
+- **porter** (tragen, anhaben / tragen): apporter; emporter; exporter; importer
+- **essayer** (anprobieren / versuchen): l’essai
+- **se changer** (sich umziehen): échanger; changer; le changement
+- **aller** (stehen, passen / fahren, fliegen, gehen): aller ensemble; aller voir; aller bien; l’aller; l’aller simple; l’aller et retour; s’en aller
+- **aller ensemble** (zusammenpassen): aller; aller voir; aller bien; l’aller; l’aller simple; l’aller et retour; s’en aller
+- **la chemise** (das Hemd): le chemisier; la chemise de nuit; la chemisette
+- **le chemisier** (die Bluse): la chemise; la chemise de nuit; la chemisette
+- **le bas** (der Strumpf): bas, basse; en bas
+- **la chaussette** (die Socke): la chaussure; le magasin de chaussures; le chausson aux pommes
+- **la chaussure** (der Schuh): la chaussette; le magasin de chaussures; le chausson aux pommes
+- **la chemise de nuit** (das Nachthemd): la chemise; le chemisier; la chemisette; la nuit
+- **le slip** (der Slip): le slip de bain
+- **le maillot de bain** (der Badeanzug): le slip de bain; prendre un bain; prendre un bain de soleil; la salle de bains; la baignoire
+- **le slip de bain** (die Badehose): le slip; le maillot de bain; prendre un bain; prendre un bain de soleil; la salle de bains; la baignoire
+- **court, courte** (kurz): le court métrage
+- **long, longue** (lang): le long métrage; longtemps
+- **la chemisette** (das Unterhemd): la chemise; le chemisier; la chemise de nuit
+- **démodé, démodée** (altmodisch): la mode; à la mode
+- **à la mode** (modisch, in Mode): la mode; démodé, démodée
+- **la fermeture éclair** (der Reißverschluss): fermé, fermée; fermer; fermer à clé
+- **habillé, habillée** (angezogen, gekleidet): s’habiller; se déshabiller
+- **le sac** (die Tasche / die Tüte, der Sack): le sac à main; le sac à provisions; le sac à dos; le sac de voyage; le sac de couchage
+- **le sac à main** (die Handtasche): le sac; la main; la main d’œuvre; le sac à provisions; le sac à dos; le sac de voyage; le sac de couchage
+- **le porte-monnaie** (das Portemonnaie, der Geldbeutel): la monnaie
+- **le parapluie** (der Regenschirm): le parasol
+- **les lunettes de soleil** (die Sonnenbrille): le coup de soleil; la crème solaire; prendre un bain de soleil; le soleil; le lever du soleil; le coucher de soleil; solaire
+- **la ceinture** (der Gürtel): la ceinture de sécurité; attacher sa ceinture
+- **les bijoux** (der Schmuck): les bijoux fantaisie; la bijouterie
+- **les bijoux fantaisie** (der Modeschmuck): les bijoux; la bijouterie
+- **la famille** (die Familie): familial, familiale; la grande famille; la famille monoparentale; les allocations familiales
+- **familial, familiale** (familiär, Familien-): la famille; la grande famille; la famille monoparentale; les allocations familiales
+- **la grande famille** (die Großfamilie): grand, grande; la famille; familial, familiale; les grands-parents; le grand-père; la grand-mère; la famille monoparentale; grandir; la grande école; les allocations familiales; le grand magasin; la grande surface
+- **les parents** (die Eltern): les grands-parents; les beaux-parents; le parent, la parente; parent, parente; le parent isolé; le congé parental
+- **le père** (der Vater): le grand-père; le beau-père
+- **la mère** (die Mutter): la grand-mère; la belle-mère
+- **le fils** (der Sohn): le petit-fils, la petite-fille
+- **le frère** (der Bruder): les frères et sœurs; le beau-frère
+- **la sœur** (die Schwester): les frères et sœurs; la belle-sœur
+- **les frères et sœurs** (die Geschwister): le frère; la sœur; le beau-frère; la belle-sœur
+- **les enfants** (die Kinder): l’enfant; l’enfant adoptif; l’enfance
+- **les grands-parents** (die Großeltern): grand, grande; la grande famille; les parents; le grand-père; la grand-mère; les beaux-parents; le parent, la parente; parent, parente; le parent isolé; grandir; la grande école; le congé parental; le grand magasin; la grande surface
+- **le grand-père** (der Großvater): grand, grande; la grande famille; le père; les grands-parents; la grand-mère; le beau-père; grandir; la grande école; le grand magasin; la grande surface
+- **la grand-mère** (die Großmutter): grand, grande; la grande famille; la mère; les grands-parents; le grand-père; la belle-mère; grandir; la grande école; le grand magasin; la grande surface
+- **s’occuper de** (sich kümmern um): l’occupation; occupé, occupée; occuper
+- **le petit-fils, la petite-fille** (der Enkel, die Enkelin): la fille; petit, petite; le fils; la belle-fille; le petit ami, la petite amie; le petit pain; les petits pois; le petit-suisse; le petit-beurre; le petit-déjeuner; la petite cuillère
+- **les beaux-parents** (die Schwiegereltern): les parents; les grands-parents; le parent, la parente; parent, parente; le parent isolé; le congé parental
+- **le beau-père** (der Schwiegervater): le père; le grand-père
+- **la belle-mère** (die Schwiegermutter): la mère; la grand-mère
+- **le beau-frère** (der Schwager): le frère; les frères et sœurs
+- **la belle-sœur** (die Schwägerin): la sœur; les frères et sœurs
+- **la belle-fille** (die Schwiegertochter): la fille; le petit-fils, la petite-fille
+- **le parent, la parente** (der Verwandte, die Verwandte): les parents; les grands-parents; les beaux-parents; parent, parente; le parent isolé; le congé parental
+- **parent, parente** (verwandt): les parents; les grands-parents; les beaux-parents; le parent, la parente; le parent isolé; le congé parental
+- **élever** (großziehen / züchten): mal élevé, mal élevée; l’élève; l’élevage
+- **le jumeau** (der Zwilling, der Zwillingsbruder): la jumelle
+- **la jumelle** (der Zwilling, die Zwillingsschwester): le jumeau
+- **l’enfant adoptif** (das Adoptivkind): l’enfant; les enfants; adopter; l’enfance
+- **adopter** (adoptieren): l’enfant adoptif
+- **l’amour** (die Liebe): aimable; aimer; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **aimer** (lieben / mögen): aimable; l’amour; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **s’aimer** (sich lieben): aimable; l’amour; aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **la haine** (der Hass): haïr
+- **haïr** (hassen): la haine
+- **amoureux, amoureuse** (verliebt): aimable; l’amour; aimer; s’aimer; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **tomber amoureux, tomber amoureuse** (sich verlieben): aimable; l’amour; aimer; s’aimer; amoureux, amoureuse; aimer bien faire qc; aimer bien; aimer faire qc
+- **embrasser** (küssen): s’embrasser; prendre dans ses bras; le bras
+- **s’embrasser** (sich küssen): embrasser; prendre dans ses bras; le bras
+- **prendre dans ses bras** (umarmen): embrasser; s’embrasser; le bras
+- **le mariage** (die Hochzeit, die Trauung, die Ehe): marié, mariée; se marier; le mari; le marié, la mariée
+- **se marier** (heiraten): marié, mariée; le mariage; le mari; le marié, la mariée
+- **le mari** (der Ehemann, der Mann): marié, mariée; le mariage; se marier; le marié, la mariée
+- **le ménage** (das Ehepaar / der Haushalt): faire le ménage
+- **fidèle** (treu): infidèle
+- **infidèle** (untreu): fidèle
+- **les fiançailles** (die Verlobung): fiancé, fiancée
+- **fiancé, fiancée** (verlobt): les fiançailles
+- **la séparation** (die Trennung): séparé, séparée; se séparer; séparer
+- **se séparer** (sich trennen): séparé, séparée; la séparation; séparer
+- **le marié, la mariée** (der Bräutigam, die Braut): marié, mariée; le mariage; se marier; le mari
+- **le petit ami, la petite amie** (der (feste) Freund, die (feste) Freundin): petit, petite; le petit-fils, la petite-fille; l’ami, l’amie; le petit pain; les petits pois; le petit-suisse; le petit-beurre; le petit-déjeuner; la petite cuillère
+- **le PACS** (die Eingetragene Lebenspartnerschaft): se pacser
+- **se pacser** (sich verpartnern): le PACS
+- **le divorce** (die Scheidung): divorcé, divorcée; divorcer
+- **divorcer** (sich scheiden lassen): divorcé, divorcée; le divorce
+- **le parent isolé** (der Alleinerziehende, die Alleinerziehende): les parents; les grands-parents; les beaux-parents; le parent, la parente; parent, parente; le congé parental
+- **la famille monoparentale** (die Familie mit einem Elternteil): la famille; familial, familiale; la grande famille; les allocations familiales
+- **l’amitié** (die Freundschaft): l’ami, l’amie; amical, amicale; être ami avec, être amie avec; les amitiés
+- **l’ami, l’amie** (der Freund, die Freundin): le petit ami, la petite amie; l’amitié; amical, amicale; être ami avec, être amie avec; les amitiés
+- **amical, amicale** (freundschaftlich): l’amitié; l’ami, l’amie; être ami avec, être amie avec; les amitiés
+- **personnel, personnelle** (persönlich): la personne; la personnalité
+- **commun, commune** (gemeinsam): les transports en commun; la commune
+- **la rencontre** (die Begegnung, das Treffen): rencontrer
+- **rencontrer** (treffen): la rencontre
+- **la réunion** (die Versammlung / die Besprechung, das Meeting): se réunir
+- **le rendez-vous** (die Verabredung / der Termin): prendre rendez-vous
+- **prendre rendez-vous** (sich verabreden): le rendez-vous
+- **participer** (teilnehmen): la part; la partie
+- **l’invité, l’invitée** (der Gast): inviter
+- **inviter** (einladen): l’invité, l’invitée
+- **aller voir** (besuchen): aller; aller ensemble; voir du monde; prévoir; voir; la vue; aller bien; l’aller; l’aller simple; l’aller et retour; s’en aller
+- **passer** (vorbeikommen / geben, reichen / verbinden mit, durchstellen zu / vorbeigehen): être de passage
+- **la connaissance** (der Bekannte, die Bekannte, die Bekanntschaft / das Wissen, die Kenntnisse): reconnaître; reconnaissant, reconnaissante; s’y connaître; connu, connue
+- **le contact** (der Kontakt): contacter qn
+- **contacter qn** (Kontakt aufnehmen mit j-m): le contact
+- **être ami avec, être amie avec** (befreundet sein mit): l’amitié; l’ami, l’amie; amical, amicale; les amitiés
+- **se réunir** (sich treffen): la réunion
+- **s’entendre** (sich verstehen): entendre
+- **aimer bien faire qc** (etw. gern tun): aimable; l’amour; aimer; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien; aimer faire qc
+- **aimer bien** (mögen): aimable; l’amour; aimer; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer faire qc
+- **voir du monde** (unter Leuten sein, unter Leute gehen): aller voir; prévoir; voir; la vue; le monde
+- **la vie** (das Leben): vivant, vivante; vivre; survivre à; gagner sa vie
+- **vivant, vivante** (lebend, am Leben): la vie; vivre; survivre à; gagner sa vie
+- **vivre** (leben): la vie; vivant, vivante; survivre à; gagner sa vie
+- **la naissance** (die Geburt): naître
+- **naître** (geboren werden, zur Welt kommen): la naissance
+- **l’enfance** (die Kindheit): l’enfant; les enfants; l’enfant adoptif
+- **la jeunesse** (die Jugend): jeune
+- **jeune** (jung, jugendlich): la jeunesse
+- **l’adulte** (der Erwachsene, die Erwachsene): adulte
+- **adulte** (erwachsen): l’adulte
+- **la vieillesse** (das Alter): vieux, vieil, vieille
+- **vieux, vieil, vieille** (alt): la vieillesse
+- **l’âge** (das Alter): âgé, âgée
+- **âgé, âgée** (alt …): l’âge
+- **grandir** (wachsen, aufwachsen): grand, grande; la grande famille; les grands-parents; le grand-père; la grand-mère; la grande école; le grand magasin; la grande surface
+- **la mort** (der Tod): mort, morte; mortel, mortelle; mourir; trouver la mort
+- **mort, morte** (tot): la mort; mortel, mortelle; mourir; trouver la mort
+- **mortel, mortelle** (tödlich): la mort; mort, morte; mourir; trouver la mort
+- **mourir** (sterben): la mort; mort, morte; mortel, mortelle; trouver la mort
+- **trouver la mort** (ums Leben kommen): la mort; mort, morte; mortel, mortelle; mourir
+- **l’enterrement** (die Beerdigung): enterrer
+- **enterrer** (beerdigen): l’enterrement
+- **le veuf, la veuve** (der Witwer, die Witwe): veuf, veuve
+- **humain, humaine** (menschlich): l’homme; l’homme d’affaires, la femme d’affaires; l’homme politique, la femme politique; les droits de l’homme
+- **la pensée** (der Gedanke): penser à; penser de; penser
+- **penser à** (denken an): la pensée; penser de; penser
+- **penser de** (halten von): la pensée; penser à; penser
+- **réfléchir** (nachdenken, überlegen): la réflexion
+- **rappeler** (erinnern / zurückrufen): se rappeler
+- **se rappeler** (sich erinnern an): rappeler
+- **croire** (glauben): incroyable; croyant, croyante
+- **l’espoir** (die Hoffnung): espérer; désespéré, désespérée; J’espère (bien) !
+- **espérer** (hoffen): l’espoir; désespéré, désespérée; J’espère (bien) !
+- **probable** (wahrscheinlich): probablement
+- **probablement** (wahrscheinlich): probable
+- **possible** (möglich): impossible; la possibilité
+- **impossible** (unmöglich): possible; la possibilité
+- **se demander** (sich fragen): demander; demander à qn; la demande
+- **le sens** (der Sinn / die Bedeutung): le non-sens
+- **s’attendre à** (rechnen mit, erwarten): attendre
+- **reconnaître** ((wieder)erkennen): la connaissance; reconnaissant, reconnaissante
+- **remarquer** (bemerken): la remarque
+- **l’apparence** (der Anschein): paraître; apparaître; disparaître
+- **paraître** (scheinen): l’apparence; apparaître; disparaître
+- **l’imagination** (die Fantasie): imaginer
+- **imaginer** (sich vorstellen): l’imagination
+- **tenir compte de** (berücksichtigen): tenir
+- **prévoir** (vorhersehen / vorhersagen): aller voir; voir du monde; voir; la vue
+- **le non-sens** (der Unsinn): le sens
+- **le sentiment** (das Gefühl): sensible; la sensation; sentir; se sentir
+- **la joie** (die Freude): joyeux, joyeuse; se réjouir (de); Joyeux Noël !; Joyeuses Pâques !
+- **le plaisir** (das Vergnügen): plaire
+- **agréable** (angenehm): désagréable
+- **désagréable** (unangenehm): agréable
+- **le bonheur** (das Glück): heureux, heureuse; malheureux, malheureuse; malheureusement
+- **heureux, heureuse** (glücklich, froh): le bonheur; malheureux, malheureuse; malheureusement
+- **malheureux, malheureuse** (unglücklich): le bonheur; heureux, heureuse; malheureusement
+- **malheureusement** (leider): le bonheur; heureux, heureuse; malheureux, malheureuse
+- **le rire** (das Lachen / das Gelächter): rire; le sourire; sourire
+- **rire** (lachen): le rire; le sourire; sourire
+- **le sourire** (das Lächeln): le rire; rire; sourire
+- **sourire** (lächeln): le rire; rire; le sourire
+- **aimer faire qc** (gern etw. tun): aimable; l’amour; aimer; s’aimer; amoureux, amoureuse; tomber amoureux, tomber amoureuse; aimer bien faire qc; aimer bien
+- **préféré, préférée** (Lieblings-): préférer
+- **la surprise** (die Überraschung): surprendre
+- **surprendre** (überraschen): la surprise; prendre; comprendre
+- **content, contente** (zufrieden): mécontent, mécontente
+- **la peur** (die Angst): faire peur à
+- **faire peur à** (erschrecken): la peur
+- **inquiet, inquiète** (beunruhigt, besorgt): s’inquiéter
+- **la tristesse** (die Traurigkeit): triste
+- **triste** (traurig): la tristesse
+- **le doute** (der Zweifel): sans aucun doute; douter
+- **sans aucun doute** (zweifellos): le doute; douter
+- **s’inquiéter** (sich Sorgen machen): inquiet, inquiète
+- **mécontent, mécontente** (unzufrieden): content, contente
+- **se réjouir (de)** (sich freuen (über)): joyeux, joyeuse; la joie
+- **l’admiration** (die Bewunderung): admirer
+- **admirer** (bewundern): l’admiration
+- **l’enthousiasme** (die Begeisterung, der Enthusiasmus): enthousiaste
+- **enthousiaste** (begeistert): l’enthousiasme
+- **excité, excitée** (aufgeregt): excitant, excitante
+- **excitant, excitante** (aufregend): excité, excitée
+- **l’ennui** (die Langeweile): ennuyeux, ennuyeuse; s’ennuyer
+- **ennuyeux, ennuyeuse** (langweilig): l’ennui; s’ennuyer
+- **s’ennuyer** (sich langweilen): l’ennui; ennuyeux, ennuyeuse
+- **la déception** (die Enttäuschung): décevoir
+- **décevoir** (enttäuschen): la déception
+- **reconnaissant, reconnaissante** (dankbar): la connaissance; reconnaître
+- **étonnant, étonnante** (erstaunlich): étonner; s’étonner
+- **étonner** (erstaunen): étonnant, étonnante; s’étonner
+- **s’étonner** (sich wundern): étonnant, étonnante; étonner
+- **la honte** (die Scham): avoir honte
+- **avoir honte** (sich schämen): la honte
+- **douter** (bezweifeln): le doute; sans aucun doute
+- **le mal du pays** (das Heimweh): le mal; faire mal; avoir mal; le mal de tête; le mal de ventre
+- **désespéré, désespérée** (verzweifelt): l’espoir; espérer; J’espère (bien) !
+- **voir** (sehen): aller voir; voir du monde; prévoir; la vue; Au revoir !
+- **le regard** (der Blick): regarder; regarder la télévision
+- **regarder** (ansehen, hinsehen / ansehen): le regard; regarder la télévision
+- **entendre** (hören): s’entendre
+- **la sensation** (das Gefühl, die Empfindung): sensible; le sentiment; sentir; se sentir
+- **sentir** (fühlen, riechen): sensible; le sentiment; la sensation; se sentir
+- **la vue** (das Sehvermögen / die Sicht, die Aussicht, der Blick): aller voir; voir du monde; prévoir; voir
+- **parler** (sprechen, reden): la parole
+- **dire** (sagen): vouloir dire
+- **raconter** (erzählen): le conte; le conte de fées
+- **apprendre** (erfahren / lernen): apprendre à; être en apprentissage; l’apprentissage; l’apprenti, l’apprentie; la place d’apprenti
+- **le silence** (die Ruhe, das Schweigen): silencieux, silencieuse
+- **expliquer** (erklären): l’explication
+- **l’expression** (der Ausdruck): exprimer; s’exprimer
+- **exprimer** (ausdrücken): l’expression; s’exprimer
+- **s’exprimer** (sich ausdrücken): l’expression; exprimer
+- **silencieux, silencieuse** (still): le silence
+- **l’explication** (die Erklärung): expliquer
+- **la nouvelle** (die Nachricht / die Novelle, die Kurzgeschichte): nouveau, nouvel, nouvelle
+- **l’information** (die Mitteilung): informer; les informations
+- **informer** (benachrichtigen, informieren / informieren): l’information; les informations
+- **la remarque** (die Bemerkung): remarquer
+- **bavarder** (plaudern): bavarder en ligne
+- **demander** (bitten): se demander; demander à qn; la demande
+- **demander à qn** (j-n fragen): se demander; demander; la demande
+- **la question** (die Frage): répondre à une question
+- **la réponse** (die Antwort): répondre; répondre à une question; le répondeur
+- **répondre** (antworten / sich melden, ans Telefon gehen): la réponse; répondre à une question; le répondeur
+- **répondre à une question** (eine Frage beantworten): la question; la réponse; répondre; le répondeur
+- **la volonté** (der Wille(n)): vouloir; vouloir dire
+- **vouloir** (wollen / wollen, mögen): la volonté; vouloir dire
+- **souhaiter** (wünschen): le souhait
+- **promettre** (versprechen): la promesse
+- **l’excuse** (die Entschuldigung / die Ausrede): excuser; s’excuser; Excusez-moi !
+- **excuser** (entschuldigen): l’excuse; s’excuser; Excusez-moi !
+- **la demande** (die Bitte / die Nachfrage): se demander; demander; demander à qn
+- **le souhait** (der Wunsch): souhaiter
+- **réalisable** (realisierbar): réaliser; le réalisateur, la réalisatrice
+- **réaliser** (verwirklichen): réalisable; le réalisateur, la réalisatrice; la réalité
+- **la promesse** (das Versprechen): promettre
+- **s’excuser** (sich entschuldigen): l’excuse; excuser; Excusez-moi !
+- **Excusez-moi !** (Verzeihung!; Entschuldigung!): l’excuse; excuser; s’excuser
+- **l’ordre** (der Befehl / die Ordnung / der Auftrag / die Reihenfolge): ordonner; l’ordonnance; le désordre
+- **permettre** (erlauben, gestatten): Vous permettez ?; la permission
+- **Vous permettez ?** (Gestatten Sie?): permettre; la permission
+- **pouvoir** (dürfen): le pouvoir
+- **interdire** (verbieten, untersagen): l’interdiction
+- **la permission** (die Erlaubnis): permettre; Vous permettez ?
+- **l’interdiction** (das Verbot): interdire
+- **ordonner** (befehlen, anordnen / verschreiben): l’ordre; l’ordonnance
+- **accorder** (gewähren): être d’accord; D’accord !; l’accord; se mettre d’accord
+- **obliger** (zwingen): obligatoire
+- **penser** (meinen): la pensée; penser à; penser de
+- **le conseil** (der Rat(schlag)): conseiller; le conseiller, la conseillère
+- **conseiller** (raten / beraten): le conseil; le conseiller, la conseillère
+- **recommander** (empfehlen): la recommandation
+- **proposer** (vorschlagen): la proposition
+- **convaincu, convaincue** (überzeugt): convaincre
+- **convaincre** (überzeugen): convaincu, convaincue
+- **préférer** (bevorzugen, vorziehen …): préféré, préférée
+- **être d’accord** (einer Meinung sein, zustimmen / einverstanden sein): accorder; D’accord !; l’accord; se mettre d’accord
+- **D’accord !** (Einverstanden!; In Ordnung!): accorder; être d’accord; l’accord; se mettre d’accord
+- **avoir raison** (recht haben): la raison; raisonnable
+- **l’importance** (die Wichtigkeit): important, importante
+- **important, importante** (wichtig): l’importance
+- **la critique** (die Kritik): critiquer
+- **critiquer** (kritisieren): la critique
+- **la proposition** (der Vorschlag): proposer
+- **la recommandation** (die Empfehlung): recommander
+- **la discussion** (die Diskussion): discuter; discuter de
+- **discuter** (diskutieren): la discussion; discuter de
+- **discuter de** (besprechen): la discussion; discuter
+- **l’accord** (die Einigung, die Übereinkunft / die Einigung): accorder; être d’accord; D’accord !; se mettre d’accord
+- **se mettre d’accord** (sich einigen): accorder; être d’accord; D’accord !; l’accord
+- **l’exagération** (die Übertreibung): exagérer
+- **exagérer** (übertreiben): l’exagération
+- **la dispute** (der Streit, die Auseinandersetzung): se disputer
+- **se disputer** (sich streiten): la dispute
+- **fâcher** (wütend machen): se fâcher
+- **se fâcher** (wütend werden): fâcher
+- **le cri** (der Schrei): crier; crier au secours
+- **crier** (schreien): le cri; crier au secours
+- **protester** (protestieren): la protestation
+- **le secret** (das Geheimnis): le/la secrétaire
+- **la protestation** (der Protest): protester
+- **le refus** (die Ablehnung, die Weigerung): refuser
+- **refuser** (ablehnen, zurückweisen, sich weigern): le refus
+- **le mensonge** (die Lüge): mentir; mentir à
+- **mentir** (lügen): le mensonge; mentir à
+- **mentir à** (belügen): le mensonge; mentir
+- **harceler** (mobben): le harcèlement moral
+- **le harcèlement moral** (das Mobbing): harceler
+- **Bonjour !** (Guten Tag!; Guten Morgen!): Bonne journée !; le jour
+- **Bonsoir !** (Guten Abend!): Bonne soirée !; la soirée; la soirée dansante; le soir
+- **Bonne nuit !** (Gute Nacht!): la nuit
+- **Au revoir !** (Auf Wiedersehen! / Auf Wiederhören!): voir
+- **les amitiés** (die Grüße): l’amitié; l’ami, l’amie; amical, amicale; être ami avec, être amie avec
+- **Bonne journée !** (Schönen Tag!): Bonjour !; le jour
+- **Bonne soirée !** (Schönen Abend!): Bonsoir !; la soirée; la soirée dansante; le soir
+- **Servez-vous !** (Bedienen Sie sich!): Sers-toi !; servir; se servir; le service; desservir la table; la serviette
+- **Sers-toi !** (Bedien dich!): Servez-vous !; servir; se servir; le service; desservir la table; la serviette
+- **J’espère (bien) !** (Hoffentlich!): l’espoir; espérer; désespéré, désespérée
+- **l’activité** (die Tätigkeit): l’action; agir; l’acte; actif, active
+- **l’action** (die Tat, die Handlung / die Handlung / die Aktie): l’activité; agir; l’acteur, l’actrice; l’acte
+- **agir** (handeln): l’activité; l’action; l’acte
+- **utiliser** (benutzen, verwenden): l’usage; utile; inutile
+- **tenir** (halten): tenir compte de
+- **chercher** (suchen): la recherche
+- **trouver** (finden / vorkommen): retrouver; se trouver
+- **retrouver** (wiederfinden): trouver; se trouver
+- **séparer** (trennen): séparé, séparée; la séparation; se séparer
+- **se préparer** (sich fertig machen): prêt, prête; préparer; la préparation
+- **dormir** (schlafen): s’endormir
+- **s’endormir** (einschlafen): dormir
+- **se réveiller** (aufwachen): réveiller; le réveillon (de la Saint-; le réveil
+- **se lever** (aufstehen / aufgehen): le lever du soleil
+- **fatigué, fatiguée** (müde): fatigant, fatigante
+- **se reposer** (sich ausruhen): le repos; reposant, reposante
+- **l’usage** (der Gebrauch): utiliser
+- **la mesure** (die Maßnahme / das Maß): mesurer
+- **traiter** (behandeln): le traitement
+- **prêt, prête** (bereit, fertig / fertig): se préparer; préparer; la préparation
+- **la fin** (der Schluss, das Ende / das Ende): définitif, définitive; finalement; finir; fini, finie
+- **l’état** (der Zustand): l’état civil; l’État; de l’État
+- **casser** (zerbrechen): se casser qc
+- **réveiller** (wecken): se réveiller; le réveil
+- **le rêve** (der Traum): rêver
+- **rêver** (träumen): le rêve
+- **le projet** (der Plan): projeter
+- **préparer** (vorbereiten / zubereiten): se préparer; prêt, prête; la préparation
+- **décider** (entscheiden, beschließen): la décision
+- **faire attention à** (achten auf): Attention !; l’attention
+- **respecter** (respektieren, achten): le respect
+- **le mal** (die Mühe): le mal du pays; faire mal; avoir mal; le mal de tête; le mal de ventre
+- **fatigant, fatigante** (anstrengend, ermüdend): fatigué, fatiguée
+- **la décision** (die Entscheidung, der Entschluss): décider
+- **projeter** (planen): le projet
+- **la préparation** (die Vorbereitung): se préparer; prêt, prête; préparer
+- **l’effort** (die Anstrengung): faire des efforts; s’efforcer
+- **faire des efforts** (sich anstrengen): l’effort; s’efforcer
+- **s’efforcer** (sich bemühen, sich Mühe geben): l’effort; faire des efforts
+- **le respect** (der Respekt, die Achtung): respecter
+- **l’essai** (der Versuch): essayer
+- **la possibilité** (die Möglichkeit): possible; impossible
+- **l’aide** (die Hilfe): aider
+- **aider** (helfen): l’aide
+- **rendre (un) service à qn** (j-m einen Gefallen tun): rendre
+- **le soutien** (die Unterstützung): soutenir
+- **soutenir** (unterstützen, fördern): le soutien
+- **la confiance** (das Vertrauen): confier
+- **confier** (anvertrauen): la confiance
+- **encourager** (ermutigen): le courage; courageux, courageuse; Bon courage !
+- **la garantie** (die Garantie): garantir
+- **garantir** (garantieren): la garantie
+- **assurer** (versichern): l’assurance
+- **posséder** (besitzen): la possession
+- **propre** (eigen / sauber): la propriété; le/la propriétaire
+- **prendre** (nehmen): surprendre; comprendre
+- **apporter** (bringen, mitbringen): porter; emporter; exporter; importer
+- **emporter** (mitnehmen): porter; apporter; exporter; importer
+- **recevoir** (erhalten, bekommen): la réception; les recettes
+- **rendre** (zurückgeben): rendre (un) service à qn
+- **la possession** (der Besitz): posséder
+- **l’oreille** (das Ohr): l’oreiller
+- **la dent** (der Zahn): la brosse à dents; le dentifrice, la pâte dentifrice; le/la dentiste
+- **la langue** (die Zunge / die Sprache): le langage; la langue maternelle; la langue étrangère
+- **le dos** (der Rücken): le sac à dos
+- **le bras** (der Arm): embrasser; s’embrasser; prendre dans ses bras
+- **la main** (die Hand): le sac à main; la main d’œuvre
+- **le doigt** (der Finger): le doigt de pied
+- **le poing** (die Faust): le poignet
+- **le pied** (der Fuß): le doigt de pied
+- **le poignet** (das Handgelenk): le poing
+- **le majeur** (der Mittelfinger): majeur, majeure; la majorité
+- **le doigt de pied** (der Zeh): le doigt; le pied
+- **la maladie** (die Krankheit): malade
+- **malade** (krank): la maladie
+- **la santé** (die Gesundheit): sain, saine; Santé !
+- **sain, saine** (gesund): la santé; Santé !
+- **se sentir** (sich fühlen): sensible; le sentiment; la sensation; sentir
+- **aller bien** (gut gehen): aller; aller ensemble; aller voir; l’aller; l’aller simple; l’aller et retour; s’en aller
+- **physique** (körperlich): les sciences physiques et; la physique
+- **faire mal** (wehtun): le mal du pays; le mal; avoir mal; le mal de tête; le mal de ventre
+- **avoir mal** (Schmerzen haben): le mal du pays; le mal; faire mal; le mal de tête; le mal de ventre
+- **la blessure** (die Verletzung, die Wunde): blessé, blessée; blesser; se blesser
+- **blessé, blessée** (verletzt, verwundet): la blessure; blesser; se blesser
+- **blesser** (verletzen, verwunden): la blessure; blessé, blessée; se blesser
+- **se blesser** (sich verletzen): la blessure; blessé, blessée; blesser
+- **se casser qc** (sich etw. brechen): casser
+- **le rhume** (die Erkältung, der Schnupfen): enrhumé, enrhumée
+- **enrhumé, enrhumée** (erkältet): le rhume
+- **tousser** (husten): la toux
+- **le mal de tête** (die Kopfschmerzen): le mal du pays; le mal; faire mal; avoir mal; le mal de ventre
+- **le mal de ventre** (die Bauchschmerzen): le mal du pays; le mal; faire mal; avoir mal; le mal de tête
+- **l’habitude** (die Gewohnheit, die Angewohnheit): s’habituer à; d’habitude; habituel, habituelle
+- **dépendre de** (abhängig sein von): indépendant, indépendante; l’indépendance
+- **s’habituer à** (sich gewöhnen an): l’habitude; d’habitude; habituel, habituelle
+- **le fumeur, la fumeuse** (der Raucher, die Raucherin): le non-fumeur, la non-fumeuse; fumer
+- **le non-fumeur, la non-fumeuse** (der Nichtraucher, die Nichtraucherin): le fumeur, la fumeuse; fumer
+- **fumer** (rauchen): le fumeur, la fumeuse; le non-fumeur, la non-fumeuse
+- **la drogue** (die Droge, das Rauschgift): se droguer; la droguerie
+- **se droguer** (Drogen nehmen): la drogue; la droguerie
+- **la toux** (der Husten): tousser
+- **dur d’oreille** (schwerhörig): le disque dur; dur, dure
+- **supportable** (erträglich): supporter; le supporter
+- **supporter** (ertragen): supportable; le supporter
+- **le virus** (das Virus): l’antivirus; le virus informatique
+- **l’inflammation** (die Entzündung): enflammé, enflammée
+- **enflammé, enflammée** (entzündet): l’inflammation
+- **l’avortement** (die Abtreibung): avorter
+- **avorter** (abtreiben): l’avortement
+- **le coup de soleil** (der Sonnenbrand): les lunettes de soleil; la crème solaire; prendre un bain de soleil; le soleil; le lever du soleil; le coucher de soleil; solaire
+- **l’examen** (die Untersuchung / die Prüfung): examiner
+- **examiner** (untersuchen): l’examen
+- **soigner** (behandeln): soigné, soignée; mal soigné, mal soignée; les premiers soins; le soin
+- **médical, médicale** (medizinisch, ärztlich): le médicament; les médicaments; la médecine; le médecin
+- **le souffle** (der Atem): souffler
+- **la pharmacie** (die Apotheke): le pharmacien, la pharmacienne
+- **le médicament** (das Medikament): médical, médicale; les médicaments; la médecine
+- **les médicaments** (die Medizin): médical, médicale; le médicament; la médecine
+- **l’opération** (die Operation): opérer
+- **opérer** (operieren): l’opération
+- **le patient, la patiente** (der Patient, die Patientin): la patience; patient, patiente; impatient, impatiente
+- **la prévention** (die Vorbeugung): préventif, préventive
+- **préventif, préventive** (vorbeugend): la prévention
+- **les heures de consultation** (die Sprechstunde): par heure; l’heure supplémentaire; les heures de pointe; l’heure; à quelle heure; à l’heure
+- **le traitement** (die Behandlung): traiter
+- **le fauteuil roulant** (der Rollstuhl): l’escalier roulant; la roue; rouler
+- **l’ordonnance** (das Rezept): l’ordre; ordonner
+- **le massage** (die Massage): le masseur, la masseuse
+- **la Sécurité sociale** (gesetzliche Krankenversicherung): la sécurité
+- **le danger** (die Gefahr): dangereux, dangereuse
+- **dangereux, dangereuse** (gefährlich): le danger
+- **se brûler** (sich verbrennen): brûler
+- **sauver** (retten): la sauvegarde; se sauver
+- **la police** (die Polizei): le policier, la policière; le roman policier
+- **les secours** (der Rettungsdienst): crier au secours; Au secours !; la sortie de secours
+- **crier au secours** (um Hilfe rufen): le cri; crier; les secours; Au secours !; la sortie de secours
+- **Au secours !** (Hilfe!): les secours; crier au secours; la sortie de secours
+- **Attention !** (Achtung!): faire attention à; l’attention
+- **survivre à** (überleben): la vie; vivant, vivante; vivre; gagner sa vie
+- **la collision** (der Zusammenstoß): entrer en collision
+- **entrer en collision** (zusammenstoßen): la collision
+- **les premiers soins** (die Erste Hilfe): soigné, soignée; mal soigné, mal soignée; soigner; le soin
+- **la sortie de secours** (der Notausgang): les secours; crier au secours; Au secours !
+- **se laver** (sich waschen): se laver les dents; le lave-linge; laver
+- **prendre un bain** (baden, ein Bad nehmen): le maillot de bain; le slip de bain; prendre un bain de soleil; la salle de bains; la baignoire
+- **la brosse (à cheveux)** (die Bürste): la brosse à dents; brosser
+- **la brosse à dents** (die Zahnbürste): la dent; la brosse (à cheveux); brosser; le dentifrice, la pâte dentifrice; le/la dentiste
+- **brosser** (bürsten): la brosse (à cheveux); la brosse à dents
+- **se laver les dents** (sich die Zähne putzen): se laver; le lave-linge; laver
+- **le dentifrice, la pâte dentifrice** (die Zahnpasta): la dent; la brosse à dents; le/la dentiste
+- **se raser** (sich rasieren): le rasoir
+- **le mouchoir** (das Taschentuch): le mouchoir en papier
+- **le rasoir** (der Rasierapparat): se raser
+- **le mouchoir en papier** (das Papiertaschentuch): le mouchoir
+- **le papier hygiénique** (das Toilettenpapier): le papier; le bout de papier; la corbeille à papier; le papier peint; la papeterie
+- **la couche** (die Windel): le sac de couchage; le coucher de soleil; se coucher; être couché, être couchée
+- **le maquillage** (das Make-up, die Schminke): maquiller
+- **maquiller** (schminken): le maquillage
+- **la crème solaire** (die Sonnencreme): les lunettes de soleil; le coup de soleil; prendre un bain de soleil; le soleil; le lever du soleil; le coucher de soleil; solaire
+- **étudier** (lernen, studieren): les études; l’étudiant, l’étudiante; la carte d’étudiant
+- **savoir** (wissen): le savant
+- **comprendre** (begreifen, verstehen): surprendre; prendre; compréhensible; incompréhensible
+- **l’intérêt** (das Interesse / der Zins): s’intéresser à; intéressant, intéressante
+- **s’intéresser à** (sich interessieren für): l’intérêt; intéressant, intéressante
+- **intéressant, intéressante** (interessant): l’intérêt; s’intéresser à
+- **le cours** (der Kurs / der Unterricht, die Unterrichtsstunde): le cours (magistral); les cours du soir
+- **l’exercice** (die Übung): s’exercer
+- **s’exercer** (üben): l’exercice
+- **exact, exacte** (richtig): exactement
+- **juste** (richtig / gerecht): la justice; injuste
+- **correct, correcte** (richtig, korrekt): corriger; la correction
+- **la faute** (der Fehler): faux, fausse
+- **faux, fausse** (falsch): la faute
+- **se tromper** (sich irren): tromper
+- **le contrôle** (der Test, die Klausur): le contrôleur, la contrôleuse; contrôler
+- **corriger** (verbessern, korrigieren): correct, correcte; la correction
+- **noter** (aufschreiben / notieren, aufschreiben): la note
+- **la note** (die Note / die Notiz): noter
+- **mieux** (besser): le mieux
+- **le mieux** (am besten): mieux
+- **la difficulté** (die Schwierigkeit): difficile
+- **difficile** (schwierig, schwer): la difficulté
+- **l’attention** (die Aufmerksamkeit): faire attention à; Attention !
+- **le soin** (die Sorgfalt): soigné, soignée; mal soigné, mal soignée; soigner; les premiers soins
+- **présent, présente** (anwesend, da): le présent
+- **l’éducation** (die Bildung, die Erziehung): éduquer; l’éducation artistique
+- **éduquer** (erziehen): l’éducation; l’éducation artistique
+- **l’inscription** (die Anmeldung): s’inscrire
+- **s’inscrire** (sich anmelden / sich einschreiben): l’inscription
+- **passer dans la classe supérieure** (versetzt werden): la classe; le/la camarade de classe; la rentrée (des classes)
+- **insuffisant, insuffisante** (ungenügend): suffire; suffisant, suffisante
+- **l’intelligence** (die Intelligenz, der Verstand): intelligent, intelligente
+- **intelligent, intelligente** (intelligent): l’intelligence
+- **la mémoire** (das Gedächtnis): le mémoire (de maîtrise); mémoriser
+- **la réflexion** (die Überlegung): réfléchir
+- **la concentration** (die Konzentration): se concentrer
+- **se concentrer** (sich konzentrieren): la concentration
+- **la solution** (die Lösung): résoudre
+- **résoudre** (lösen): la solution
+- **la correction** (die Verbesserung): correct, correcte; corriger
+- **compréhensible** (verständlich): comprendre; incompréhensible
+- **incompréhensible** (unverständlich): comprendre; compréhensible
+- **la description** (die Beschreibung): décrire
+- **décrire** (beschreiben): la description; écrire
+- **doué, douée** (begabt): surdoué, surdouée
+- **surdoué, surdouée** (hochbegabt): doué, douée
+- **la formation en ligne** (das E-Learning): former; la formation continue
+- **la lettre** (der Buchstabe / der Brief): les lettres et sciences humaines; les lettres; le lettre d’information
+- **le mot** (das Wort): les mots croisés
+- **la parole** (das Wort): parler
+- **le langage** (die Sprache): la langue; la langue maternelle; la langue étrangère
+- **vouloir dire** (bedeuten): dire; la volonté; vouloir
+- **traduire** (übersetzen): la traduction
+- **le dictionnaire** (das Wörterbuch): la dictée
+- **le signe** (das Zeichen): signer; la signature
+- **prononcer** (aussprechen): la prononciation
+- **la langue maternelle** (die Muttersprache): la langue; le langage; la langue étrangère
+- **la langue étrangère** (die Fremdsprache): la langue; le langage; la langue maternelle; à l’étranger; l’étranger; l’étranger, l’étrangère; étranger, étrangère
+- **la traduction** (die Übersetzung): traduire
+- **la prononciation** (die Aussprache): prononcer
+- **la dictée** (das Diktat): le dictionnaire
+- **l’école** (die Schule): l’écolier, l’écolière; l’année scolaire; scolaire; l’école maternelle; l’école élémentaire; l’école privée
+- **l’écolier, l’écolière** (der Schüler, die Schülerin, der Grundschüler, die Grundschülerin): l’école; l’année scolaire; scolaire; l’école maternelle; l’école élémentaire; l’école privée
+- **le lycée** ((dreijähriger Schultyp im Sekundarbereich II, entspricht unserem Gymnasium)): le lycéen, la lycéenne
+- **le lycéen, la lycéenne** (der Gymnasiast, die Gymnasiastin): le lycée
+- **apprendre à** (lehren): apprendre; être en apprentissage; l’apprentissage; l’apprenti, l’apprentie; la place d’apprenti
+- **la classe** (der Unterricht, die Klasse, das Klassenzimmer / die Klasse): passer dans la classe supérieure; le/la camarade de classe; la rentrée (des classes); classique
+- **le/la camarade de classe** (der Mitschüler, die Mitschülerin, der Klassenkamerad, die Klassenkameradin): passer dans la classe supérieure; la classe; la rentrée (des classes)
+- **la rentrée (des classes)** (der Schulbeginn): passer dans la classe supérieure; la classe; le/la camarade de classe
+- **l’élève** (der Schüler, die Schülerin): mal élevé, mal élevée; élever
+- **l’année scolaire** (das Schuljahr): l’école; l’écolier, l’écolière; scolaire; l’école maternelle; l’école élémentaire; l’école privée; l’année; l’an; annuel, annuelle
+- **le directeur, la directrice** (der Rektor, die Rektorin / der Direktor, die Direktorin): les travaux dirigés; diriger; la direction; direct, directe; le vol direct; le numéro direct; le comité directeur
+- **les études** (das Studium): étudier; l’étudiant, l’étudiante; la carte d’étudiant
+- **l’étudiant, l’étudiante** (der Student, die Studentin): étudier; les études; la carte d’étudiant
+- **la carte d’étudiant** (der Studentenausweis): étudier; les études; l’étudiant, l’étudiante
+- **scolaire** (Schul-): l’école; l’écolier, l’écolière; l’année scolaire; l’école maternelle; l’école élémentaire; l’école privée
+- **enseigner** (unterrichten): l’enseignement à distance; l’enseignant, l’enseignante
+- **le tableau** (die Tafel / die Tabelle / das Bild, das Gemälde): la tablette
+- **le principal, la principale** (der Rektor, die Rektorin): principal, principale
+- **l’école maternelle** (die Vorschule): l’école; l’écolier, l’écolière; l’année scolaire; scolaire; l’école élémentaire; l’école privée
+- **l’école élémentaire** (die Grundschule): l’école; l’écolier, l’écolière; l’année scolaire; scolaire; l’école maternelle; l’école privée
+- **l’école privée** (die Privatschule): l’école; l’écolier, l’écolière; l’année scolaire; scolaire; l’école maternelle; l’école élémentaire
+- **le mémoire (de maîtrise)** (die Diplomarbeit): la mémoire; mémoriser
+- **la grande école** ((Elitehochschule für eine bestimmte Fachrichtung)): grand, grande; la grande famille; les grands-parents; le grand-père; la grand-mère; grandir; le grand magasin; la grande surface
+- **le cours (magistral)** (die Vorlesung): le cours; les cours du soir
+- **les travaux dirigés** (das Seminar): le directeur, la directrice; diriger; la direction; direct, directe; le vol direct; le numéro direct; le comité directeur
+- **les travaux pratiques** (die Übung): le travail; travailler; pratique; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **être en apprentissage** (eine Ausbildung machen): apprendre; apprendre à; l’apprentissage; l’apprenti, l’apprentie; la place d’apprenti
+- **former** (ausbilden): la formation en ligne; la formation continue
+- **l’apprentissage** (die Ausbildung): apprendre; apprendre à; être en apprentissage; l’apprenti, l’apprentie; la place d’apprenti
+- **l’apprenti, l’apprentie** (der Auszubildende, die Auszubildende): apprendre; apprendre à; être en apprentissage; l’apprentissage; la place d’apprenti
+- **la place d’apprenti** (die Lehrstelle, der Ausbildungsplatz): apprendre; apprendre à; être en apprentissage; l’apprentissage; l’apprenti, l’apprentie
+- **l’histoire** (die Geschichte): historique; préhistorique
+- **les sciences physiques et** (die Naturwissenschaften): physique; les lettres et sciences humaines; la physique; les sciences économiques et de; les sciences sociales; les sciences politiques; la science; scientifique
+- **les lettres et sciences humaines** (die Geisteswissenschaften): la lettre; les sciences physiques et; les lettres; les sciences économiques et de; les sciences sociales; les sciences politiques; le lettre d’information; la science; scientifique
+- **la physique** (die Physik): physique; les sciences physiques et
+- **la chimie** (die Chemie): le/la chimiste
+- **l’électrotechnique** (die Elektrotechnik): l’électricien, l’électricienne; le magasin d’électroménager; l’électricité; électrique; la centrale électrique
+- **la mécanique** (der Maschinenbau): le mécanicien, la mécanicienne; mécanique
+- **les lettres** (die Literaturwissenschaft): la lettre; les lettres et sciences humaines; la littérature; littéraire; le lettre d’information
+- **l’éducation artistique** (die Kunsterziehung): l’éducation; éduquer; l’artiste; artistique
+- **l’architecture** (die Architektur): l’architecte
+- **le droit** (Jura / das Recht): les droits de l’homme
+- **l’économie politique** (die Volkswirtschaft): l’économie; les économies; économiser
+- **les sciences économiques et de** (die Betriebswirtschaft): les sciences physiques et; les lettres et sciences humaines; les sciences sociales; les sciences politiques; la science; scientifique
+- **la médecine** (die Medizin): médical, médicale; le médicament; les médicaments; le médecin
+- **les sciences sociales** (die Sozialwissenschaften): les sciences physiques et; les lettres et sciences humaines; les sciences économiques et de; les sciences politiques; la science; scientifique
+- **les sciences politiques** (die Politikwissenschaften): les sciences physiques et; les lettres et sciences humaines; les sciences économiques et de; les sciences sociales; la science; scientifique
+- **la profession** (der Beruf): professionnel, professionnelle; exercer une profession
+- **professionnel, professionnelle** (beruflich, professionell, Berufs-): la profession; exercer une profession
+- **exercer une profession** (einen Beruf ausüben): la profession; professionnel, professionnelle
+- **le travail** (die Arbeit): les travaux pratiques; travailler; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **travailler** (arbeiten): les travaux pratiques; le travail; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **l’organisation** (die Organisation): organiser
+- **diriger** (leiten, führen): le directeur, la directrice; les travaux dirigés; la direction; direct, directe; le vol direct; le numéro direct; le comité directeur
+- **devenir** (werden): venir de; revenir; venir
+- **responsable** (zuständig): la responsabilité
+- **l’employé, l’employée** (der Angestellte, die Angestellte): l’emploi; l’employeur, l’employeuse; employé, employée; employer; l’offre d’emploi
+- **l’ouvrier, l’ouvrière** (der Arbeiter, die Arbeiterin): l’ouvrier qualifié, l’ouvrière qualifiée
+- **la formation continue** (die Fortbildung, die Weiterbildung): la formation en ligne; former
+- **la direction** (die Geschäftsleitung / die Richtung): le directeur, la directrice; les travaux dirigés; diriger; direct, directe; le vol direct; le numéro direct; le comité directeur
+- **le collaborateur, la collaboratrice** (der Mitarbeiter, die Mitarbeiterin): la collaboration
+- **la collaboration** (die Mitarbeit): le collaborateur, la collaboratrice
+- **indépendant, indépendante** (selbstständig / unabhängig): dépendre de; l’indépendance
+- **la responsabilité** (die Verantwortung): responsable
+- **la main d’œuvre** (die Arbeitskraft): le sac à main; la main
+- **les cours du soir** (die Abendschule): le cours; le cours (magistral)
+- **l’enseignement à distance** (der Fernunterricht): enseigner; l’enseignant, l’enseignante
+- **le/la spécialiste** (der Spezialist, die Spezialistin): se spécialiser; la spécialité; spécial, spéciale
+- **se spécialiser** (sich spezialisieren): le/la spécialiste; la spécialité; spécial, spéciale
+- **la capacité** (die Fähigkeit): capable; incapable
+- **adroit, adroite** (geschickt): maladroit, maladroite
+- **maladroit, maladroite** (ungeschickt): adroit, adroite
+- **pratique** (praktisch): les travaux pratiques
+- **capable** (fähig): la capacité; incapable
+- **incapable** (unfähig): la capacité; capable
+- **le/la secrétaire** (der Sekretär, die Sekretärin): le secret
+- **le vendeur, la vendeuse** (der Verkäufer, die Verkäuferin): la vente; vendre; en vente
+- **la femme au foyer** (die Hausfrau): la femme
+- **le coiffeur, la coiffeuse** (der Friseur, die Friseurin): la coiffure; se coiffer
+- **le policier, la policière** (der Polizist, die Polizistin): la police; le roman policier
+- **l’enseignant, l’enseignante** (der Lehrer, die Lehrerin): enseigner; l’enseignement à distance
+- **le médecin** (der Arzt, die Ärztin): médical, médicale; la médecine
+- **le/la dentiste** (der Zahnarzt, die Zahnärztin): la dent; la brosse à dents; le dentifrice, la pâte dentifrice
+- **le pharmacien, la pharmacienne** (der Apotheker, die Apothekerin): la pharmacie
+- **le boulanger, la boulangère** (der Bäcker, die Bäckerin): la boulangerie
+- **le boucher, la bouchère** (der Metzger, die Metzgerin): la boucherie
+- **le paysan, la paysanne** (der Bauer, die Bäuerin): le paysage; le pays
+- **le pêcheur, la pêcheuse** (der Fischer, die Fischerin): pêcher; la pêche; la poissonnerie; le poisson
+- **le chanteur, la chanteuse** (der Sänger, die Sängerin): la chanson; chanter
+- **le peintre** (der Maler, die Malerin): la peinture; peindre
+- **l’artiste** (der Künstler, die Künstlerin): l’éducation artistique; l’art; artistique; les beaux-arts
+- **l’acteur, l’actrice** (der Schauspieler, die Schauspielerin): l’action; l’acte
+- **l’ouvrier qualifié, l’ouvrière qualifiée** (der Facharbeiter, die Facharbeiterin): l’ouvrier, l’ouvrière
+- **le mécanicien, la mécanicienne** (der Mechaniker, die Mechanikerin): la mécanique; mécanique
+- **l’électricien, l’électricienne** (der Elektriker, die Elektrikerin): l’électrotechnique; le magasin d’électroménager; l’électricité; électrique; la centrale électrique
+- **le jardinier, la jardinière** (der Gärtner, die Gärtnerin): le jardin
+- **le cuisinier, la cuisinière** (der Koch, die Köchin): faire la cuisine; la cuisine; la cuisinière
+- **l’agriculteur, l’agricultrice** (der Landwirt, die Landwirtin): l’agriculture; agricole
+- **le portier** (der Portier): la porte; le portail
+- **l’architecte** (der Architekt, die Architektin): l’architecture
+- **le/la photographe** (der Fotograf, die Fotografin): la photo; photographier; la photo panoramique; le magasin de photographie
+- **le savant** (der Wissenschaftler, die Wissenschaftlerin): savoir
+- **le/la chimiste** (der Chemiker, die Chemikerin): la chimie
+- **le technicien, la technicienne** (der Techniker, die Technikerin): la technique; la technologie; technique
+- **le programmeur, la programmeuse** (der Programmierer, die Programmiererin): le programme; programmer
+- **le masseur, la masseuse** (der Masseur, die Masseurin): le massage
+- **l’assistant de service social, l’assistante de service sociale** (der Sozialarbeiter, die Sozialarbeiterin): la société; social, sociale
+- **le/la journaliste** (der Journalist, die Journalistin): le journal intime; le journal
+- **le/la reporter** (der Reporter, die Reporterin): le reportage
+- **l’écrivain** (der Schriftsteller, die Schriftstellerin): écrire
+- **le musicien, la musicienne** (der Musiker, die Musikerin): la musique; la comédie musicale
+- **le sculpteur, la sculptrice** (der Bildhauer, die Bildhauerin): la sculpture
+- **le danseur de ballet, la danseuse de ballet** (der Balletttänzer, die Balletttänzerin): le ballet; la danse; danser; la soirée dansante
+- **le metteur en scène** (der Regisseur, die Regisseurin): mettre en scène
+- **le réalisateur, la réalisatrice** (der Regisseur, die Regisseurin): réalisable; réaliser
+- **le/la guide** (der Reiseführer, die Reiseführerin, der Reiseleiter, die Reiseleiterin): le guide; la visite guidée
+- **l’hôtesse de l’air** (die Flugbegleiterin, die Stewardess): l’hôte, l’hôtesse; l’hôtel
+- **le marin** (der Seemann, der Matrose): la mer; la marine
+- **le représentant, la représentante** (der Vertreter, die Vertreterin): la présentation; présenter; la représentation
+- **le commerçant, la commerçante** (der Händler, die Händlerin): le centre commercial; le commerce
+- **l’homme d’affaires, la femme d’affaires** (der Geschäftsmann, die Geschäftsfrau): l’homme; humain, humaine; l’homme politique, la femme politique; les droits de l’homme
+- **le chef d’entreprise** (der Unternehmer, die Unternehmerin): l’entreprise
+- **le conseiller, la conseillère** (der Berater, die Beraterin): le conseil; conseiller
+- **le/la juge** (der Richter, die Richterin): le jugement
+- **l’homme politique, la femme politique** (der Politiker, die Politikerin): l’homme; humain, humaine; l’homme d’affaires, la femme d’affaires; les droits de l’homme
+- **l’ambassadeur, l’ambassadrice** (der Botschafter, die Botschafterin): l’ambassade
+- **le/la diplomate** (der Diplomat, die Diplomatin): diplomatique
+- **le général** (der General): général, générale
+- **le/la fonctionnaire** (der Beamte, die Beamtin): la fonction; fonctionner
+- **le bureau** (das Büro, der Schreibtisch / der Desktop): la chaise de bureau; le bureau de tabac
+- **la copie** (die Kopie): la photocopie; la photocopieuse; photocopier; copier
+- **le papier** (das Papier): le papier hygiénique; le bout de papier; la corbeille à papier; le papier peint; la papeterie
+- **écrire** (schreiben): décrire; l’écrivain
+- **le stylo** (der Füller): le stylo à bille
+- **le stylo à bille** (der Kugelschreiber): le stylo
+- **la règle** (das Lineal): régler; régner sur
+- **le bout de papier** (der Zettel): le papier hygiénique; le papier; la corbeille à papier; le papier peint; la papeterie
+- **le fichier** (die Kartei, der Karteikasten / die Datei): la fiche
+- **la fiche** (die Karteikarte): le fichier
+- **la photocopie** (die Fotokopie): la copie; la photocopieuse; photocopier; copier
+- **la photocopieuse** (der Kopierer, der Fotokopierer): la copie; la photocopie; photocopier; copier
+- **photocopier** (kopieren, fotokopieren): la copie; la photocopie; la photocopieuse; copier
+- **la chaise de bureau** (der Bürostuhl): le bureau; le bureau de tabac
+- **la présentation** (die Präsentation): le représentant, la représentante; présenter; la représentation
+- **présenter** (präsentieren, vorführen): le représentant, la représentante; la présentation; la représentation
+- **la calculatrice** (der Taschenrechner): calculer
+- **la corbeille à papier** (der Papierkorb): le papier hygiénique; le papier; le bout de papier; le papier peint; la papeterie
+- **l’emploi** (die Anstellung, die Stelle, die Beschäftigung, der Arbeitsplatz): l’employé, l’employée; l’employeur, l’employeuse; employé, employée; employer; l’offre d’emploi; le mode d’emploi
+- **l’employeur, l’employeuse** (der Arbeitgeber, die Arbeitgeberin): l’employé, l’employée; l’emploi; employé, employée; employer; l’offre d’emploi
+- **employé, employée** (angestellt): l’employé, l’employée; l’emploi; l’employeur, l’employeuse; employer; l’offre d’emploi
+- **employer** (beschäftigen): l’employé, l’employée; l’emploi; l’employeur, l’employeuse; employé, employée; l’offre d’emploi; le mode d’emploi
+- **le salarié, la salariée** (der Arbeitnehmer, die Arbeitnehmerin): le salaire
+- **embaucher** (anstellen, einstellen): l’entretien d’embauche
+- **l’occupation** (die Beschäftigung): s’occuper de; occupé, occupée; occuper
+- **le chômage** (die Arbeitslosigkeit): être au chômage
+- **être au chômage** (arbeitslos sein): le chômage
+- **la candidature** (die Bewerbung): poser sa candidature; la lettre de candidature
+- **poser sa candidature** (sich bewerben): la candidature; la lettre de candidature
+- **le licenciement** (die Kündigung, die Entlassung): licencier
+- **licencier** (entlassen): le licenciement
+- **la démission** (die Kündigung): démissionner
+- **démissionner** (kündigen): la démission
+- **l’entretien d’embauche** (das Vorstellungsgespräch, das Bewerbungsgespräch): embaucher
+- **la chance** (die Chance / das Glück): Bonne chance !
+- **la lettre de candidature** (das Bewerbungsschreiben): la candidature; poser sa candidature
+- **l’offre d’emploi** (die Stellenanzeige, das Stellenangebot): l’employé, l’employée; l’emploi; l’employeur, l’employeuse; employé, employée; employer
+- **l’expérience professionnelle** (die Berufserfahrung): l’expérience
+- **s’y connaître** (sich auskennen): la connaissance
+- **le travail en intérim** (die Zeitarbeit): les travaux pratiques; le travail; travailler; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **la grève** (der Streik): être en grève
+- **être en grève** (streiken): la grève
+- **convenir** (vereinbaren): la convention; la convention collective
+- **par heure** (pro Stunde): les heures de consultation; l’heure supplémentaire; les heures de pointe; l’heure; à quelle heure; à l’heure
+- **le salaire** (der Lohn, das Gehalt): le salarié, la salariée
+- **l’augmentation de salaire** (die Gehaltserhöhung): augmenter
+- **gagner sa vie** (seinen Lebensunterhalt verdienen): la vie; vivant, vivante; vivre; survivre à
+- **la retraite** (die Rente, der Ruhestand): prendre sa retraite
+- **prendre sa retraite** (in den Ruhestand gehen): la retraite
+- **la convention** (die Vereinbarung): convenir; la convention collective
+- **le congé parental** (die Elternzeit): les parents; les grands-parents; les beaux-parents; le parent, la parente; parent, parente; le parent isolé
+- **la convention collective** (der Tarifvertrag): convenir; la convention
+- **les allocations familiales** (das Kindergeld): la famille; familial, familiale; la grande famille; la famille monoparentale
+- **la revendication** (die Forderung): revendiquer
+- **revendiquer** (fordern): la revendication
+- **nommer** (ernennen, berufen): le nom; le nom de famille; le prénom; le surnom; le nom d’utilisateur
+- **travailler à plein temps** (Vollzeit arbeiten): les travaux pratiques; le travail; travailler; le travail en intérim; travailler à temps partiel; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **travailler à temps partiel** (Teilzeit arbeiten): les travaux pratiques; le travail; travailler; le travail en intérim; travailler à plein temps; travailler à mi-temps; travailler par roulement; travailler à la chaîne
+- **travailler à mi-temps** (halbtags arbeiten): les travaux pratiques; le travail; travailler; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler par roulement; travailler à la chaîne
+- **travailler par roulement** ((in) Schicht arbeiten): les travaux pratiques; le travail; travailler; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler à la chaîne
+- **travailler à la chaîne** (am Fließband arbeiten): les travaux pratiques; le travail; travailler; le travail en intérim; travailler à plein temps; travailler à temps partiel; travailler à mi-temps; travailler par roulement
+- **l’heure supplémentaire** (die Überstunde): les heures de consultation; par heure; les heures de pointe; l’heure; à quelle heure; la demi-heure; à l’heure
+- **le lecteur, la lectrice** (der Leser, die Leserin): lire; le lecteur de CD
+- **lire** (lesen, vorlesen): le lecteur, la lectrice; le lecteur de CD
+- **le conte** (die Erzählung): raconter; le conte de fées
+- **le roman policier** (der Kriminalroman): la police; le policier, la policière
+- **le conte de fées** (das Märchen): raconter; le conte
+- **le titre** (der Titel): le gros titre
+- **la littérature** (die Literatur): les lettres; littéraire
+- **littéraire** (literarisch): les lettres; la littérature
+- **le journal intime** (das Tagebuch): le/la journaliste; le journal
+- **le poème** (das Gedicht): le/la poète
+- **la bande dessinée** (der Comic): le dessin; dessiner
+- **le/la poète** (der Dichter, die Dichterin): le poème
+- **la maison d’édition** (der Verlag): l’édition
+- **la musique** (die Musik): le musicien, la musicienne; la comédie musicale
+- **la chanson** (das Lied): le chanteur, la chanteuse; chanter
+- **chanter** (singen): le chanteur, la chanteuse; la chanson
+- **jouer** (spielen): le joueur, la joueuse; le jeu; jouer à; les cartes à jouer; le terrain de jeux
+- **le lecteur de CD** (der CD-Spieler): le lecteur, la lectrice; lire
+- **le son** (der Ton): la sonorité; la sonnette; sonner; la sonnerie
+- **classique** (klassisch, Klassik-): la classe
+- **la comédie musicale** (das Musical): le musicien, la musicienne; la musique
+- **la sonorité** (der Klang): le son; la sonnette; sonner; la sonnerie
+- **l’exposition** (die Ausstellung): exposer
+- **exposer** (zeigen): l’exposition
+- **l’art** (die Kunst): l’artiste; artistique; les beaux-arts
+- **la peinture** (das Bild, die Malerei / die Farbe, der Anstrich): le peintre; peindre
+- **peindre** (malen): le peintre; la peinture
+- **antique** (antik): l’Antiquité
+- **la sculpture** (die Skulptur): le sculpteur, la sculptrice
+- **artistique** (künstlerisch): l’éducation artistique; l’artiste; l’art; les beaux-arts
+- **les beaux-arts** (die (bildende) Kunst): l’artiste; l’art; artistique
+- **le dessin** (die Zeichnung): la bande dessinée; dessiner
+- **dessiner** (zeichnen): la bande dessinée; le dessin
+- **la représentation** (die Aufführung, die Vorstellung): le représentant, la représentante; la présentation; présenter
+- **le cinéma** (das Kino): le cinéaste
+- **mettre en scène** (inszenieren, Regie führen bei): le metteur en scène
+- **la comédie** (die Komödie): comique
+- **l’acte** (der Akt): l’activité; l’action; agir; l’acteur, l’actrice
+- **le ballet** (das Ballett): le danseur de ballet, la danseuse de ballet
+- **la danse** (der Tanz): le danseur de ballet, la danseuse de ballet; danser; la soirée dansante
+- **le cinéaste** (der Filmemacher, die Filmemacherin): le cinéma
+- **le public** (das Publikum / die Öffentlichkeit): la publicité; public, publique
+- **les applaudissements** (der Applaus, der Beifall): applaudir
+- **applaudir** (klatschen): les applaudissements
+- **le long métrage** (der Spielfilm): long, longue; longtemps
+- **le court métrage** (der Kurzfilm): court, courte
+- **la fête** (das Fest): fêter
+- **fêter** (feiern): la fête
+- **l’anniversaire** (der Geburtstag): l’anniversaire de mariage; l’année; annuel, annuelle
+- **Bon courage !** (Alles Gute!): le courage; courageux, courageuse; encourager
+- **Bonne chance !** (Viel Glück!): la chance
+- **Toutes mes félicitations !** (Herzlichen Glückwunsch!): féliciter
+- **offrir** (schenken): l’offre
+- **féliciter** (gratulieren, beglückwünschen): Toutes mes félicitations !
+- **Joyeux Noël !** (Frohe Weihnachten!): joyeux, joyeuse; la joie; Joyeuses Pâques !; Noël; le réveillon (de Noël)
+- **Joyeuses Pâques !** (Frohe Ostern!): joyeux, joyeuse; la joie; Joyeux Noël !; Pâques
+- **Bonne année !** (Frohes neues Jahr!): l’année
+- **l’hôte, l’hôtesse** (der Gastgeber, die Gastgeberin): l’hôtesse de l’air; l’hôtel
+- **chaleureux, chaleureuse** (herzlich): faire réchauffer; le chauffage; chauffer; la chaleur; chaud, chaude
+- **l’occasion** (der Anlass / die Gelegenheit): d’occasion
+- **l’anniversaire de mariage** (der Hochzeitstag): l’anniversaire; l’année; annuel, annuelle
+- **le centenaire** (die Hundertjahrfeier, das hundertjährige Jubiläum): centième; la centaine
+- **la décoration** (die Dekoration): décorer
+- **décorer** (schmücken, dekorieren): la décoration
+- **le marché aux puces** (der Flohmarkt): bon marché; le supermarché; l’hypermarché; le marché
+- **la tradition** (die Tradition): traditionnel, traditionnelle
+- **traditionnel, traditionnelle** (traditionell): la tradition
+- **la fête nationale** (der Nationalfeiertag): la nationalité; le nationalisme; l’Assemblée nationale; la nation; national, nationale; international, internationale
+- **le réveillon (de la Saint-** (Silvester): se réveiller
+- **le jour de l’an** (der Neujahrstag): le quotidien; le jour; la journée; quotidien, quotidienne
+- **le Vendredi saint** (der Karfreitag): la Toussaint; le Saint-Esprit; saint, sainte
+- **Pâques** (Ostern): Joyeuses Pâques !
+- **la Toussaint** (Allerheiligen): le Vendredi saint; le Saint-Esprit; saint, sainte
+- **Noël** (Weihnachten): Joyeux Noël !; le réveillon (de Noël)
+- **le réveillon (de Noël)** (der Heiligabend): Joyeux Noël !; Noël
+- **sortir** (ausgehen / hinausgehen): la sortie
+- **danser** (tanzen): le danseur de ballet, la danseuse de ballet; la danse; la soirée dansante
+- **amusant, amusante** (lustig): amuser; s’amuser; Amuse-toi bien !
+- **amuser** (Spaß machen): amusant, amusante; s’amuser; Amuse-toi bien !
+- **s’amuser** (sich amüsieren, Spaß haben): amusant, amusante; amuser; Amuse-toi bien !
+- **Amuse-toi bien !** (Viel Vergnügen!; Viel Spaß!): amusant, amusante; amuser; s’amuser
+- **la plaisanterie** (der Witz, der Scherz): plaisanter; pour plaisanter
+- **plaisanter** (Witze machen, Spaß machen): la plaisanterie; pour plaisanter
+- **pour plaisanter** (zum Spaß): la plaisanterie; plaisanter
+- **la boîte (de nuit)** (der Nachtklub, die Bar): la boîte; la boîte de conserve; la boîte (aux lettres)
+- **la soirée** (die Abendgesellschaft / der Abend): Bonsoir !; Bonne soirée !; la soirée dansante; le soir
+- **la soirée dansante** (der Tanzabend): Bonsoir !; Bonne soirée !; le danseur de ballet, la danseuse de ballet; la danse; danser; la soirée; le soir
+- **le sport** (der Sport): les sports d’hiver; sportif, sportive; le magasin de sport
+- **s’entraîner** (trainieren): l’entraînement
+- **la course** (das Rennen): courir
+- **courir** (laufen, rennen): la course
+- **lent, lente** (langsam): ralentir
+- **le joueur, la joueuse** (der Spieler, die Spielerin): jouer; le jeu; jouer à; les cartes à jouer; le terrain de jeux
+- **les sports d’hiver** (der Wintersport): le sport; sportif, sportive; le magasin de sport
+- **le ski** (der Ski): skier
+- **skier** (Ski fahren): le ski
+- **faire du cheval** (reiten): le cheval chevaux
+- **la randonnée** (die Wanderung): faire de la randonnée
+- **faire de la randonnée** (wandern): la randonnée
+- **la montée** (der Aufstieg): monter
+- **le concurrent, la concurrente** (der Teilnehmer, die Teilnehmerin): la concurrence
+- **la victoire** (der Sieg): le/la vainqueur
+- **le/la vainqueur** (der Sieger, die Siegerin): la victoire
+- **le perdant, la perdante** (der Verlierer, die Verliererin): perdre; la perte
+- **perdre** (verlieren): le perdant, la perdante; la perte
+- **le départ** (der Start / die Abreise, die Abfahrt): partir; partir en voyage
+- **la ligne d’arrivée** (das Ziel, die Ziellinie): l’arrivée; arriver
+- **l’athlète** (der Sportler, die Sportlerin): l’athlétisme
+- **l’athlétisme** (die Leichtathletik): l’athlète
+- **sportif, sportive** (sportlich, Sport-, fair): le sport; les sports d’hiver; le magasin de sport
+- **l’entraînement** (das Training): s’entraîner
+- **sauter** (springen): faire sauter
+- **la voile** (das Segeln): la planche à voile
+- **la planche à voile** (das Surfen): la voile; la planche
+- **la finale** (das Endspiel, das Finale): finalement
+- **le supporter** (der Fan): supportable; supporter
+- **connu, connue** (bekannt): la connaissance
+- **passionnant, passionnante** (spannend): la passion; passionné, passionnée
+- **la photo** (das Foto): le/la photographe; photographier; la photo panoramique; le magasin de photographie
+- **photographier** (fotografieren): le/la photographe; la photo; la photo panoramique; le magasin de photographie
+- **le jeu** (das Spiel): jouer; le joueur, la joueuse; jouer à; les cartes à jouer; le terrain de jeux
+- **jouer à** (spielen): jouer; le joueur, la joueuse; le jeu; les cartes à jouer; le terrain de jeux
+- **les cartes à jouer** (die Spielkarten): jouer; le joueur, la joueuse; le jeu; jouer à; le terrain de jeux
+- **bricoler** (basteln, heimwerken): le bricolage
+- **le parasol** (der Sonnenschirm): le parapluie
+- **prendre un bain de soleil** (sich sonnen): le maillot de bain; le slip de bain; les lunettes de soleil; le coup de soleil; prendre un bain; la crème solaire; la salle de bains; la baignoire; le soleil; le lever du soleil; le coucher de soleil; solaire
+- **pêcher** (angeln): le pêcheur, la pêcheuse; la pêche; la poissonnerie; le poisson
+- **la photo panoramique** (das Panoramabild): le/la photographe; la photo; photographier; le magasin de photographie
+- **l’objectif** (das Objektiv): objectif, objective
+- **risqué, risquée** (riskant): risquer
+- **risquer** (riskieren): risqué, risquée
+- **la devinette** (das Rätsel): deviner
+- **deviner** (raten, erraten): la devinette
+- **les mots croisés** (das Kreuzworträtsel): le mot
+- **actif, active** (aktiv): l’activité
+- **la collection** (die Sammlung): collectionner
+- **collectionner** (sammeln): la collection
+- **le bricolage** (das Basteln, das Heimwerken): bricoler
+- **le papier peint** (die Tapete): le papier hygiénique; le papier; le bout de papier; la corbeille à papier; la papeterie
+- **la vis** (die Schraube): le tournevis
+- **le tournevis** (der Schraubenzieher): la vis
+- **la planche** (das Brett): la planche à voile
+- **attacher** (binden): attacher sa ceinture
+- **la pêche** (das Angeln / der Pfirsich / der Fischfang): le pêcheur, la pêcheuse; pêcher; la poissonnerie; le poisson
+- **l’offre** (das Angebot): offrir
+- **l’achat** (der Kauf, der Einkauf): acheter
+- **acheter** (kaufen): l’achat
+- **la vente** (der Verkauf): le vendeur, la vendeuse; vendre; en vente
+- **vendre** (verkaufen): le vendeur, la vendeuse; la vente; en vente
+- **ouvert, ouverte** (offen, geöffnet): ouvrir; l’ouvre-boîte
+- **fermé, fermée** (geschlossen): la fermeture éclair; fermer; fermer à clé
+- **servir** (bedienen / servieren / nützen): Servez-vous !; Sers-toi !; se servir; le service; desservir la table; la serviette
+- **plaire** (gefallen): le plaisir
+- **choisir** (aussuchen, auswählen): le choix
+- **complet, complète** (vollständig, komplett / belegt, ausgebucht): complètement
+- **nouveau, nouvel, nouvelle** (neu): la nouvelle
+- **d’occasion** (gebraucht, Gebraucht-): l’occasion
+- **cher, chère** (teuer): cher
+- **bon marché** (billig, günstig, preiswert): le marché aux puces; le supermarché; l’hypermarché; le marché
+- **la caisse** (die Kasse / die Kiste): encaisser; le ticket de caisse
+- **dépenser** (ausgeben): les dépenses
+- **la réclamation** (die Reklamation): faire une réclamation
+- **faire une réclamation** (reklamieren): la réclamation
+- **échanger** (umtauschen): se changer; changer; le changement
+- **encaisser** (kassieren): la caisse; le ticket de caisse
+- **la monnaie** (das Wechselgeld, das Kleingeld / die Währung): le porte-monnaie
+- **le ticket de caisse** (der Kassenbon, der Kassenzettel): la caisse; encaisser
+- **le sac à provisions** (die Einkaufstasche): le sac; le sac à main; le sac à dos; le sac de voyage; le sac de couchage
+- **le choix** (die Auswahl): choisir
+- **en vente** (erhältlich): le vendeur, la vendeuse; la vente; vendre
+- **l’escalier roulant** (die Rolltreppe): le fauteuil roulant; l’escalier; la roue; rouler
+- **le grand magasin** (das Kaufhaus, das Warenhaus): grand, grande; la grande famille; les grands-parents; le grand-père; la grand-mère; grandir; la grande école; la grande surface
+- **la grande surface** (der Supermarkt): grand, grande; la grande famille; les grands-parents; le grand-père; la grand-mère; grandir; la grande école; le grand magasin
+- **le supermarché** (der Supermarkt): le marché aux puces; bon marché; l’hypermarché; le marché
+- **l’hypermarché** (der große Supermarkt): le marché aux puces; bon marché; le supermarché; le marché
+- **le marché** (der Markt): le marché aux puces; bon marché; le supermarché; l’hypermarché
+- **la boulangerie** (die Bäckerei): le boulanger, la boulangère
+- **la pâtisserie** (die Konditorei): les pâtisseries
+- **la boucherie** (die Fleischerei): le boucher, la bouchère
+- **la charcuterie** (die Fleischerei): l’assiette de charcuterie
+- **le bureau de tabac** (der Tabakladen): le bureau; la chaise de bureau; le tabac
+- **le magasin de chaussures** (das Schuhgeschäft): la chaussette; la chaussure; le chausson aux pommes
+- **la droguerie** (die Drogerie): la drogue; se droguer
+- **le centre commercial** (das Einkaufszentrum): le commerçant, la commerçante; le commerce
+- **la poissonnerie** (die Fischhandlung): le pêcheur, la pêcheuse; pêcher; la pêche; le poisson
+- **le fleuriste** (der Blumenladen): la fleur; fleurir
+- **la bijouterie** (das Schmuckgeschäft): les bijoux; les bijoux fantaisie
+- **le magasin de sport** (das Sportgeschäft): le sport; les sports d’hiver; sportif, sportive
+- **le magasin d’électroménager** (die Elektrohandlung): l’électrotechnique; l’électricien, l’électricienne; l’électricité; électrique; la centrale électrique
+- **le magasin de photographie** (das Fotogeschäft): le/la photographe; la photo; photographier; la photo panoramique
+- **la papeterie** (das Schreibwarengeschäft): le papier hygiénique; le papier; le bout de papier; la corbeille à papier; le papier peint
+- **la nourriture** (die Nahrung, die Ernährung): nourrir
+- **manger** (essen / fressen): la salle à manger
+- **boire** (trinken): la boisson
+- **l’appétit** (der Appetit): Bon appétit !
+- **Bon appétit !** (Guten Appetit!): l’appétit
+- **Santé !** (Prost!; Zum Wohl!): la santé; sain, saine
+- **avoir un bon goût** (gut schmecken): avoir un goût de; le goût
+- **avoir un goût de** (schmecken nach): avoir un bon goût; le goût
+- **sucré, sucrée** (süß): la sucrerie; le sucre
+- **salé, salée** (salzig): le sel
+- **épicé, épicée** (scharf): les épices
+- **faire la cuisine** (kochen): le cuisinier, la cuisinière; cuire; cuit, cuite; la cuisine; la cuisinière
+- **cuire** (kochen): faire la cuisine; cuit, cuite
+- **cuit, cuite** (gar): faire la cuisine; cuire
+- **faire un gâteau** (einen Kuchen backen): le gâteau
+- **faire réchauffer** (warm machen): chaleureux, chaleureuse; le chauffage; chauffer; la chaleur; chaud, chaude
+- **surgelé, surgelée** (tiefgekühlt, Tiefkühl-): le congélateur; le gel; geler
+- **faire rôtir** (braten): le rôti
+- **faire sauter** (braten): sauter
+- **faire frire** (frittieren): les frites
+- **griller** (grillen): le grille-pain
+- **le goût** (der Geschmack): avoir un bon goût; avoir un goût de; le goûter
+- **la boîte** (die Schachtel, die Dose): la boîte (de nuit); la boîte de conserve; la boîte (aux lettres)
+- **la boîte de conserve** (die Konservendose): la boîte (de nuit); la boîte; la boîte (aux lettres)
+- **sec** (trocken): le sèche-cheveux; sécher; la sécheresse
+- **le végétarien, la végétarienne** (der Vegetarier, die Vegetarierin): le végétalien, la végétalienne; végétalien, végétalienne; végétarien, végétarienne; végétal, végétale
+- **le végétalien, la végétalienne** (der Veganer): le végétarien, la végétarienne; végétalien, végétalienne; végétarien, végétarienne; végétal, végétale
+- **végétalien, végétalienne** (vegan): le végétarien, la végétarienne; le végétalien, la végétalienne; végétarien, végétarienne; végétal, végétale
+- **la malbouffe** (das Junkfood): la bouffe
+- **la bouffe** (das Essen): la malbouffe
+- **végétarien, végétarienne** (vegetarisch): le végétarien, la végétarienne; le végétalien, la végétalienne; végétalien, végétalienne; végétal, végétale
+- **la recette** (das Rezept): les recettes
+- **le pain** (das Brot): le petit pain; le pain de mie; le pain au chocolat; le grille-pain
+- **le petit pain** (das Brötchen): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le pain; le pain de mie; le pain au chocolat; les petits pois; le petit-suisse; le petit-beurre; le petit-déjeuner; la petite cuillère; le grille-pain
+- **le pain de mie** (das Toastbrot): le pain; le petit pain; le pain au chocolat; le grille-pain
+- **les pâtes** (die Nudeln): les pâtisseries; le pâté
+- **les pâtisseries** (das Gebäck): la pâtisserie; les pâtes; le pâté
+- **le gâteau** (der Kuchen, die Cremetorte): faire un gâteau
+- **la tarte** (der Obstkuchen, die (flache) Obsttorte): la tartine
+- **le pain au chocolat** (das Schokocroissant): le pain; le petit pain; le pain de mie; le chocolat; la mousse au chocolat; le grille-pain
+- **le chausson aux pommes** (die Apfeltasche): la chaussette; la chaussure; le magasin de chaussures
+- **la salade** (der Salat): la salade de fruits
+- **la pomme de terre** (die Kartoffel): la pomme
+- **l’olive** (die Olive): l’olivier
+- **les petits pois** (die Erbsen): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; le petit-suisse; le petit-beurre; le petit-déjeuner; la petite cuillère
+- **le poivron** (der Paprika): le poivre
+- **le fruit** (die Frucht): les fruits de mer; le jus de fruit; la salade de fruits
+- **la pomme** (der Apfel): la pomme de terre
+- **l’orange** (die Orange): l’orangeade
+- **le pâté** (die Pastete): les pâtes; les pâtisseries
+- **le poisson** (der Fisch): le pêcheur, la pêcheuse; pêcher; la pêche; la poissonnerie
+- **le lait** (die Milch): le café au lait
+- **le beurre** (die Butter): le petit-beurre
+- **le fromage** (der Käse): le fromage blanc
+- **les fruits de mer** (die Meeresfrüchte): le fruit; le jus de fruit; la salade de fruits
+- **le petit-suisse** ((kleiner runder Frischkäse, der mit Zucker oder Marmelade als Dessert serviert wird)): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; les petits pois; le petit-beurre; le petit-déjeuner; la petite cuillère
+- **le fromage blanc** (der Quark): le fromage; le blanc d’œuf; le vin blanc; blanc, blanche
+- **le bleu** (der Blauschimmelkäse): bleu, bleue
+- **le chèvre** (der Ziegenkäse): la chèvre
+- **le sel** (das Salz): salé, salée
+- **le poivre** (der Pfeffer): le poivron
+- **le vinaigre** (der Essig): la vinaigrette
+- **l’œuf** (das Ei): le jaune d’œuf; le blanc d’œuf
+- **le jaune d’œuf** (das Eigelb, der Dotter): l’œuf; le blanc d’œuf; jaune
+- **le blanc d’œuf** (das Eiweiß): le fromage blanc; l’œuf; le jaune d’œuf; le vin blanc; blanc, blanche
+- **les épices** (die Gewürze): épicé, épicée
+- **les fines herbes** (die Kräuter): l’herbe
+- **la sucrerie** (die Süßigkeit): sucré, sucrée; le sucre
+- **le sucre** (der Zucker): sucré, sucrée; la sucrerie
+- **le petit-beurre** (der Butterkeks): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; les petits pois; le beurre; le petit-suisse; le petit-déjeuner; la petite cuillère
+- **le chocolat** (die Schokolade / der Kakao): le pain au chocolat; la mousse au chocolat
+- **la glace** (das Eis / der Spiegel): le glaçon; le glacier
+- **la cigarette** (die Zigarette): le cigare
+- **le tabac** (der Tabak): le bureau de tabac
+- **le cigare** (die Zigarre): la cigarette
+- **la boisson** (das Getränk): boire
+- **le café** (der Kaffee / das Lokal): le café au lait; le café crème; la cafetière électrique; la cafetière
+- **le café au lait** (der Milchkaffee): le lait; le café; le café crème; la cafetière électrique; la cafetière
+- **le café crème** (der Kaffee mit Milch): le café; le café au lait; la cafetière électrique; la cafetière
+- **le jus de fruit** (der Fruchtsaft): le fruit; les fruits de mer; la salade de fruits
+- **l’orangeade** (die Orangenlimonade): l’orange
+- **le vin** (der Wein): le vin rouge; le vin blanc; la carte des vins; la vigne
+- **le vin rouge** (der Rotwein): le vin; le vin blanc; la carte des vins; la vigne; rouge
+- **le vin blanc** (der Weißwein): le fromage blanc; le blanc d’œuf; le vin; le vin rouge; la carte des vins; la vigne; blanc, blanche
+- **le rosé** (der Rosé): la rose; rose
+- **le glaçon** (der Eiswürfel): la glace; le glacier
+- **la crêperie** (das Crêpe-Restaurant): la crêpe
+- **le glacier** (die Eisdiele / der Gletscher): la glace; le glaçon
+- **le plat du jour** (das Tagesgericht): le plat; le plat principal
+- **la spécialité** (die Spezialität): le/la spécialiste; se spécialiser; spécial, spéciale
+- **la tartine** (das Brot, das Butterbrot): la tarte
+- **les frites** (die Pommes frites): faire frire
+- **la mousse au chocolat** (die Schokoladencreme): le pain au chocolat; le chocolat
+- **la crêpe** (die Crêpe): la crêperie
+- **le rôti** (der Braten): faire rôtir
+- **la vinaigrette** (die Salatsoße, die Vinaigrette): le vinaigre
+- **la salade de fruits** (der Obstsalat): la salade; le fruit; les fruits de mer; le jus de fruit
+- **l’assiette de charcuterie** (die gemischte Aufschnittplatte): la charcuterie
+- **le plat** (das Gericht, der Gang / die Schüssel): le plat du jour; le plat principal
+- **le petit-déjeuner** (das Frühstück): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; les petits pois; le petit-suisse; le petit-beurre; le déjeuner; déjeuner; la petite cuillère
+- **le déjeuner** (das Mittagessen): le petit-déjeuner; déjeuner
+- **déjeuner** (zu Mittag essen): le petit-déjeuner; le déjeuner
+- **le dîner** (das Abendessen): dîner
+- **dîner** (zu Abend essen): le dîner
+- **le goûter** (der Nachmittagsimbiss): le goût
+- **le dessert** (die Nachspeise, der Nachtisch, das Dessert): desservir la table
+- **se servir** (sich nehmen): Servez-vous !; Sers-toi !; servir; le service; desservir la table; la serviette
+- **suffire** ((aus)reichen, genügen): insuffisant, insuffisante; suffisant, suffisante
+- **la réservation** (die Reservierung): réserver
+- **réserver** (reservieren, vorbestellen / buchen): la réservation
+- **l’addition** (die Rechnung): additionner
+- **l’entrée** (die Vorspeise / der Eingang / der Eintritt): entrer
+- **le plat principal** (der Hauptgang): le plat du jour; le plat
+- **commander** (bestellen): la commande
+- **la carte des vins** (die Weinkarte): le vin; le vin rouge; le vin blanc; la vigne
+- **le couvert** (das Gedeck / das Besteck): la couverture; se couvrir; couvert, couverte
+- **le service** (der Service): Servez-vous !; Sers-toi !; servir; se servir; desservir la table; la serviette
+- **desservir la table** (den Tisch abräumen): Servez-vous !; Sers-toi !; servir; le dessert; se servir; le service; la serviette
+- **la maison** (das Haus): la maison individuelle; à la maison
+- **la maison individuelle** (das Einfamilienhaus): la maison; à la maison
+- **habiter** (wohnen): l’habitant, l’habitante
+- **à la maison** (zu Hause): la maison; la maison individuelle
+- **entrer** (eintreten / eingeben / hineingehen): l’entrée; rentrer
+- **la construction** (der Bau): construire
+- **construire** (bauen): la construction
+- **la propriété** (das Eigentum): propre; le/la propriétaire
+- **le loyer** (die Miete): louer; le/la locataire
+- **louer** (mieten, vermieten): le loyer; le/la locataire
+- **s’installer** (sich niederlassen): l’installation; installer; désinstaller
+- **le confort** (der Komfort): confortable
+- **le/la propriétaire** (der Eigentümer, die Eigentümerin, der Vermieter, die Vermieterin): propre; la propriété
+- **le/la locataire** (der Mieter, die Mieterin): le loyer; louer
+- **la sortie** (der Ausgang, die Ausfahrt / die Ausfahrt): sortir
+- **la porte** (die Tür): le portier; le portail
+- **le portail** (das Tor): le portier; la porte
+- **ouvrir** (öffnen): ouvert, ouverte; l’ouvre-boîte
+- **fermer** (schließen): la fermeture éclair; fermé, fermée; fermer à clé
+- **l’escalier** (die Treppe): l’escalier roulant
+- **la cuisine** (die Küche): le cuisinier, la cuisinière; faire la cuisine; la cuisinière
+- **la salle à manger** (das Esszimmer): manger
+- **la salle de bains** (das Badezimmer, das Bad): le maillot de bain; le slip de bain; prendre un bain; prendre un bain de soleil; la baignoire
+- **le jardin** (der Garten): le jardinier, la jardinière
+- **le garage** (die Garage): garer; se garer
+- **à l’intérieur** (drinnen, innen): intérieur, intérieure
+- **le meuble** (das Möbel(stück)): meublé, meublée
+- **meublé, meublée** (möbliert): le meuble
+- **s’asseoir** (sich setzen): être assis, être assise; la place assise
+- **être assis, être assise** (sitzen): s’asseoir; la place assise
+- **confortable** (gemütlich, bequem): le confort
+- **la lumière** (das Licht): allumer; l’allumette; le Siècle des lumières
+- **allumer** (anmachen, anzünden): la lumière; l’allumette
+- **la baignoire** (die Badewanne): le maillot de bain; le slip de bain; prendre un bain; prendre un bain de soleil; la salle de bains
+- **le chauffage** (die Heizung): chaleureux, chaleureuse; faire réchauffer; chauffer; la chaleur; chaud, chaude
+- **chauffer** (heizen): chaleureux, chaleureuse; faire réchauffer; le chauffage; la chaleur; chaud, chaude
+- **l’installation** (die Einrichtung): s’installer; installer; désinstaller
+- **l’oreiller** (das Kopfkissen): l’oreille
+- **la couverture** (die Decke): le couvert; se couvrir; couvert, couverte
+- **se couvrir** (sich zudecken): le couvert; la couverture; couvert, couverte
+- **faire le ménage** (den Haushalt machen): le ménage
+- **la clé** (der Schlüssel): fermer à clé
+- **fermer à clé** (abschließen): la fermeture éclair; fermé, fermée; fermer; la clé
+- **la sonnette** (die Klingel): le son; la sonorité; sonner; la sonnerie
+- **sonner** (klingeln, läuten / klingeln): le son; la sonorité; la sonnette; la sonnerie
+- **la cafetière électrique** (die Kaffeemaschine): le café; le café au lait; le café crème; la cafetière
+- **la cuisinière** (der Herd): le cuisinier, la cuisinière; faire la cuisine; la cuisine
+- **la vaisselle** (das Geschirr): le lave-vaisselle; faire la vaisselle; le liquide vaisselle
+- **la cafetière** (die Kaffeekanne): le café; le café au lait; le café crème; la cafetière électrique
+- **la cuillère** (der Löffel): la petite cuillère
+- **la petite cuillère** (der Teelöffel): petit, petite; le petit-fils, la petite-fille; le petit ami, la petite amie; le petit pain; les petits pois; le petit-suisse; le petit-beurre; le petit-déjeuner; la cuillère
+- **la serviette** (die Serviette / das Handtuch): Servez-vous !; Sers-toi !; servir; se servir; le service; desservir la table
+- **l’ouvre-boîte** (der Dosenöffner): ouvert, ouverte; ouvrir
+- **le lave-vaisselle** (die Spülmaschine, der Geschirrspüler): la vaisselle; faire la vaisselle; le liquide vaisselle
+- **faire la vaisselle** (abwaschen, den Abwasch machen): la vaisselle; le lave-vaisselle; le liquide vaisselle
+- **le lave-linge** (die Waschmaschine): se laver; se laver les dents; laver
+- **laver** (waschen): se laver; se laver les dents; le lave-linge
+- **sale** (schmutzig, dreckig): la saleté
+- **le fer à repasser** (das Bügeleisen): repasser; le fer
+- **repasser** (bügeln): le fer à repasser; le fer
+- **le sèche-cheveux** (der Föhn): sec; sécher; la sécheresse
+- **sécher** (trocknen): sec; le sèche-cheveux; la sécheresse
+- **le réveil** (der Wecker): se réveiller; réveiller
+- **le congélateur** (der Gefrierschrank): surgelé, surgelée; le gel; geler
+- **le grille-pain** (der Toaster): griller; le pain; le petit pain; le pain de mie; le pain au chocolat
+- **le cendrier** (der Aschenbecher): la cendre
+- **l’allumette** (das Streichholz): la lumière; allumer
+- **l’aspirateur** (der Staubsauger): passer l’aspirateur
+- **passer l’aspirateur** (Staub saugen): l’aspirateur
+- **la saleté** (der Schmutz): sale
+- **la poussière** (der Staub): la poudre
+- **le balai** (der Besen): balayer
+- **balayer** (fegen, kehren): le balai
+- **le liquide vaisselle** (das Spülmittel): la vaisselle; le lave-vaisselle; faire la vaisselle
+- **le désordre** (die Unordnung): l’ordre
+- **le mode d’emploi** (die Gebrauchsanweisung): l’emploi; employer
+- **le voyage** (die Reise): voyager; partir en voyage; Bon voyage !; l’agence de voyage; le sac de voyage; le voyageur, la voyageuse
+- **voyager** (reisen): le voyage; partir en voyage; Bon voyage !; l’agence de voyage; le sac de voyage; le voyageur, la voyageuse
+- **partir** (abfahren): le départ; partir en voyage
+- **partir en voyage** (abreisen, verreisen): le départ; le voyage; voyager; partir; Bon voyage !; l’agence de voyage; le sac de voyage; le voyageur, la voyageuse
+- **les vacances** (die Ferien): la colonie (de vacances); les vacances à la ferme; l’appartement pour les vacances
+- **la colonie (de vacances)** (das Ferienlager): les vacances; les vacances à la ferme; l’appartement pour les vacances
+- **le tourisme** (der Tourismus): le/la touriste; touristique; l’attraction touristique; l’office du tourisme
+- **le/la touriste** (der Tourist, die Touristin): le tourisme; touristique; l’attraction touristique; l’office du tourisme
+- **touristique** (Touristen-, Reise-, touristisch): le tourisme; le/la touriste; l’attraction touristique; l’office du tourisme
+- **Bon voyage !** (Gute Reise!): le voyage; voyager; partir en voyage; l’agence de voyage; le sac de voyage; le voyageur, la voyageuse
+- **le retour** (die Rückkehr, der Rückweg / die Rückfahrt): retourner
+- **retourner** (zurückkehren): le retour
+- **rentrer** (nach Hause kommen, nach Hause fahren): entrer
+- **revenir** (zurückkommen): venir de; devenir; venir
+- **l’agence de voyage** (das Reisebüro): le voyage; voyager; partir en voyage; Bon voyage !; le sac de voyage; le voyageur, la voyageuse
+- **la valise** (der Koffer): faire ses valises
+- **faire ses valises** (packen): la valise
+- **le repos** (die Erholung): se reposer; reposant, reposante
+- **reposant, reposante** (erholsam): se reposer; le repos
+- **organiser** (organisieren): l’organisation
+- **la confirmation** (die Bestätigung): confirmer
+- **confirmer** (bestätigen): la confirmation
+- **les vacances à la ferme** (der Urlaub auf dem Bauernhof): les vacances; la colonie (de vacances); l’appartement pour les vacances
+- **le sac à dos** (der Rucksack): le sac; le sac à main; le dos; le sac à provisions; le sac de voyage; le sac de couchage
+- **le sac de voyage** (die Reisetasche): le sac; le sac à main; le sac à provisions; le voyage; voyager; partir en voyage; Bon voyage !; l’agence de voyage; le sac à dos; le sac de couchage; le voyageur, la voyageuse
+- **être de passage** (auf der Durchreise sein): passer
+- **à l’étranger** (im Ausland): la langue étrangère; l’étranger; l’étranger, l’étrangère; étranger, étrangère
+- **l’hôtel** (das Hotel): l’hôtesse de l’air; l’hôte, l’hôtesse
+- **le camping** (das Camping, der Campingplatz): faire du camping
+- **faire du camping** (zelten (gehen)): le camping
+- **le sac de couchage** (der Schlafsack): le sac; le sac à main; la couche; le sac à provisions; le sac à dos; le sac de voyage; le coucher de soleil; se coucher; être couché, être couchée
+- **la réception** (die Rezeption, der Empfang): recevoir
+- **la pension complète** (die Vollpension): la demi-pension
+- **la demi-pension** (die Halbpension): la pension complète; faire demi-tour; la demi-heure; demi, demie
+- **l’appartement pour les vacances** (die Ferienwohnung): les vacances; la colonie (de vacances); les vacances à la ferme
+- **l’attraction touristique** (die Sehenswürdigkeit): le tourisme; le/la touriste; touristique; l’office du tourisme
+- **la visite** (die Besichtigung): visiter; la visite guidée
+- **visiter** (besichtigen): la visite; la visite guidée
+- **le guide** (der Reiseführer): le/la guide; la visite guidée
+- **la visite guidée** (die Führung): le/la guide; la visite; visiter; le guide
+- **le circuit touristique** (die Rundfahrt): le cercle
+- **le château** (das Schloss): le château fort
+- **la culture** (die Kultur): culturel, culturelle
+- **culturel, culturelle** (kulturell): la culture
+- **le clocher** (der Kirchturm): la cloche
+- **la cloche** (die Glocke): le clocher
+- **le château fort** (die Burg): le château
+- **le lieu** (der Ort): local
+- **la ville** (die Stadt): le centre-ville; l’hôtel de ville
+- **le centre-ville** (das Stadtzentrum, die Stadtmitte, die Innenstadt): la ville; l’hôtel de ville
+- **le quartier** (das Viertel, der Stadtteil): le quart; le quart d’heure
+- **le parking** (der Parkplatz, das Parkhaus): le parc
+- **le parc** (der Park): le parking
+- **la mairie** (das Rathaus, das Bürgermeisteramt): le maire
+- **l’hôtel de ville** (das Rathaus): la ville; le centre-ville
+- **l’office du tourisme** (die Touristeninformation): le tourisme; le/la touriste; touristique; l’attraction touristique
+- **municipal** (städtisch, Stadt-): la municipalité
+- **local** (örtlich, Orts-, Lokal-): le lieu
+- **les environs** (die Umgebung): l’environnement; la pollution de l’environnement; la protection de l’environnement
+- **le terrain de jeux** (der Spielplatz): jouer; le joueur, la joueuse; le jeu; jouer à; les cartes à jouer
+- **la zone piétonne** (die Fußgängerzone): le piéton, la piétonne
+- **le voyageur, la voyageuse** (der Fahrgast): le voyage; voyager; partir en voyage; Bon voyage !; l’agence de voyage; le sac de voyage
+- **l’arrêt** (die Haltestelle): s’arrêter; l’arrestation; arrêter; sans arrêt
+- **changer** (umsteigen / wechseln / (sich) verändern): se changer; échanger; le changement
+- **le retard** (die Verspätung): être en retard; tard; en retard
+- **être en retard** (sich verspäten, zu spät sein): le retard; en retard
+- **attendre** (warten, warten auf): s’attendre à
+- **les transports en commun** (die öffentlichen Verkehrsmittel): commun, commune; le transport; transporter; la commune
+- **les heures de pointe** (die Hauptverkehrszeit): les heures de consultation; par heure; l’heure supplémentaire; l’heure; à quelle heure; à l’heure
+- **la gare routière** (der Busbahnhof): la gare
+- **la gare** (der Bahnhof): la gare routière
+- **l’horaire** (der Fahrplan, der Flugplan): l’heure
+- **l’arrivée** (die Ankunft): la ligne d’arrivée; arriver
+- **l’aller** (die Hinfahrt): aller; aller ensemble; aller voir; aller bien; l’aller simple; l’aller et retour; s’en aller
+- **l’aller simple** (die Fahrkarte für eine einfache Fahrt): aller; aller ensemble; aller voir; aller bien; l’aller; l’aller et retour; s’en aller
+- **l’aller et retour** (die Rückfahrkarte): aller; aller ensemble; aller voir; aller bien; l’aller; l’aller simple; s’en aller
+- **direct, directe** (durchgehend): le directeur, la directrice; les travaux dirigés; diriger; la direction; le vol direct; en direct; le numéro direct; le comité directeur
+- **la place assise** (der Sitzplatz): s’asseoir; être assis, être assise
+- **le contrôleur, la contrôleuse** (der Schaffner, die Schaffnerin): le contrôle; contrôler
+- **le wagon** (der Waggon, der Wagen): le wagon-restaurant; le wagon-lit
+- **le wagon-restaurant** (der Speisewagen): le wagon; le wagon-lit
+- **le wagon-lit** (der Schlafwagen): le wagon; le wagon-restaurant
+- **le vol** (der Flug / der Diebstahl): le vol direct; voler
+- **le vol direct** (der Direktflug): le directeur, la directrice; les travaux dirigés; diriger; la direction; direct, directe; le vol; voler; le numéro direct; le comité directeur
+- **voler** (fliegen / stehlen, rauben): le vol; le vol direct
+- **la porte d’embarquement** (der Flugsteig): embarquer
+- **atterrir** (landen): la terre; le tremblement de terre; par terre
+- **embarquer** (an Bord gehen): la porte d’embarquement
+- **la croisière** (die Kreuzfahrt): la croix
+- **le transport** (der Transport): les transports en commun; transporter
+- **transporter** (transportieren): les transports en commun; le transport
+- **le conducteur, la conductrice** (der Fahrer, die Fahrerin): conduire; le permis de conduire
+- **conduire** (fahren): le conducteur, la conductrice; le permis de conduire
+- **le permis de conduire** (der Führerschein): le conducteur, la conductrice; conduire
+- **le vélo** (das Fahrrad): aller à vélo
+- **aller à vélo** (mit dem Fahrrad fahren): le vélo
+- **se trouver** (sich befinden / liegen): trouver; retrouver
+- **avancer** (vor(wärts)fahren / weitergehen): en avance
+- **faire demi-tour** (wenden): la demi-pension; la demi-heure; demi, demie
+- **s’arrêter** ((an)halten / anhalten): l’arrêt; l’arrestation; arrêter; sans arrêt
+- **garer** (parken): le garage; se garer
+- **se garer** (parken): le garage; garer
+- **consommer** (verbrauchen): le consommateur, la consommatrice; la société de consommation
+- **le piéton, la piétonne** (der Fußgänger, die Fußgängerin): la zone piétonne
+- **le frein** (die Bremse): freiner
+- **freiner** (bremsen): le frein
+- **la roue** (das Rad): le fauteuil roulant; l’escalier roulant; rouler
+- **l’excès de vitesse** (die Geschwindigkeitsüberschreitung): la vitesse
+- **la ceinture de sécurité** (der Sicherheitsgurt): la ceinture; attacher sa ceinture
+- **attacher sa ceinture** (sich anschnallen): la ceinture; attacher; la ceinture de sécurité
+- **obligatoire** (vorgeschrieben): obliger
+- **l’animal** (das Tier): l’animal domestique
+- **la chèvre** (die Ziege): le chèvre
+- **le cheval chevaux** (das Pferd): faire du cheval
+- **la plante** (die Pflanze): planter
+- **la fleur** (die Blume): le fleuriste; fleurir
+- **l’herbe** (das Gras): les fines herbes
+- **la rose** (die Rose): le rosé; rose
+- **l’être** (das Lebewesen): être
+- **l’animal domestique** (das Haustier): l’animal
+- **l’olivier** (der Olivenbaum): l’olive
+- **la vigne** (die Weinrebe): le vin; le vin rouge; le vin blanc; la carte des vins
+- **le tournesol** (die Sonnenblume): le soleil
+- **le paysage** (die Landschaft): le paysan, la paysanne; le pays
+- **la région** (das Gebiet, die Gegend / die Region): régional, régionale
+- **régional, régionale** (regional): la région
+- **la terre** (die Erde): atterrir; le tremblement de terre; par terre
+- **la mer** (das Meer): le marin; la marine
+- **le nord** (der Norden): du nord; au nord de
+- **du nord** (Nord-): le nord; au nord de
+- **au nord de** (nördlich von): le nord; du nord
+- **le sud** (der Süden): du sud; au sud de
+- **du sud** (Süd-): le sud; au sud de
+- **au sud de** (südlich von): le sud; du sud
+- **l’ouest** (der Westen): de l’ouest; à l’ouest de
+- **de l’ouest** (West-): l’ouest; à l’ouest de
+- **à l’ouest de** (westlich von): l’ouest; de l’ouest
+- **l’est** (der Osten): de l’est; à l’est de
+- **de l’est** (Ost-): l’est; à l’est de
+- **à l’est de** (östlich von): l’est; de l’est
+- **le monde** (die Welt): voir du monde
+- **le soleil** (die Sonne): les lunettes de soleil; le coup de soleil; la crème solaire; prendre un bain de soleil; le tournesol; le lever du soleil; le coucher de soleil; solaire
+- **le lever du soleil** (der Sonnenaufgang): les lunettes de soleil; se lever; le coup de soleil; la crème solaire; prendre un bain de soleil; le soleil; le coucher de soleil; solaire
+- **le coucher de soleil** (der Sonnenuntergang): les lunettes de soleil; le coup de soleil; la couche; la crème solaire; prendre un bain de soleil; le sac de couchage; le soleil; le lever du soleil; se coucher; solaire; être couché, être couchée
+- **se coucher** (untergehen): la couche; le sac de couchage; le coucher de soleil; être couché, être couchée
+- **la chaleur** (die Hitze, die Wärme): chaleureux, chaleureuse; faire réchauffer; le chauffage; chauffer; chaud, chaude
+- **chaud, chaude** (heiß, warm): chaleureux, chaleureuse; faire réchauffer; le chauffage; chauffer; la chaleur
+- **le froid** (die Kälte): froid, froide
+- **froid, froide** (kalt): le froid
+- **couvert, couverte** (bewölkt): le couvert; la couverture; se couvrir
+- **la pluie** (der Regen): pleuvoir
+- **pleuvoir** (regnen): la pluie
+- **souffler** (wehen): le souffle
+- **l’orage** (das Gewitter): orageux, orageuse
+- **orageux, orageuse** (stürmisch): l’orage
+- **le brouillard** (der Nebel): brumeux, brumeuse
+- **brumeux, brumeuse** (neblig): le brouillard
+- **la neige** (der Schnee): neiger
+- **neiger** (schneien): la neige
+- **brûler** (brennen): se brûler
+- **la cendre** (die Asche): le cendrier
+- **le tremblement de terre** (das Erdbeben): atterrir; la terre; par terre
+- **l’environnement** (die Umwelt): les environs; la pollution de l’environnement; la protection de l’environnement
+- **le gel** (der Frost): surgelé, surgelée; le congélateur; geler
+- **geler** (frieren): surgelé, surgelée; le congélateur; le gel
+- **la sécheresse** (die Dürre): sec; le sèche-cheveux; sécher
+- **la destruction** (die Zerstörung): détruire
+- **détruire** (zerstören): la destruction
+- **la pollution de l’environnement** (die Umweltverschmutzung): les environs; l’environnement; la protection de l’environnement
+- **la protection de l’environnement** (der Umweltschutz): les environs; l’environnement; la pollution de l’environnement
+- **durable** (nachhaltig): la durabilité; durer; la durée
+- **la durabilité** (die Nachhaltigkeit): durable; durer; la durée
+- **la poste** (die Post): poster; le code postal
+- **cher** (lieb): cher, chère
+- **poster** (aufgeben, einwerfen): la poste; le code postal
+- **le code postal** (die Postleitzahl): la poste; poster
+- **la boîte (aux lettres)** (der Briefkasten): la boîte (de nuit); la boîte; la boîte de conserve
+- **remettre** (zustellen): la remise
+- **la remise** (die Zustellung): remettre
+- **le journal** (die Zeitung): le/la journaliste; le journal intime
+- **le quotidien** (die Tageszeitung): le jour de l’an; le jour; la journée; quotidien, quotidienne
+- **l’édition** (die Ausgabe): la maison d’édition
+- **l’abonnement** (das Abonnement): s’abonner à
+- **s’abonner à** (abonnieren): l’abonnement
+- **la télévision** (das Fernsehen, der Fernseher): regarder la télévision
+- **regarder la télévision** (fernsehen): le regard; regarder; la télévision
+- **le programme** (das Programm): le programmeur, la programmeuse; programmer
+- **les informations** (die Nachrichten): l’information; informer
+- **vrai, vraie** (wahr): la vérité; vraiment
+- **la vérité** (die Wahrheit): vrai, vraie; vraiment
+- **le reportage** (die Reportage, der Bericht): le/la reporter
+- **le gros titre** (die Schlagzeile): le titre
+- **en direct** (live): direct, directe
+- **la réalité** (die Wirklichkeit): réaliser
+- **objectif, objective** (objektiv): l’objectif
+- **incroyable** (unglaublich): croire; croyant, croyante
+- **le téléphone** (das Telefon): téléphoner; téléphoner à; le numéro de téléphone; le téléphone mobile
+- **téléphoner** (telefonieren): le téléphone; téléphoner à; le numéro de téléphone; le téléphone mobile
+- **téléphoner à** (anrufen): le téléphone; téléphoner; le numéro de téléphone; le téléphone mobile
+- **le numéro de téléphone** (die Telefonnummer): le téléphone; téléphoner; téléphoner à; le téléphone mobile
+- **le portable** (das Handy): le numéro de portable
+- **le téléphone mobile** (das Handy): le téléphone; téléphoner; téléphoner à; le numéro de téléphone
+- **le numéro de portable** (die Handynummer): le portable
+- **le texto** (die SMS): écrire des textos
+- **écrire des textos** (simsen): le texto
+- **l’appel** (der Anruf): appeler; s’appeler
+- **le répondeur** (der Anrufbeantworter): la réponse; répondre; répondre à une question
+- **occupé, occupée** (besetzt): s’occuper de; l’occupation; occuper
+- **l’e-mail** (die E-Mail): l’adresse e-mail
+- **l’adresse e-mail** (die E-Mail-Adresse): l’e-mail
+- **le lettre d’information** (der Newsletter): la lettre; les lettres et sciences humaines; les lettres
+- **hors connexion** (offline): la connexion; se connecter; se déconnecter
+- **la sonnerie** (der Klingelton): le son; la sonorité; la sonnette; sonner
+- **décrocher** (abnehmen, ans Telefon gehen, sich melden): raccrocher
+- **raccrocher** (auflegen): décrocher
+- **le numéro direct** (die Durchwahl): le directeur, la directrice; les travaux dirigés; diriger; la direction; direct, directe; le vol direct; le comité directeur
+- **le réseau de téléphonie mobile** (das Mobilfunknetz): le réseau social
+- **le réseau social** (das soziale Netzwerk): le réseau de téléphonie mobile
+- **le blog** (der Blog): bloguer; le blogueur, la blogueuse
+- **bloguer** (bloggen): le blog; le blogueur, la blogueuse
+- **le blogueur, la blogueuse** (der Blogger): le blog; bloguer
+- **bavarder en ligne** (chatten): bavarder
+- **la connexion** (das Log-in): hors connexion; se connecter; se déconnecter
+- **se connecter** (sich einloggen): hors connexion; la connexion; se déconnecter
+- **se déconnecter** (sich ausloggen): hors connexion; la connexion; se connecter
+- **le nom d’utilisateur** (der Benutzername): le nom; le nom de famille; le prénom; le surnom; nommer
+- **l’ordinateur** (der Computer): l’ordinateur portable
+- **programmer** (programmieren): le programmeur, la programmeuse; le programme
+- **l’imprimante** (der Drucker): imprimer
+- **imprimer** (ausdrucken): l’imprimante
+- **cliquer** (klicken): le clic de (la) souris; le double-clic
+- **le clic de (la) souris** (der Mausklick): cliquer; le double-clic
+- **le double-clic** (der Doppelklick): cliquer; le clic de (la) souris
+- **installer** (installieren): s’installer; l’installation; désinstaller
+- **désinstaller** (deinstallieren): s’installer; l’installation; installer
+- **démarrer** (hochfahren): redémarrer
+- **mémoriser** (speichern): la mémoire; le mémoire (de maîtrise)
+- **copier** (kopieren): la copie; la photocopie; la photocopieuse; photocopier
+- **l’ordinateur portable** (der Laptop, das Notebook): l’ordinateur
+- **la tablette** (das Tablet): le tableau
+- **numérique** (digital): le nombre; le numéro
+- **la sauvegarde** (die Sicherheitskopie): sauver
+- **redémarrer** (neu starten): démarrer
+- **l’antivirus** (der Virenscanner): le virus; le virus informatique
+- **le scanner** (der Scanner): scanner
+- **scanner** (scannen): le scanner
+- **le virus informatique** (das Computervirus): le virus; l’antivirus
+- **le disque dur** (die Festplatte): dur d’oreille; dur, dure
+- **le pirate (informatique)** (der Hacker): pirater
+- **pirater** (hacken): le pirate (informatique)
+- **l’économie** (die Wirtschaft): l’économie politique; les économies; économiser
+- **l’entreprise** (die Firma, das Unternehmen): le chef d’entreprise
+- **le comité directeur** (der Vorstand): le directeur, la directrice; les travaux dirigés; diriger; la direction; direct, directe; le vol direct; le numéro direct
+- **l’industrie** (die Industrie): industriel, industrielle
+- **industriel, industrielle** (industriell): l’industrie
+- **exporter** (exportieren, ausführen): porter; apporter; emporter; importer
+- **importer** (importieren, einführen): porter; apporter; emporter; exporter
+- **la commande** (die Bestellung): commander
+- **le fabricant, la fabricante** (der Hersteller, die Herstellerin): la fabrication; fabriquer
+- **la fabrication** (die Herstellung): le fabricant, la fabricante; fabriquer
+- **fabriquer** (herstellen): le fabricant, la fabricante; la fabrication
+- **le produit** (das Produkt, das Erzeugnis): la production; produire
+- **la production** (die Produktion): le produit; produire
+- **produire** (produzieren): le produit; la production
+- **le commerce** (der Handel): le commerçant, la commerçante; le centre commercial
+- **la publicité** (die Werbung): le public
+- **le consommateur, la consommatrice** (der Verbraucher, die Verbraucherin): consommer; la société de consommation
+- **la concurrence** (die Konkurrenz): le concurrent, la concurrente
+- **la société de consommation** (die Konsumgesellschaft): consommer; le consommateur, la consommatrice
+- **les économies** (die Ersparnisse): l’économie politique; l’économie; économiser
+- **économiser** (sparen): l’économie politique; l’économie; les économies
+- **l’assurance** (die Versicherung): assurer
+- **augmenter** ((an)steigen, steigern, erhöhen): l’augmentation de salaire
+- **baisser** (sinken, senken, verringern): bas, basse
+- **le compte** (das Konto): compter
+- **la perte** (der Verlust): le perdant, la perdante; perdre
+- **les recettes** (die Einnahmen): recevoir; la recette
+- **les dépenses** (die Ausgaben): dépenser
+- **l’agriculture** (die Landwirtschaft): l’agriculteur, l’agricultrice; agricole
+- **agricole** (landwirtschaftlich): l’agriculteur, l’agricultrice; l’agriculture
+- **planter** (pflanzen): la plante
+- **la récolte** (die Ernte): récolter
+- **récolter** (ernten): la récolte
+- **fleurir** (blühen): le fleuriste; la fleur
+- **végétal, végétale** (pflanzlich, Pflanzen-): le végétarien, la végétarienne; le végétalien, la végétalienne; végétalien, végétalienne; végétarien, végétarienne
+- **l’élevage** (die Zucht): élever
+- **nourrir** (füttern): la nourriture
+- **la fonction** (die Funktion): le/la fonctionnaire; fonctionner
+- **fonctionner** (funktionieren): le/la fonctionnaire; la fonction
+- **utile** (nützlich): utiliser; inutile
+- **inutile** (nutzlos): utiliser; utile
+- **l’électricité** (die Elektrizität): l’électrotechnique; l’électricien, l’électricienne; le magasin d’électroménager; électrique; la centrale électrique
+- **électrique** (elektrisch): l’électrotechnique; l’électricien, l’électricienne; le magasin d’électroménager; l’électricité; la centrale électrique
+- **la découverte** (die Entdeckung): découvrir
+- **découvrir** (entdecken): la découverte
+- **l’invention** (die Erfindung): inventer
+- **inventer** (erfinden): l’invention
+- **le système** (das System): systématique
+- **systématique** (systematisch): le système
+- **la technique** (die Technik): le technicien, la technicienne; la technologie; technique
+- **la technologie** (die Technologie): le technicien, la technicienne; la technique; technique
+- **technique** (technisch): le technicien, la technicienne; la technique; la technologie
+- **la pression** (der Druck): pressé, pressée
+- **régler** (einstellen, regulieren): la règle; régner sur
+- **mécanique** (mechanisch): la mécanique; le mécanicien, la mécanicienne
+- **la centrale électrique** (das Kraftwerk, das Elektrizitätswerk): l’électrotechnique; l’électricien, l’électricienne; le magasin d’électroménager; l’électricité; électrique; la centrale nucléaire
+- **la centrale nucléaire** (das Atomkraftwerk, das Kernkraftwerk): la centrale électrique
+- **solaire** (Sonnen-, Solar-): les lunettes de soleil; le coup de soleil; la crème solaire; prendre un bain de soleil; le soleil; le lever du soleil; le coucher de soleil
+- **la science** (die Wissenschaft, die Naturwissenschaft): les sciences physiques et; les lettres et sciences humaines; les sciences économiques et de; les sciences sociales; les sciences politiques; scientifique
+- **scientifique** ((natur)wissenschaftlich): les sciences physiques et; les lettres et sciences humaines; les sciences économiques et de; les sciences sociales; les sciences politiques; la science
+- **la théorie** (die Theorie): en théorie
+- **en théorie** (theoretisch): la théorie
+- **la recherche** (die Forschung): chercher
+- **l’expérience** (das Experiment, der Versuch): l’expérience professionnelle
+- **le développement** (die Entwicklung): se développer
+- **se développer** (sich entwickeln): le développement
+- **le fer** (das Eisen): le fer à repasser; repasser
+- **dur, dure** (hart): dur d’oreille; le disque dur
+- **le mélange** (die Mischung, das Gemisch): mélanger
+- **mélanger** ((ver)mischen): le mélange
+- **la poudre** (das Pulver): la poussière
+- **le roi, la reine** (der König, die Königin): le royaume; régner sur
+- **le royaume** (das Königreich): le roi, la reine; régner sur
+- **régner sur** (herrschen über): la règle; régler; le roi, la reine; le royaume
+- **historique** (historisch): l’histoire; préhistorique
+- **coloniser** (besiedeln): la colonie
+- **préhistorique** (vorgeschichtlich, prähistorisch): l’histoire; historique
+- **l’Antiquité** (die Antike): antique
+- **le Siècle des lumières** (die Aufklärung): la lumière
+- **la Première Guerre mondiale** (der Erste Weltkrieg): la guerre civile; la guerre
+- **la guerre civile** (der Bürgerkrieg): la Première Guerre mondiale; la guerre
+- **la colonie** (die Kolonie): coloniser
+- **le nationalisme** (der Nationalismus): la nationalité; la fête nationale; l’Assemblée nationale; la nation; national, nationale; international, internationale
+- **la société** (die Gesellschaft): l’assistant de service social, l’assistante de service sociale; social, sociale
+- **social, sociale** (gesellschaftlich, sozial): l’assistant de service social, l’assistante de service sociale; la société
+- **public, publique** (öffentlich): le public
+- **la population** (die Bevölkerung): le peuple
+- **la pauvreté** (die Armut): pauvre
+- **pauvre** (arm): la pauvreté
+- **la richesse** (der Reichtum): riche
+- **riche** (reich): la richesse
+- **l’étranger** (das Ausland): la langue étrangère; à l’étranger; l’étranger, l’étrangère; étranger, étrangère
+- **l’étranger, l’étrangère** (der Ausländer, die Ausländerin, der Fremde, die Fremde): la langue étrangère; à l’étranger; l’étranger; étranger, étrangère
+- **étranger, étrangère** (ausländisch, fremd): la langue étrangère; à l’étranger; l’étranger; l’étranger, l’étrangère
+- **l’émigré, l’émigrée** (der Auswanderer, die Auswanderin, der Emigrant, die Emigrantin): émigrer
+- **émigrer** (auswandern): l’émigré, l’émigrée
+- **l’immigré, l’immigrée** (der Einwanderer, die Einwanderin, der Immigrant, die Immigrantin): immigrer
+- **immigrer** (einwandern): l’immigré, l’immigrée
+- **la discrimination** (die Diskriminierung): discriminer
+- **discriminer** (diskriminieren): la discrimination
+- **la religion** (die Religion): religieux, religieuse; la religieuse
+- **religieux, religieuse** (religiös, Religions-): la religion; la religieuse
+- **le Saint-Esprit** (der Heilige Geist): le Vendredi saint; la Toussaint; saint, sainte
+- **moral, morale** (moralisch): immoral, immorale
+- **immoral, immorale** (unmoralisch): moral, morale
+- **l’existence** (die Existenz): exister
+- **exister** (existieren): l’existence
+- **croyant, croyante** (gläubig): croire; incroyable
+- **la religieuse** (die Nonne): la religion; religieux, religieuse
+- **saint, sainte** (heilig): le Vendredi saint; la Toussaint; le Saint-Esprit
+- **la politique** (die Politik): politique
+- **politique** (politisch): la politique
+- **le pouvoir** (die Macht): pouvoir; puissant, puissante
+- **puissant, puissante** (mächtig): le pouvoir
+- **le gouvernement** (die Regierung): gouverner
+- **gouverner** (regieren): le gouvernement
+- **l’Assemblée nationale** (die Nationalversammlung): la nationalité; la fête nationale; le nationalisme; la nation; national, nationale; international, internationale
+- **la démocratie** (die Demokratie): démocratique
+- **démocratique** (demokratisch): la démocratie
+- **l’ambassade** (die Botschaft): l’ambassadeur, l’ambassadrice
+- **intérieur, intérieure** (Innen-): à l’intérieur
+- **le peuple** (das Volk): la population
+- **la majorité** (die Mehrheit): majeur, majeure; le majeur
+- **la minorité** (die Minderheit): mineur, mineure
+- **l’indépendance** (die Unabhängigkeit): dépendre de; indépendant, indépendante
+- **l’union** (die Union, die Vereinigung): s’unir; l’UE, l’Union européenne
+- **s’unir** (sich zusammenschließen, sich vereinigen): l’union; l’UE, l’Union européenne
+- **diplomatique** (diplomatisch): le/la diplomate
+- **l’UE, l’Union européenne** (die EU, die Europäische Union): l’union; s’unir
+- **la sécurité** (die Sicherheit): la Sécurité sociale
+- **la guerre** (der Krieg): la Première Guerre mondiale; la guerre civile
+- **la paix** (der Friede(n)): pacifique
+- **pacifique** (friedlich): la paix
+- **l’armée** (die Armee): l’armée de l’air; l’arme; armé, armée; le désarmement
+- **civil, civile** (zivil): l’état civil
+- **la marine** (die Marine): le marin; la mer
+- **l’armée de l’air** (die Luftwaffe): l’armée; l’arme; armé, armée; le désarmement
+- **le combat** (der Kampf): combattre
+- **combattre** (kämpfen): le combat
+- **l’arme** (die Waffe): l’armée; l’armée de l’air; armé, armée; le désarmement
+- **armé, armée** (bewaffnet): l’armée; l’armée de l’air; l’arme; le désarmement
+- **la défense** (die Verteidigung): défendre
+- **défendre** (verteidigen): la défense
+- **occuper** (besetzen): s’occuper de; l’occupation; occupé, occupée
+- **libérer** (befreien): la liberté; libre
+- **le désarmement** (die Abrüstung): l’armée; l’armée de l’air; l’arme; armé, armée
+- **le pays** (das Land): le paysan, la paysanne; le paysage
+- **la nation** (die Nation): la nationalité; la fête nationale; le nationalisme; l’Assemblée nationale; national, nationale; international, internationale
+- **national, nationale** (national, National-): la nationalité; la fête nationale; le nationalisme; l’Assemblée nationale; la nation; international, internationale
+- **international, internationale** (international): la nationalité; la fête nationale; le nationalisme; l’Assemblée nationale; la nation; national, nationale
+- **l’État** (der Staat): l’état civil; l’état; de l’État
+- **de l’État** (staatlich): l’état civil; l’état; l’État
+- **l’habitant, l’habitante** (der Einwohner, die Einwohnerin): habiter
+- **signer** (unterschreiben): le signe; la signature
+- **la signature** (die Unterschrift): le signe; signer
+- **la commune** (die Gemeinde): commun, commune; les transports en commun
+- **la municipalité** (die Stadtverwaltung): municipal
+- **le maire** (der Bürgermeister, die Bürgermeisterin): la mairie
+- **la loi** (das Gesetz): légal, légale; illégal, illégale
+- **légal, légale** (legal, (gesetzlich) erlaubt): la loi; illégal, illégale
+- **illégal, illégale** (illegal, (gesetzlich) verboten): la loi; légal, légale
+- **l’accusé, l’accusée** (der Angeklagte, die Angeklagte): accuser
+- **accuser** (anklagen): l’accusé, l’accusée
+- **la justice** (die Gerechtigkeit, die Justiz): juste; injuste
+- **injuste** (ungerecht): juste; la justice
+- **la liberté** (die Freiheit): libérer; libre
+- **libre** (frei): libérer; la liberté
+- **le criminel, la criminelle** (der Kriminelle, die Kriminelle): le crime; la criminalité
+- **le crime** (das Verbrechen): le criminel, la criminelle; la criminalité
+- **le jugement** (das Urteil): le/la juge
+- **les droits de l’homme** (die Menschenrechte): l’homme; humain, humaine; le droit; l’homme d’affaires, la femme d’affaires; l’homme politique, la femme politique
+- **la preuve** (der Beweis): prouver
+- **prouver** (beweisen): la preuve
+- **l’arrestation** (die Festnahme, die Verhaftung): l’arrêt; s’arrêter; arrêter; sans arrêt
+- **arrêter** (festnehmen, verhaften / aufhören): l’arrêt; s’arrêter; l’arrestation; sans arrêt
+- **contrôler** (kontrollieren): le contrôle; le contrôleur, la contrôleuse
+- **la criminalité** (die Kriminalität): le criminel, la criminelle; le crime
+- **la violence** (die Gewalt): violent, violente; violer
+- **violent, violente** (gewalttätig): la violence; violer
+- **violer** (vergewaltigen): la violence; violent, violente
+- **tromper** (betrügen): se tromper
+- **l’année** (das Jahr): l’année scolaire; l’anniversaire; Bonne année !; l’anniversaire de mariage; l’an; annuel, annuelle
+- **l’an** (das Jahr): l’année scolaire; l’année; annuel, annuelle
+- **le mois** (der Monat): mensuel, mensuelle
+- **le jour ouvrable** (der Werktag): le jour férié; le jour; la journée; quotidien, quotidienne
+- **le jour férié** (der Feiertag): le jour ouvrable; le jour; la journée; quotidien, quotidienne
+- **les quinze jours** (vierzehn Tage, zwei Wochen): quinze; quinzième
+- **mensuel, mensuelle** (monatlich, Monats-): le mois
+- **annuel, annuelle** (jährlich, Jahres-): l’année scolaire; l’anniversaire; l’anniversaire de mariage; l’année; l’an
+- **le jour** (der Tag): Bonjour !; Bonne journée !; le jour de l’an; le quotidien; le jour ouvrable; le jour férié; la journée; quotidien, quotidienne
+- **la journée** (der Tag): le jour de l’an; le quotidien; le jour ouvrable; le jour férié; le jour; quotidien, quotidienne
+- **quotidien, quotidienne** (täglich): le jour de l’an; le quotidien; le jour ouvrable; le jour férié; le jour; la journée
+- **le matin** (der Morgen, der Vormittag / morgens, vormittags): la matinée
+- **la matinée** (der Morgen, der Vormittag): le matin
+- **midi** (zwölf Uhr mittags): minuit
+- **le soir** (der Abend / abends): Bonsoir !; Bonne soirée !; la soirée; la soirée dansante
+- **la nuit** (die Nacht): la chemise de nuit; Bonne nuit !
+- **minuit** (Mitternacht): midi
+- **l’heure** (die Stunde): les heures de consultation; par heure; l’heure supplémentaire; les heures de pointe; l’horaire; à quelle heure; la demi-heure; à l’heure
+- **à quelle heure** (um wie viel Uhr): les heures de consultation; par heure; l’heure supplémentaire; les heures de pointe; l’heure; à l’heure
+- **la demi-heure** (die halbe Stunde): l’heure supplémentaire; la demi-pension; faire demi-tour; l’heure; demi, demie; à l’heure
+- **demi, demie** (halb): la demi-pension; faire demi-tour; la demi-heure
+- **le quart** (das Viertel): le quartier; le quart d’heure; quatre; quatrième
+- **le quart d’heure** (die Viertelstunde): le quartier; le quart
+- **le présent** (die Gegenwart): présent, présente
+- **actuel, actuelle** (jetzig, aktuell): actuellement
+- **actuellement** (zurzeit): actuel, actuelle
+- **longtemps** (lange): long, longue; le long métrage
+- **durer** (dauern): durable; la durabilité; la durée
+- **souvent** (oft): le plus souvent
+- **rarement** (selten): rare
+- **la durée** (die Dauer): durable; la durabilité; durer
+- **sans arrêt** (ständig): l’arrêt; s’arrêter; l’arrestation; arrêter
+- **le plus souvent** (meistens): souvent
+- **d’habitude** (normalerweise): l’habitude; s’habituer à; habituel, habituelle
+- **à l’heure** (pünktlich): les heures de consultation; par heure; l’heure supplémentaire; les heures de pointe; l’heure; à quelle heure; la demi-heure
+- **en avance** (zu früh): avancer
+- **tard** (spät): le retard; en retard
+- **en retard** (zu spät): le retard; être en retard; tard
+- **définitif, définitive** (endgültig): la fin; finalement; finir; fini, finie
+- **finalement** (zuletzt): la fin; la finale; définitif, définitive; finir; fini, finie
+- **rester** (bleiben): le reste
+- **le changement** (die Veränderung): se changer; échanger; changer
+- **finir** (ausgehen): la fin; définitif, définitive; finalement; fini, finie
+- **fini, finie** (vorbei): la fin; définitif, définitive; finalement; finir
+- **la suite** (die Fortsetzung): suivant, suivante
+- **suivant, suivante** (folgend): la suite
+- **à côté de** (neben): le côté
+- **le côté** (die Seite): à côté de
+- **à droite** (rechts): droit, droite; tout droit
+- **droit, droite** (rechte(r, -s) / gerade): à droite; tout droit
+- **à gauche** (links): gauche
+- **gauche** (linke(r, -s)): à gauche
+- **haut, haute** (hoch): en haut
+- **en haut** (oben): haut, haute
+- **bas, basse** (niedrig): le bas; baisser; en bas
+- **en bas** (unten): le bas; bas, basse
+- **par terre** (auf dem Boden): atterrir; la terre; le tremblement de terre
+- **tout droit** (geradeaus): à droite; droit, droite
+- **monter** (hochgehen): la montée
+- **la vitesse** (die Geschwindigkeit): l’excès de vitesse
+- **pressé, pressée** (eilig): la pression
+- **être couché, être couchée** (liegen): la couche; le sac de couchage; le coucher de soleil; se coucher
+- **rouler** (rollen): le fauteuil roulant; l’escalier roulant; la roue
+- **ralentir** (langsamer fahren): lent, lente
+- **venir** (kommen): venir de; devenir; revenir
+- **apparaître** (erscheinen): l’apparence; paraître; disparaître
+- **s’en aller** ((weg)gehen): aller; aller ensemble; aller voir; aller bien; l’aller; l’aller simple; l’aller et retour
+- **arriver** (ankommen): la ligne d’arrivée; l’arrivée
+- **disparaître** (verschwinden): l’apparence; paraître; apparaître
+- **se sauver** (entwischen): sauver
+- **blanc, blanche** (weiß): le fromage blanc; le blanc d’œuf; le vin blanc
+- **jaune** (gelb): le jaune d’œuf
+- **rouge** (rot): le vin rouge
+- **bleu, bleue** (blau): le bleu
+- **rose** (rosa): le rosé; la rose
+- **le cercle** (der Kreis): le circuit touristique
+- **le carré** (das Quadrat): carré, carrée
+- **carré, carrée** (quadratisch): le carré
+- **la croix** (das Kreuz): la croisière
+- **la pointe** (die Spitze): pointu, pointue
+- **pointu, pointue** (spitz): la pointe
+- **deux** (zwei): deuxième
+- **trois** (drei): troisième; le tiers
+- **quatre** (vier): le quart; quatrième
+- **cinq** (fünf): cinquième
+- **six** (sechs): sixième
+- **sept** (sieben): septième
+- **huit** (acht): huitième
+- **neuf** (neun): neuvième
+- **dix** (zehn): dixième
+- **onze** (elf): onzième
+- **douze** (zwölf): douzième; la douzaine
+- **treize** (dreizehn): treizième
+- **quatorze** (vierzehn): quatorzième
+- **quinze** (fünfzehn): les quinze jours; quinzième
+- **seize** (sechzehn): seizième
+- **dix-sept** (siebzehn): dix-septième
+- **dix-huit** (achtzehn): dix-huitième
+- **dix-neuf** (neunzehn): dix-neuvième
+- **vingt** (zwanzig): vingtième
+- **vingt et un, vingt et une** (einundzwanzig): vingt et unième
+- **vingt-deux** (zweiundzwanzig): vingt-deuxième
+- **trente** (dreißig): trentième
+- **quarante** (vierzig): quarantième
+- **cinquante** (fünfzig): cinquantième
+- **soixante** (sechzig): soixantième
+- **soixante-dix** (siebzig): soixante-dixième
+- **quatre-vingt** (achtzig): quatre-vingtième
+- **quatre-vingt-dix** (neunzig): quatre-vingt-dixième
+- **cent mille un million un milliard** (einhundert hundert eintausend tausend eine Million eine Milliarde): millionième
+- **le nombre** (die Zahl, die Anzahl): numérique; le numéro
+- **le numéro** (die Nummer): numérique; le nombre
+- **compter** (zählen): le compte
+- **la part** (der Teil): participer; la partie
+- **la différence** (die Differenz / der Unterschied): différent, différente
+- **calculer** ((aus)rechnen): la calculatrice
+- **additionner** (addieren): l’addition
+- **deuxième** (zweite(r, -s)): deux
+- **troisième** (dritte(r, -s)): trois; le tiers
+- **quatrième** (vierte(r, -s)): le quart; quatre
+- **cinquième** (fünfte(r, -s)): cinq
+- **sixième** (sechste(r, -s)): six
+- **septième** (siebte(r, -s)): sept
+- **huitième** (achte(r, -s)): huit
+- **neuvième** (neunte(r, -s)): neuf
+- **dixième** (zehnte(r, -s)): dix
+- **onzième** (elfte(r, -s)): onze
+- **douzième** (zwölfte(r, -s)): douze; la douzaine
+- **treizième** (dreizehnte(r, -s)): treize
+- **quatorzième** (vierzehnte(r, -s)): quatorze
+- **quinzième** (fünfzehnte(r, -s)): les quinze jours; quinze
+- **seizième** (sechzehnte(r, -s)): seize
+- **dix-septième** (siebzehnte(r, -s)): dix-sept
+- **dix-huitième** (achtzehnte(r, -s)): dix-huit
+- **dix-neuvième** (neunzehnte(r, -s)): dix-neuf
+- **vingtième** (zwanzigste(r, -s)): vingt
+- **vingt et unième** (einundzwanzigste(r, -s)): vingt et un, vingt et une
+- **vingt-deuxième** (zweiundzwanzigste(r, -s)): vingt-deux
+- **trentième** (dreißigste(r, -s)): trente
+- **quarantième** (vierzigste(r, -s)): quarante
+- **cinquantième** (fünfzigste(r, -s)): cinquante
+- **soixantième** (sechzigste(r, -s)): soixante
+- **soixante-dixième** (siebzigste(r, -s)): soixante-dix
+- **quatre-vingtième** (achtzigste(r, -s)): quatre-vingt
+- **quatre-vingt-dixième** (neunzigste(r, -s)): quatre-vingt-dix
+- **centième** (hundertste(r, -s)): le centenaire; la centaine
+- **millième** (tausendste(r, -s)): le millier
+- **millionième** (millionste(r, -s)): cent mille un million un milliard
+- **le mètre** (der Meter): le centimètre; le millimètre; le kilomètre
+- **le centimètre** (der Zentimeter): le mètre; le millimètre; le kilomètre
+- **le millimètre** (der Millimeter): le mètre; le centimètre; le kilomètre
+- **le kilomètre** (der Kilometer): le mètre; le centimètre; le millimètre
+- **le gramme** (das Gramm): le kilo; le kilogramme
+- **le kilo** (das Kilo): le gramme; le kilogramme
+- **le kilogramme** (das Kilogramm): le gramme; le kilo
+- **mesurer** ((aus)messen): la mesure
+- **peser** (wiegen): le poids
+- **le poids** (das Gewicht): peser
+- **la centaine** ((ungefähr) hundert): le centenaire; centième
+- **la douzaine** (das Dutzend): douze; douzième
+- **le millier** (tausend): millième
+- **le tiers** (das Drittel): trois; troisième
+- **assez** (genug): assez de
+- **assez de** (genügend): assez
+- **suffisant, suffisante** (ausreichend): insuffisant, insuffisante; suffire
+- **beaucoup** (sehr): beaucoup de
+- **beaucoup de** (viel(e)): beaucoup
+- **tout, toute** (alle): tout
+- **tout** (alles): tout, toute
+- **contenir** (enthalten): le contenu
+- **le contenu** (der Inhalt): contenir
+- **la partie** (der Teil): participer; la part
+- **le reste** (der Rest): rester
+- **différent, différente** (verschieden): la différence
+- **habituel, habituelle** (üblich): l’habitude; s’habituer à; d’habitude
+- **spécial, spéciale** (besondere(r, -s)): le/la spécialiste; se spécialiser; la spécialité
+- **principal, principale** (Haupt-): le principal, la principale
+- **ressembler** (ähneln): ressembler à; se ressembler
+- **général, générale** (allgemein): le général
+- **moyen, moyenne** (durchschnittlich): le moyen
+- **rare** (selten): rarement
+- **l’origine** (der Ursprung, die Herkunft): à l’origine
+- **à l’origine** (ursprünglich): l’origine
+- **la cause** (die Ursache): causer
+- **causer** (verursachen): la cause
+- **complètement** (völlig): complet, complète
+- **exactement** (genau): exact, exacte
+- **vraiment** (wirklich): vrai, vraie; la vérité
+- **le moyen** (das Mittel): moyen, moyenne
+- **mon, ma** (mein(e)): mien, mienne
+- **mien, mienne** (meine(r, -s)): mon, ma
+- **ton, ta** (dein(e)): tien, tienne
+- **tien, tienne** (deine(r, -s)): ton, ta
+- **son, sa** (sein(e), ihr(e)): sien, sienne
+- **sien, sienne** (seine(r, -s)): son, sa
+- **notre** (unser(e)): nôtre
+- **nôtre** (unsre(r, -s)): notre
+- **votre** (euer(e), Ihr(e)): vôtre
+- **vôtre** (eure(r, -s); Ihre(r, -s)): votre
+- **ce, cet, cette ces** (diese(r, -s)): celui, celle ceux; celui-ci, celle-ci; celui-là, celle-là
+- **celui, celle ceux** (der, die, das; derjenige, diejenige, dasjenige): ce, cet, cette ces; celui-ci, celle-ci; celui-là, celle-là
+- **celui-ci, celle-ci** (der hier, die hier, das hier): ce, cet, cette ces; celui, celle ceux; celui-là, celle-là
+- **celui-là, celle-là** (der da, die da, das da): ce, cet, cette ces; celui, celle ceux; celui-ci, celle-ci
+- **être** (sein): l’être
